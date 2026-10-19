@@ -18,7 +18,7 @@ Engineer and verify freestanding OS kernels across x86, x86_64, ARM, AArch64, an
 - **Supported Tasks**: Architecture design, implementation, memory/concurrency auditing, build/toolchain integration, debugging, and verification.
 - **Required Knowledge**: System V AMD64 Kernel ABI, ARMv8-A EL1 Architecture Reference, RISC-V Privileged Spec
 - **Dependencies**: Host compilers/interpreters (`gcc`, `g++`, `as`, `ld`, `python3`, `node`, `bash`, `perl`, `sqlite3`) and target CI toolchains.
-- **Compatibility Requirements**: Model-agnostic Markdown + executable `tests/run_verification.py` harness.
+- **Compatibility Requirements**: Model-agnostic Markdown + progressive disclosure.
 
 ## B. Activation Criteria
 
@@ -73,11 +73,7 @@ Follow `UNDERSTAND -> PLAN -> IMPLEMENT -> COMPILE -> TEST -> VERIFY -> REVIEW` 
 
 ### Verification Methods and Test Requirements
 
-Run the automated language verification harness:
-
-```bash
-python3 skills/kernel-engineering/multi-arch-freestanding-kernels/tests/run_verification.py
-```
+Build and run the nominal, boundary, and negative cases with the target toolchain listed under Dependencies (strict warnings, sanitizers/analyzers where available), and record the exact toolchain status.
 
 ### Failure Conditions, Boundary Cases, and Tolerances
 

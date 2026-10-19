@@ -1,0 +1,2606 @@
+{
+  "schema_version": "2.0.0",
+  "repository": "https://github.com/alizainx/intelligence-systems-skills",
+  "total_skills": 200,
+  "mean_tokens_per_skill": 581.6,
+  "max_chained_skills_per_turn": 3,
+  "skills": [
+    {
+      "id": "ISS-001",
+      "name": "c-systems-kernel",
+      "path": "skills/c-systems-kernel/SKILL.md",
+      "tokens": 490,
+      "sha256_prefix": "efac56bbf1b5ebf1",
+      "chain_with": [
+        "zig-comptime-allocators",
+        "virtual-memory-cow-slab",
+        "spatial-temporal-memory-mitigations"
+      ],
+      "description": "ISO C11/C17 kernel-grade systems programming, arena/slab lifetimes, indirect pointer manipulation, and UB elimination."
+    },
+    {
+      "id": "ISS-002",
+      "name": "cpp-modern-raii",
+      "path": "skills/cpp-modern-raii/SKILL.md",
+      "tokens": 496,
+      "sha256_prefix": "909742a3423e0f23",
+      "chain_with": [
+        "rust-ownership-nostd",
+        "c-systems-kernel",
+        "roofline-ilp-simd-optimization"
+      ],
+      "description": "Modern C++20/C++23 zero-cost abstractions, RAII ownership, constexpr invariants, std::span bounds safety, and lock-free atomics."
+    },
+    {
+      "id": "ISS-003",
+      "name": "rust-ownership-nostd",
+      "path": "skills/rust-ownership-nostd/SKILL.md",
+      "tokens": 501,
+      "sha256_prefix": "bd23525d820fad99",
+      "chain_with": [
+        "ownership-borrow-region-checkers",
+        "c-systems-kernel",
+        "arm-cortex-m-baremetal-cmsis"
+      ],
+      "description": "Rust 2021/2024 ownership, borrow-checker lifetimes, typestate APIs, zero-copy parsing, and freestanding `#![no_std]` systems code."
+    },
+    {
+      "id": "ISS-004",
+      "name": "zig-comptime-allocators",
+      "path": "skills/zig-comptime-allocators/SKILL.md",
+      "tokens": 477,
+      "sha256_prefix": "0d8f26a73742ae74",
+      "chain_with": [
+        "c-systems-kernel",
+        "uefi-limine-multiboot",
+        "elf-pe-macho-linker-relocations"
+      ],
+      "description": "Zig explicit allocator injection, comptime generic verification, errdefer deterministic cleanup, and C ABI interoperability."
+    },
+    {
+      "id": "ISS-005",
+      "name": "x86-64-avx-assembly",
+      "path": "skills/x86-64-avx-assembly/SKILL.md",
+      "tokens": 476,
+      "sha256_prefix": "ccf90923720a83d8",
+      "chain_with": [
+        "arm-aarch64-neon-assembly",
+        "riscv-rv64gc-assembly",
+        "roofline-ilp-simd-optimization"
+      ],
+      "description": "x86-64 System V & MS ABI assembly, AVX2/AVX-512 SIMD vectorization, red-zone/stack alignment, and cycle-accurate micro-ops."
+    },
+    {
+      "id": "ISS-006",
+      "name": "arm-aarch64-neon-assembly",
+      "path": "skills/arm-aarch64-neon-assembly/SKILL.md",
+      "tokens": 470,
+      "sha256_prefix": "d624c2899b417d03",
+      "chain_with": [
+        "x86-64-avx-assembly",
+        "arm-cortex-m-baremetal-cmsis",
+        "riscv-rv64gc-assembly"
+      ],
+      "description": "ARMv8/v9 AArch64 PCS ABI, NEON/SVE SIMD intrinsics, weakly-ordered memory barriers (DMB/DSB/ISB), and LDXR/STXR atomics."
+    },
+    {
+      "id": "ISS-007",
+      "name": "riscv-rv64gc-assembly",
+      "path": "skills/riscv-rv64gc-assembly/SKILL.md",
+      "tokens": 468,
+      "sha256_prefix": "9b67316a23855fdd",
+      "chain_with": [
+        "x86-64-avx-assembly",
+        "arm-aarch64-neon-assembly",
+        "riscv-privileged-csr-firmware"
+      ],
+      "description": "RISC-V RV64GC & RVV 1.0 vector assembly, psABI calling conventions, LR/SC forward-progress rules, and RVWMO fences."
+    },
+    {
+      "id": "ISS-008",
+      "name": "ada-high-integrity",
+      "path": "skills/ada-high-integrity/SKILL.md",
+      "tokens": 485,
+      "sha256_prefix": "a0c051d88cc3a0dd",
+      "chain_with": [
+        "spark-formal-verification",
+        "rtos-rma-edf-schedulability",
+        "iso26262-asil-fmea-fault-watchdogs"
+      ],
+      "description": "Ada 2012/2022 high-integrity systems engineering, strong range subtypes, Ravenscar deterministic tasking, and representation clauses."
+    },
+    {
+      "id": "ISS-009",
+      "name": "spark-formal-verification",
+      "path": "skills/spark-formal-verification/SKILL.md",
+      "tokens": 496,
+      "sha256_prefix": "59e6fa3a4daaebfb",
+      "chain_with": [
+        "ada-high-integrity",
+        "induction-contradiction-coq-lean-proofs",
+        "control-barrier-functions-qp-shield"
+      ],
+      "description": "SPARK Ada deductive verification (`SPARK_Mode => On`), AoRTE absence proofs, loop invariants, and Silver/Gold functional correctness."
+    },
+    {
+      "id": "ISS-010",
+      "name": "d-systems-metaprogramming",
+      "path": "skills/d-systems-metaprogramming/SKILL.md",
+      "tokens": 453,
+      "sha256_prefix": "17cb219078123dd5",
+      "chain_with": [
+        "cpp-modern-raii",
+        "nim-ast-systems",
+        "odin-data-oriented"
+      ],
+      "description": "D (`@safe` / `-betterC`) systems programming, compile-time function execution (CTFE), design-by-contract, and scoped lifetimes."
+    },
+    {
+      "id": "ISS-011",
+      "name": "nim-ast-systems",
+      "path": "skills/nim-ast-systems/SKILL.md",
+      "tokens": 447,
+      "sha256_prefix": "681f76970e200129",
+      "chain_with": [
+        "c-systems-kernel",
+        "zig-comptime-allocators",
+        "d-systems-metaprogramming"
+      ],
+      "description": "Nim (`--mm:orc`/`arc`) deterministic memory management, hygienic AST macros, distinct types, and zero-overhead C/C++ codegen."
+    },
+    {
+      "id": "ISS-012",
+      "name": "odin-data-oriented",
+      "path": "skills/odin-data-oriented/SKILL.md",
+      "tokens": 422,
+      "sha256_prefix": "5fc3470c96d4dc64",
+      "chain_with": [
+        "zig-comptime-allocators",
+        "c-systems-kernel",
+        "glsl-hlsl-gpu-shaders"
+      ],
+      "description": "Odin data-oriented programming, `#soa` structure-of-arrays, explicit context.allocator/temp_allocator, and SIMD matrix types."
+    },
+    {
+      "id": "ISS-013",
+      "name": "fortran-modern-hpc",
+      "path": "skills/fortran-modern-hpc/SKILL.md",
+      "tokens": 489,
+      "sha256_prefix": "c9401aeaf7449f42",
+      "chain_with": [
+        "svd-qr-cholesky-conditioned-linalg",
+        "rk45-bdf-symplectic-pde-integrators",
+        "roofline-ilp-simd-optimization"
+      ],
+      "description": "Modern Fortran (F2008/F2018/F2023) column-major array kernels, `implicit none`, pure/elemental routines, and OpenMP/Coarray HPC."
+    },
+    {
+      "id": "ISS-014",
+      "name": "go-concurrent-runtime",
+      "path": "skills/go-concurrent-runtime/SKILL.md",
+      "tokens": 489,
+      "sha256_prefix": "d0ace2cffccd8b48",
+      "chain_with": [
+        "grpc-http3-backpressure-load-shedding",
+        "raft-paxos-consensus-replication",
+        "io-uring-epoll-zero-copy-networking"
+      ],
+      "description": "Go structured concurrency (`errgroup`/`context.Context`), escape-analysis heap reduction, channel ownership, and race-free services."
+    },
+    {
+      "id": "ISS-015",
+      "name": "java-low-latency-jvm",
+      "path": "skills/java-low-latency-jvm/SKILL.md",
+      "tokens": 494,
+      "sha256_prefix": "ae5de970e3f2ea14",
+      "chain_with": [
+        "kotlin-coroutines-multiplatform",
+        "scala-typelevel-akka",
+        "roofline-ilp-simd-optimization"
+      ],
+      "description": "Java 21/25 LTS virtual threads, ZGC/Generational GC tuning, Panama Foreign Function & Memory API, and mechanical-sympathy records."
+    },
+    {
+      "id": "ISS-016",
+      "name": "kotlin-coroutines-multiplatform",
+      "path": "skills/kotlin-coroutines-multiplatform/SKILL.md",
+      "tokens": 478,
+      "sha256_prefix": "93f038e836fc70e1",
+      "chain_with": [
+        "java-low-latency-jvm",
+        "swift-arc-concurrency",
+        "dart-isolates-aot"
+      ],
+      "description": "Kotlin 2.0 structured coroutines (`CoroutineScope`/`Flow`), `@JvmInline value class` zero-boxing, and sealed algebraic state machines."
+    },
+    {
+      "id": "ISS-017",
+      "name": "scala-typelevel-akka",
+      "path": "skills/scala-typelevel-akka/SKILL.md",
+      "tokens": 459,
+      "sha256_prefix": "cfae169e599726ad",
+      "chain_with": [
+        "haskell-ghc-laziness-types",
+        "ocaml-modules-effects",
+        "java-low-latency-jvm"
+      ],
+      "description": "Scala 3 opaque types, given/using typeclasses, pure effect systems (Cats Effect / ZIO), and tail-recursive immutable algorithms."
+    },
+    {
+      "id": "ISS-018",
+      "name": "csharp-dotnet-simd",
+      "path": "skills/csharp-dotnet-simd/SKILL.md",
+      "tokens": 457,
+      "sha256_prefix": "86324d0d8ceb6d3a",
+      "chain_with": [
+        "cpp-modern-raii",
+        "fsharp-algebraic-async",
+        "java-low-latency-jvm"
+      ],
+      "description": "C# 12 / .NET 8+ `Span<T>`/`Memory<T>` zero-allocation pipelines, `readonly record struct`, `ValueTask`, and `Vector256<T>` SIMD."
+    },
+    {
+      "id": "ISS-019",
+      "name": "swift-arc-concurrency",
+      "path": "skills/swift-arc-concurrency/SKILL.md",
+      "tokens": 472,
+      "sha256_prefix": "fe44e53b2302e04e",
+      "chain_with": [
+        "rust-ownership-nostd",
+        "kotlin-coroutines-multiplatform",
+        "dart-isolates-aot"
+      ],
+      "description": "Swift 6 strict concurrency (`Sendable`, `actor` isolation), ARC deterministic reference management, and `Span`/`UnsafeBufferPointer` safety."
+    },
+    {
+      "id": "ISS-020",
+      "name": "dart-isolates-aot",
+      "path": "skills/dart-isolates-aot/SKILL.md",
+      "tokens": 462,
+      "sha256_prefix": "66739178bc413505",
+      "chain_with": [
+        "typescript-sound-types",
+        "kotlin-coroutines-multiplatform",
+        "swift-arc-concurrency"
+      ],
+      "description": "Dart 3 sound null-safety, exhaustive sealed classes/patterns, Isolate.run zero-copy message passing, and AOT native compilation."
+    },
+    {
+      "id": "ISS-021",
+      "name": "python-deterministic-typing",
+      "path": "skills/python-deterministic-typing/SKILL.md",
+      "tokens": 488,
+      "sha256_prefix": "524d8387ba4938e1",
+      "chain_with": [
+        "zero-leakage-feature-pipelines",
+        "svd-qr-cholesky-conditioned-linalg",
+        "typescript-sound-types"
+      ],
+      "description": "Python 3.11+ strict PEP 484/695 typing, frozen slotted dataclasses, vectorized NumPy/PyTorch tensor ops, and async TaskGroup safety."
+    },
+    {
+      "id": "ISS-022",
+      "name": "javascript-v8-eventloop",
+      "path": "skills/javascript-v8-eventloop/SKILL.md",
+      "tokens": 483,
+      "sha256_prefix": "9493a64f30051c1c",
+      "chain_with": [
+        "typescript-sound-types",
+        "accessibility-tree-dom-distillation",
+        "wasm-llvm-ir-lowering"
+      ],
+      "description": "JavaScript ES2024+ V8 hidden-class (monomorphic IC) optimization, microtask/event-loop scheduling, AbortController, and TypedArrays."
+    },
+    {
+      "id": "ISS-023",
+      "name": "typescript-sound-types",
+      "path": "skills/typescript-sound-types/SKILL.md",
+      "tokens": 490,
+      "sha256_prefix": "ea9da84c6067cf2b",
+      "chain_with": [
+        "javascript-v8-eventloop",
+        "accessibility-tree-dom-distillation",
+        "zero-injection-context-parsers"
+      ],
+      "description": "TypeScript 5.x strict soundness (`noUncheckedIndexedAccess`, `exactOptionalPropertyTypes`), branded types, and discriminated unions."
+    },
+    {
+      "id": "ISS-024",
+      "name": "ruby-yjit-metaprogramming",
+      "path": "skills/ruby-yjit-metaprogramming/SKILL.md",
+      "tokens": 475,
+      "sha256_prefix": "557a3a6bf9f957e3",
+      "chain_with": [
+        "elixir-otp-supervision",
+        "python-deterministic-typing",
+        "sql-query-planner-acid"
+      ],
+      "description": "Ruby 3.3+ YJIT monomorphic call-site optimization, frozen string literals, Ractor isolation, and deterministic Enumerator pipelines."
+    },
+    {
+      "id": "ISS-025",
+      "name": "php-jit-strict-types",
+      "path": "skills/php-jit-strict-types/SKILL.md",
+      "tokens": 465,
+      "sha256_prefix": "17bef95f4a0b6e9a",
+      "chain_with": [
+        "sql-query-planner-acid",
+        "zero-injection-context-parsers",
+        "typescript-sound-types"
+      ],
+      "description": "PHP 8.3+ `declare(strict_types=1)`, `readonly class` DTOs, backed enums, PDO prepared statements, and Fiber/OPcache optimization."
+    },
+    {
+      "id": "ISS-026",
+      "name": "lua-luajit-embedding",
+      "path": "skills/lua-luajit-embedding/SKILL.md",
+      "tokens": 476,
+      "sha256_prefix": "2a6d05f1344a1480",
+      "chain_with": [
+        "c-systems-kernel",
+        "javascript-v8-eventloop",
+        "wasm-llvm-ir-lowering"
+      ],
+      "description": "Lua 5.4 / LuaJIT 2.1 NYI trace-compiler optimization, `local` register allocation, C API stack balance, and sandboxed environments."
+    },
+    {
+      "id": "ISS-027",
+      "name": "perl-text-systems",
+      "path": "skills/perl-text-systems/SKILL.md",
+      "tokens": 469,
+      "sha256_prefix": "95218b6b3a9714d3",
+      "chain_with": [
+        "bash-posix-hardened",
+        "zero-injection-context-parsers",
+        "python-deterministic-typing"
+      ],
+      "description": "Modern Perl 5.38+ (`use v5.38; use strict; use warnings;`), taint mode (`-T`), 3-arg `open`, lexical subroutines, and regex DFA bounds."
+    },
+    {
+      "id": "ISS-028",
+      "name": "bash-posix-hardened",
+      "path": "skills/bash-posix-hardened/SKILL.md",
+      "tokens": 476,
+      "sha256_prefix": "a9152dfa5fec2668",
+      "chain_with": [
+        "linux-from-scratch-bootstrap",
+        "immutable-os-init-containers",
+        "hermetic-bazel-nix-ci-pipelines"
+      ],
+      "description": "Hardened Bash / POSIX shell scripting (`set -Eeuo pipefail`), NUL-delimited path handling, atomic lockdirs, and `shellcheck` compliance."
+    },
+    {
+      "id": "ISS-029",
+      "name": "powershell-object-pipeline",
+      "path": "skills/powershell-object-pipeline/SKILL.md",
+      "tokens": 472,
+      "sha256_prefix": "04c91d62a28013a6",
+      "chain_with": [
+        "bash-posix-hardened",
+        "csharp-dotnet-simd",
+        "oauth2-mtls-zero-trust-auth"
+      ],
+      "description": "PowerShell 7+ (`Set-StrictMode -Version Latest`), strongly typed CmdletBinding pipelines, `$ErrorActionPreference = 'Stop'`, and JEA security."
+    },
+    {
+      "id": "ISS-030",
+      "name": "sql-query-planner-acid",
+      "path": "skills/sql-query-planner-acid/SKILL.md",
+      "tokens": 515,
+      "sha256_prefix": "a0ddb01c0229e7af",
+      "chain_with": [
+        "btree-lsm-wal-storage-engines",
+        "mvcc-ssi-acid-transaction-managers",
+        "zero-injection-context-parsers"
+      ],
+      "description": "PostgreSQL/SQLite/MySQL sargable indexing, MVCC isolation levels, window functions, CTEs, and zero-lock online schema migrations."
+    },
+    {
+      "id": "ISS-031",
+      "name": "haskell-ghc-laziness-types",
+      "path": "skills/haskell-ghc-laziness-types/SKILL.md",
+      "tokens": 484,
+      "sha256_prefix": "372124fe07170a45",
+      "chain_with": [
+        "hindley-milner-bidirectional-types",
+        "ocaml-modules-effects",
+        "scala-typelevel-akka"
+      ],
+      "description": "GHC Haskell strictness control (`BangPatterns`/`StrictData`), GADTs/type families, STM concurrency, and fusion/space-leak elimination."
+    },
+    {
+      "id": "ISS-032",
+      "name": "ocaml-modules-effects",
+      "path": "skills/ocaml-modules-effects/SKILL.md",
+      "tokens": 472,
+      "sha256_prefix": "ff64d3cfe38f83ce",
+      "chain_with": [
+        "hindley-milner-bidirectional-types",
+        "haskell-ghc-laziness-types",
+        "rust-ownership-nostd"
+      ],
+      "description": "OCaml 5.x algebraic effects, multicore domains, functors/signature abstraction, tail-modulo-cons (`[@tail_mod_cons]`), and unboxed floats."
+    },
+    {
+      "id": "ISS-033",
+      "name": "fsharp-algebraic-async",
+      "path": "skills/fsharp-algebraic-async/SKILL.md",
+      "tokens": 461,
+      "sha256_prefix": "c690d24deb509648",
+      "chain_with": [
+        "csharp-dotnet-simd",
+        "ocaml-modules-effects",
+        "haskell-ghc-laziness-types"
+      ],
+      "description": "F# 8 algebraic domain modeling (Discriminated Unions, Units of Measure), `Async`/`Task` computation expressions, and `[<Struct>]` records."
+    },
+    {
+      "id": "ISS-034",
+      "name": "elixir-otp-supervision",
+      "path": "skills/elixir-otp-supervision/SKILL.md",
+      "tokens": 496,
+      "sha256_prefix": "3f0b70473591ff11",
+      "chain_with": [
+        "erlang-beam-fault-tolerance",
+        "raft-paxos-consensus-replication",
+        "grpc-http3-backpressure-load-shedding"
+      ],
+      "description": "Elixir / OTP supervision trees, GenServer non-blocking callbacks, ETS concurrent read tables, and binary pattern matching."
+    },
+    {
+      "id": "ISS-035",
+      "name": "erlang-beam-fault-tolerance",
+      "path": "skills/erlang-beam-fault-tolerance/SKILL.md",
+      "tokens": 500,
+      "sha256_prefix": "1ea870fd8d90b7a9",
+      "chain_with": [
+        "elixir-otp-supervision",
+        "raft-paxos-consensus-replication",
+        "crdt-hlc-causal-consistency"
+      ],
+      "description": "Erlang/OTP 26+ BEAM soft-realtime scheduling, selective receive optimization, monitor/link fault isolation, and `:persistent_term`."
+    },
+    {
+      "id": "ISS-036",
+      "name": "common-lisp-clos-macros",
+      "path": "skills/common-lisp-clos-macros/SKILL.md",
+      "tokens": 503,
+      "sha256_prefix": "19c0c4170da82970",
+      "chain_with": [
+        "scheme-continuations-hygiene",
+        "racket-language-oriented",
+        "clojure-persistent-stm"
+      ],
+      "description": "ANSI Common Lisp (SBCL) type declarations (`(declare (type fixnum ...))`), hygienic `gensym` macros, CLOS generic dispatch, and restart conditions."
+    },
+    {
+      "id": "ISS-037",
+      "name": "scheme-continuations-hygiene",
+      "path": "skills/scheme-continuations-hygiene/SKILL.md",
+      "tokens": 454,
+      "sha256_prefix": "403c46d193cf3d70",
+      "chain_with": [
+        "racket-language-oriented",
+        "common-lisp-clos-macros",
+        "lexer-pratt-lr-glr-parsers"
+      ],
+      "description": "R6RS/R7RS Scheme proper tail recursion, hygienic `syntax-rules`/`syntax-case` macros, `dynamic-wind` resource safety, and numeric tower."
+    },
+    {
+      "id": "ISS-038",
+      "name": "racket-language-oriented",
+      "path": "skills/racket-language-oriented/SKILL.md",
+      "tokens": 506,
+      "sha256_prefix": "5a6e67304b9f37f4",
+      "chain_with": [
+        "scheme-continuations-hygiene",
+        "hindley-milner-bidirectional-types",
+        "lexer-pratt-lr-glr-parsers"
+      ],
+      "description": "Racket language-oriented programming (`#lang`), Typed Racket occurrence typing, higher-order behavioral contracts (`->i`), and custodians."
+    },
+    {
+      "id": "ISS-039",
+      "name": "clojure-persistent-stm",
+      "path": "skills/clojure-persistent-stm/SKILL.md",
+      "tokens": 509,
+      "sha256_prefix": "82b065b037f7b252",
+      "chain_with": [
+        "java-low-latency-jvm",
+        "scala-typelevel-akka",
+        "common-lisp-clos-macros"
+      ],
+      "description": "Clojure 32-way persistent HAMT data structures, Transducers, STM (`dosync`/`ref`), `core.async` bounded channels, and zero-reflection JVM."
+    },
+    {
+      "id": "ISS-040",
+      "name": "prolog-unification-constraints",
+      "path": "skills/prolog-unification-constraints/SKILL.md",
+      "tokens": 510,
+      "sha256_prefix": "17a92efc6a5b83d3",
+      "chain_with": [
+        "z3-angr-symbolic-concolic-execution",
+        "induction-contradiction-coq-lean-proofs",
+        "ltl-mission-planning-contingencies"
+      ],
+      "description": "ISO/SWI-Prolog Horn-clause unification, CLP(FD)/CLP(Q) constraint logic programming, tabling (`:- table`), and steadfast predicates."
+    },
+    {
+      "id": "ISS-041",
+      "name": "julia-multiple-dispatch-llvm",
+      "path": "skills/julia-multiple-dispatch-llvm/SKILL.md",
+      "tokens": 502,
+      "sha256_prefix": "153b21eb763a41ce",
+      "chain_with": [
+        "fortran-modern-hpc",
+        "svd-qr-cholesky-conditioned-linalg",
+        "cuda-cpp-warp-tensor"
+      ],
+      "description": "Julia type-stable multiple dispatch (`@code_warntype`), column-major `@views`/`@inbounds`/`@simd` kernels, and zero-allocation StaticArrays."
+    },
+    {
+      "id": "ISS-042",
+      "name": "r-vectorized-statistics",
+      "path": "skills/r-vectorized-statistics/SKILL.md",
+      "tokens": 477,
+      "sha256_prefix": "83245c5af359bc50",
+      "chain_with": [
+        "mcmc-variational-bayesian-inference",
+        "ablation-power-p-hacking-audit",
+        "python-deterministic-typing"
+      ],
+      "description": "R vectorized array/matrix computing, `data.table` reference semantics, `vapply` type-safe iteration, and numerical statistical hygiene."
+    },
+    {
+      "id": "ISS-043",
+      "name": "matlab-octave-matrix-dsp",
+      "path": "skills/matlab-octave-matrix-dsp/SKILL.md",
+      "tokens": 487,
+      "sha256_prefix": "27e4ce13c929018b",
+      "chain_with": [
+        "fortran-modern-hpc",
+        "fir-iir-fft-kalman-dsp-pipelines",
+        "pid-cascade-antiwindup-loops"
+      ],
+      "description": "MATLAB / GNU Octave column-major vectorization, `arguments` validation blocks, `bsxfun`/implicit expansion, and conditioned matrix solvers."
+    },
+    {
+      "id": "ISS-044",
+      "name": "cuda-cpp-warp-tensor",
+      "path": "skills/cuda-cpp-warp-tensor/SKILL.md",
+      "tokens": 520,
+      "sha256_prefix": "9f486b542652235b",
+      "chain_with": [
+        "triton-cutlass-fused-gpu-kernels",
+        "opencl-heterogeneous-kernels",
+        "roofline-ilp-simd-optimization"
+      ],
+      "description": "CUDA C++ coalesced memory access, shared-memory bank-conflict padding, warp-level `__shfl_sync` reductions, and Tensor Core WMMA/MMA."
+    },
+    {
+      "id": "ISS-045",
+      "name": "opencl-heterogeneous-kernels",
+      "path": "skills/opencl-heterogeneous-kernels/SKILL.md",
+      "tokens": 513,
+      "sha256_prefix": "1abe5234f631619e",
+      "chain_with": [
+        "cuda-cpp-warp-tensor",
+        "glsl-hlsl-gpu-shaders",
+        "roofline-ilp-simd-optimization"
+      ],
+      "description": "OpenCL C / SYCL heterogeneous compute, work-group local memory barriers, vector load/store (`vload4`/`vstore4`), and event DAG synchronization."
+    },
+    {
+      "id": "ISS-046",
+      "name": "glsl-hlsl-gpu-shaders",
+      "path": "skills/glsl-hlsl-gpu-shaders/SKILL.md",
+      "tokens": 479,
+      "sha256_prefix": "43f6e390141d6ea0",
+      "chain_with": [
+        "cuda-cpp-warp-tensor",
+        "opencl-heterogeneous-kernels",
+        "odin-data-oriented"
+      ],
+      "description": "GLSL 460 / HLSL SM 6.6 Vulkan/DX12 compute & graphics shaders, std140/std430 buffer alignment, wave intrinsics, and derivative uniformity."
+    },
+    {
+      "id": "ISS-047",
+      "name": "verilog-rtl-synthesis",
+      "path": "skills/verilog-rtl-synthesis/SKILL.md",
+      "tokens": 530,
+      "sha256_prefix": "358e365b615ceb0a",
+      "chain_with": [
+        "systemverilog-uvm-assertions",
+        "vhdl-deterministic-rtl",
+        "arm-cortex-m-baremetal-cmsis"
+      ],
+      "description": "IEEE 1364-2005 synthesizable Verilog RTL, non-blocking (`<=`) sequential vs blocking (`=`) combinational rules, and CDC synchronizers."
+    },
+    {
+      "id": "ISS-048",
+      "name": "systemverilog-uvm-assertions",
+      "path": "skills/systemverilog-uvm-assertions/SKILL.md",
+      "tokens": 506,
+      "sha256_prefix": "ea4d33b6340e4abf",
+      "chain_with": [
+        "verilog-rtl-synthesis",
+        "vhdl-deterministic-rtl",
+        "z3-angr-symbolic-concolic-execution"
+      ],
+      "description": "IEEE 1800-2017 SystemVerilog RTL (`always_ff`, `always_comb`, `logic`), SVA concurrent assertions, AXI4/valid-ready skid buffers, and UVM."
+    },
+    {
+      "id": "ISS-049",
+      "name": "vhdl-deterministic-rtl",
+      "path": "skills/vhdl-deterministic-rtl/SKILL.md",
+      "tokens": 491,
+      "sha256_prefix": "ec7d53e73a1724cb",
+      "chain_with": [
+        "verilog-rtl-synthesis",
+        "systemverilog-uvm-assertions",
+        "spark-formal-verification"
+      ],
+      "description": "IEEE 1076-2008 VHDL synthesizable RTL, `ieee.numeric_std` (`unsigned`/`signed`), single-process/two-process FSMs, and generic packages."
+    },
+    {
+      "id": "ISS-050",
+      "name": "wasm-llvm-ir-lowering",
+      "path": "skills/wasm-llvm-ir-lowering/SKILL.md",
+      "tokens": 519,
+      "sha256_prefix": "f4e81aa4dafd4a72",
+      "chain_with": [
+        "ssa-construction-dominance-frontier",
+        "dataflow-alias-loop-optimizations",
+        "rust-ownership-nostd"
+      ],
+      "description": "WebAssembly (Wasm Core 2.0 / WASI) linear memory safety and LLVM IR SSA (`getelementptr inbounds`, `phi`, Dominance, and `opt -passes=verify`)."
+    },
+    {
+      "id": "ISS-051",
+      "name": "os-microkernel-capabilities",
+      "path": "skills/os-microkernel-capabilities/SKILL.md",
+      "tokens": 521,
+      "sha256_prefix": "460257e1947f48b2",
+      "chain_with": [
+        "virtual-memory-cow-slab",
+        "smp-scheduler-cfs-eevdf",
+        "seccomp-landlock-namespace-jails"
+      ],
+      "description": "seL4/Fuchsia-style capability-based microkernels, CNode/CSpace object tables, synchronous IPC fastpaths, and user-space driver isolation."
+    },
+    {
+      "id": "ISS-052",
+      "name": "uefi-limine-multiboot",
+      "path": "skills/uefi-limine-multiboot/SKILL.md",
+      "tokens": 516,
+      "sha256_prefix": "92efca13628ee65c",
+      "chain_with": [
+        "virtual-memory-cow-slab",
+        "multi-arch-hal-bringup",
+        "x86-64-avx-assembly"
+      ],
+      "description": "UEFI PE32+ boot applications, Limine/Multiboot2 protocols, Higher-Half Direct Map (HHDM) 4/5-level paging setup, and ACPI/MADT/FDT parsing."
+    },
+    {
+      "id": "ISS-053",
+      "name": "virtual-memory-cow-slab",
+      "path": "skills/virtual-memory-cow-slab/SKILL.md",
+      "tokens": 523,
+      "sha256_prefix": "88901de40cfc830f",
+      "chain_with": [
+        "os-microkernel-capabilities",
+        "smp-scheduler-cfs-eevdf",
+        "c-systems-kernel"
+      ],
+      "description": "Physical Buddy Allocator, 4/5-level VMM page tables, Copy-on-Write (CoW) reference-counted faults, Slab/SLUB caches, and SMP TLB shootdowns."
+    },
+    {
+      "id": "ISS-054",
+      "name": "smp-scheduler-cfs-eevdf",
+      "path": "skills/smp-scheduler-cfs-eevdf/SKILL.md",
+      "tokens": 517,
+      "sha256_prefix": "ddbbd4f425ab68a1",
+      "chain_with": [
+        "interrupt-safe-lockfree-rcu",
+        "rtos-rma-edf-schedulability",
+        "virtual-memory-cow-slab"
+      ],
+      "description": "SMP preemptive task scheduling (EEVDF/CFS virtual runtime, O(1) RT bitmap), per-CPU runqueues, work-stealing, and context-switch assembly."
+    },
+    {
+      "id": "ISS-055",
+      "name": "vfs-journaling-cow-filesystems",
+      "path": "skills/vfs-journaling-cow-filesystems/SKILL.md",
+      "tokens": 536,
+      "sha256_prefix": "2dda340ead2db5b6",
+      "chain_with": [
+        "btree-lsm-wal-storage-engines",
+        "pcie-nvme-virtio-dma-drivers",
+        "c-systems-kernel"
+      ],
+      "description": "VFS dentry/inode/page caches, write-ahead journaling (JBD2 ordered mode), Copy-on-Write B-tree filesystems, and crash-consistency barriers."
+    },
+    {
+      "id": "ISS-056",
+      "name": "pcie-nvme-virtio-dma-drivers",
+      "path": "skills/pcie-nvme-virtio-dma-drivers/SKILL.md",
+      "tokens": 510,
+      "sha256_prefix": "3c80c1481c81bfeb",
+      "chain_with": [
+        "interrupt-safe-lockfree-rcu",
+        "virtual-memory-cow-slab",
+        "stm32-dma-timer-peripherals"
+      ],
+      "description": "PCIe BAR MMIO & MSI-X interrupts, NVMe Submission/Completion queue pairs, VirtIO split/packed rings, and IOMMU DMA coherency."
+    },
+    {
+      "id": "ISS-057",
+      "name": "interrupt-safe-lockfree-rcu",
+      "path": "skills/interrupt-safe-lockfree-rcu/SKILL.md",
+      "tokens": 516,
+      "sha256_prefix": "fed959d68b96e762",
+      "chain_with": [
+        "smp-scheduler-cfs-eevdf",
+        "c-systems-kernel"
+      ],
+      "description": "Kernel synchronization hierarchy (spinlock_irqsave, mutex, rwsem, seqlock, RCU grace periods), lockdep DAG ordering, and memory barriers."
+    },
+    {
+      "id": "ISS-058",
+      "name": "multi-arch-hal-bringup",
+      "path": "skills/multi-arch-hal-bringup/SKILL.md",
+      "tokens": 519,
+      "sha256_prefix": "83c6dd5c0619531f",
+      "chain_with": [
+        "x86-64-avx-assembly",
+        "arm-aarch64-neon-assembly",
+        "riscv-rv64gc-assembly"
+      ],
+      "description": "Multi-architecture Kernel Hardware Abstraction Layer (HAL) across x86-64, AArch64, and RISC-V64 (`arch/` interface, IPIs, timers, MMU traits)."
+    },
+    {
+      "id": "ISS-059",
+      "name": "ipc-zero-copy-ringbuffers",
+      "path": "skills/ipc-zero-copy-ringbuffers/SKILL.md",
+      "tokens": 549,
+      "sha256_prefix": "9a34d9e048f6d951",
+      "chain_with": [
+        "interrupt-safe-lockfree-rcu",
+        "io-uring-epoll-zero-copy-networking",
+        "ros2-dds-qos-realtime-executors"
+      ],
+      "description": "Lock-free SPSC/MPMC shared-memory ring buffers, eventfd/futex adaptive wakeups, page-flipping zero-copy IPC, and capability descriptor passing."
+    },
+    {
+      "id": "ISS-060",
+      "name": "kernel-crash-dump-kprobes",
+      "path": "skills/kernel-crash-dump-kprobes/SKILL.md",
+      "tokens": 535,
+      "sha256_prefix": "b5f242bb60758081",
+      "chain_with": [
+        "elf-pe-macho-binary-triage",
+        "linux-kernel-modules-ebpf-lsm",
+        "binary-search-git-bisect-root-cause"
+      ],
+      "description": "Kernel panic/oops stack unwinder (DWARF `.eh_frame`/ORC), kdump/vmcore crash capture, kprobes/ftrace dynamic instrumentation, and kgdb."
+    },
+    {
+      "id": "ISS-061",
+      "name": "linux-from-scratch-bootstrap",
+      "path": "skills/linux-from-scratch-bootstrap/SKILL.md",
+      "tokens": 552,
+      "sha256_prefix": "9a046565ce15608b",
+      "chain_with": [
+        "musl-glibc-relibc-elf-abi",
+        "immutable-os-init-containers",
+        "hermetic-bazel-nix-ci-pipelines"
+      ],
+      "description": "Cross-toolchain bootstrapping (`binutils` -> Stage-1 `gcc` -> `linux-headers` -> `glibc`/`musl` -> Stage-2 `gcc`), sysroot isolation, and initramfs."
+    },
+    {
+      "id": "ISS-062",
+      "name": "linux-kernel-modules-ebpf-lsm",
+      "path": "skills/linux-kernel-modules-ebpf-lsm/SKILL.md",
+      "tokens": 555,
+      "sha256_prefix": "b33491ab77149172",
+      "chain_with": [
+        "interrupt-safe-lockfree-rcu",
+        "seccomp-landlock-namespace-jails",
+        "distributed-tracing-ebpf-flamegraphs"
+      ],
+      "description": "Linux loadable kernel modules (LKM), CO-RE eBPF programs (tracepoints, kprobes, XDP, LSM hooks), verifier bounds proofs, and ringbuf telemetry."
+    },
+    {
+      "id": "ISS-063",
+      "name": "musl-glibc-relibc-elf-abi",
+      "path": "skills/musl-glibc-relibc-elf-abi/SKILL.md",
+      "tokens": 520,
+      "sha256_prefix": "99b8e58f446676ee",
+      "chain_with": [
+        "elf-pe-macho-linker-relocations",
+        "c-systems-kernel",
+        "linux-from-scratch-bootstrap"
+      ],
+      "description": "Linux userspace C libraries (musl, glibc, relibc), System V ELF64 dynamic linking (`GOT`/`PLT`, `LD_AUDIT`), thread-local storage (`TLS`), and `vDSO`."
+    },
+    {
+      "id": "ISS-064",
+      "name": "wayland-compositor-drm-kms",
+      "path": "skills/wayland-compositor-drm-kms/SKILL.md",
+      "tokens": 505,
+      "sha256_prefix": "c638e9b13356b9ea",
+      "chain_with": [
+        "ipc-zero-copy-ringbuffers",
+        "glsl-hlsl-gpu-shaders",
+        "c-systems-kernel"
+      ],
+      "description": "Wayland protocol (`wl_Surface`, `xdg_shell`, `linux-dmabuf`), DRM/KMS atomic modesetting, GBM/EGL zero-copy scanout, and libinput event loops."
+    },
+    {
+      "id": "ISS-065",
+      "name": "immutable-os-init-containers",
+      "path": "skills/immutable-os-init-containers/SKILL.md",
+      "tokens": 536,
+      "sha256_prefix": "e7f07d82bd16e2b5",
+      "chain_with": [
+        "seccomp-landlock-namespace-jails",
+        "linux-from-scratch-bootstrap",
+        "slsa-sbom-reproducible-supply-chain"
+      ],
+      "description": "Immutable Linux OS architectures (dm-verity, Composefs, OverlayFS, OSTree), custom PID 1 init supervisors, and rootless OCI container runtimes."
+    },
+    {
+      "id": "ISS-066",
+      "name": "arm-cortex-m-baremetal-cmsis",
+      "path": "skills/arm-cortex-m-baremetal-cmsis/SKILL.md",
+      "tokens": 586,
+      "sha256_prefix": "605deb19acee6947",
+      "chain_with": [
+        "stm32-dma-timer-peripherals",
+        "rtos-rma-edf-schedulability",
+        "c-systems-kernel"
+      ],
+      "description": "ARM Cortex-M0+/M4/M7/M33 bare-metal firmware, CMSIS-Core startup/linker scripts, NVIC priority grouping, MPU regions, and Fault handlers."
+    },
+    {
+      "id": "ISS-067",
+      "name": "stm32-dma-timer-peripherals",
+      "path": "skills/stm32-dma-timer-peripherals/SKILL.md",
+      "tokens": 585,
+      "sha256_prefix": "97dc5c2ed6868982",
+      "chain_with": [
+        "arm-cortex-m-baremetal-cmsis",
+        "can-fd-spi-i2c-automotive-bus",
+        "pid-cascade-antiwindup-loops"
+      ],
+      "description": "STM32 / MCU circular DMA double-buffering (HT/TC interrupts + UART IDLE), Cortex-M7 D-Cache maintenance, advanced PWM timers, and watchdog safety."
+    },
+    {
+      "id": "ISS-068",
+      "name": "riscv-privileged-csr-firmware",
+      "path": "skills/riscv-privileged-csr-firmware/SKILL.md",
+      "tokens": 536,
+      "sha256_prefix": "f7a643894edaf44f",
+      "chain_with": [
+        "riscv-rv64gc-assembly",
+        "multi-arch-hal-bringup",
+        "arm-cortex-m-baremetal-cmsis"
+      ],
+      "description": "RISC-V Privileged Architecture (M/S/U modes), CSR trap handling (`mtvec`/`mcause`/`mepc`), PMP physical memory protection, and CLINT/PLIC."
+    },
+    {
+      "id": "ISS-069",
+      "name": "rtos-rma-edf-schedulability",
+      "path": "skills/rtos-rma-edf-schedulability/SKILL.md",
+      "tokens": 607,
+      "sha256_prefix": "da5b39332db7ad6f",
+      "chain_with": [
+        "arm-cortex-m-baremetal-cmsis",
+        "smp-scheduler-cfs-eevdf",
+        "iso26262-asil-fmea-fault-watchdogs"
+      ],
+      "description": "Real-Time Operating Systems (FreeRTOS/Zephyr/ThreadX), Rate-Monotonic & Response-Time Analysis (RTA), Priority Inheritance mutexes, and zero-jitter tasks."
+    },
+    {
+      "id": "ISS-070",
+      "name": "can-fd-spi-i2c-automotive-bus",
+      "path": "skills/can-fd-spi-i2c-automotive-bus/SKILL.md",
+      "tokens": 575,
+      "sha256_prefix": "7129488ba88952d4",
+      "chain_with": [
+        "stm32-dma-timer-peripherals",
+        "adas-sotif-odd-monitoring",
+        "iso26262-asil-fmea-fault-watchdogs"
+      ],
+      "description": "Automotive & embedded deterministic fieldbuses (CAN 2.0B / CAN-FD, SPI DMA, I2C bus-recovery, J1939/UDS/DroneCAN, and CRC/E2E protection)."
+    },
+    {
+      "id": "ISS-071",
+      "name": "lexer-pratt-lr-glr-parsers",
+      "path": "skills/lexer-pratt-lr-glr-parsers/SKILL.md",
+      "tokens": 561,
+      "sha256_prefix": "945f1af52abf06c5",
+      "chain_with": [
+        "hindley-milner-bidirectional-types",
+        "ssa-construction-dominance-frontier",
+        "zero-injection-context-parsers"
+      ],
+      "description": "Zero-copy DFA lexers, Pratt TDOP expression parsers, LR(1)/LALR/GLR grammar engines, error-recovery synchronization, and lossless CST/ASTs."
+    },
+    {
+      "id": "ISS-072",
+      "name": "hindley-milner-bidirectional-types",
+      "path": "skills/hindley-milner-bidirectional-types/SKILL.md",
+      "tokens": 558,
+      "sha256_prefix": "8f46fe5d2d36ae69",
+      "chain_with": [
+        "ownership-borrow-region-checkers",
+        "lexer-pratt-lr-glr-parsers",
+        "haskell-ghc-laziness-types"
+      ],
+      "description": "Algorithm W / Constraint-based Hindley-Milner type inference, Bidirectional Typing (`Synth` vs `Check`), Row Polymorphism, and Pattern Exhaustiveness."
+    },
+    {
+      "id": "ISS-073",
+      "name": "ownership-borrow-region-checkers",
+      "path": "skills/ownership-borrow-region-checkers/SKILL.md",
+      "tokens": 544,
+      "sha256_prefix": "6704dd9e6f760fca",
+      "chain_with": [
+        "rust-ownership-nostd",
+        "hindley-milner-bidirectional-types",
+        "ssa-construction-dominance-frontier"
+      ],
+      "description": "Affine/linear move semantics, Non-Lexical Lifetimes (NLL) CFG region inference, aliasability XOR mutability (`&T` vs `&mut T`), and effect systems."
+    },
+    {
+      "id": "ISS-074",
+      "name": "ssa-construction-dominance-frontier",
+      "path": "skills/ssa-construction-dominance-frontier/SKILL.md",
+      "tokens": 555,
+      "sha256_prefix": "a622778ca39db485",
+      "chain_with": [
+        "dataflow-alias-loop-optimizations",
+        "wasm-llvm-ir-lowering",
+        "ssa-lifting-type-reconstruction"
+      ],
+      "description": "CFG construction, Lengauer-Tarjan / Cooper-Harvey-Kennedy Dominator Trees, Dominance Frontiers, Cytron/Braun minimal SSA (`phi` placement), and CSSA."
+    },
+    {
+      "id": "ISS-075",
+      "name": "dataflow-alias-loop-optimizations",
+      "path": "skills/dataflow-alias-loop-optimizations/SKILL.md",
+      "tokens": 589,
+      "sha256_prefix": "30544d58b6406cfa",
+      "chain_with": [
+        "ssa-construction-dominance-frontier",
+        "polyhedral-autovectorization-passes",
+        "translation-validation-self-hosting"
+      ],
+      "description": "Compiler optimization passes: SCCP (Sparse Conditional Constant Propagation), GVN, LICM, Inlining, Dead-Code Elimination, and Alias Analysis."
+    },
+    {
+      "id": "ISS-076",
+      "name": "polyhedral-autovectorization-passes",
+      "path": "skills/polyhedral-autovectorization-passes/SKILL.md",
+      "tokens": 565,
+      "sha256_prefix": "14e9b1739e39efa6",
+      "chain_with": [
+        "dataflow-alias-loop-optimizations",
+        "roofline-ilp-simd-optimization",
+        "cuda-cpp-warp-tensor"
+      ],
+      "description": "Loop dependence analysis (Banerjee/Omega tests), Polyhedral affine scheduling (Pluto/ISL), cache tiling, SLP/Loop Auto-Vectorization, and SIMD lowering."
+    },
+    {
+      "id": "ISS-077",
+      "name": "graph-coloring-linear-scan-regalloc",
+      "path": "skills/graph-coloring-linear-scan-regalloc/SKILL.md",
+      "tokens": 595,
+      "sha256_prefix": "6e163727bd86864e",
+      "chain_with": [
+        "ssa-construction-dominance-frontier",
+        "x86-64-avx-assembly",
+        "elf-pe-macho-linker-relocations"
+      ],
+      "description": "Instruction selection (Maximal Munch / tree-pattern BURS), Liveness interference graphs, Chaitin-Briggs/Iterated Register Coalescing, and Linear Scan."
+    },
+    {
+      "id": "ISS-078",
+      "name": "elf-pe-macho-linker-relocations",
+      "path": "skills/elf-pe-macho-linker-relocations/SKILL.md",
+      "tokens": 585,
+      "sha256_prefix": "dba036976566c789",
+      "chain_with": [
+        "musl-glibc-relibc-elf-abi",
+        "elf-pe-macho-binary-triage",
+        "graph-coloring-linear-scan-regalloc"
+      ],
+      "description": "ELF64/PE32+/Mach-O object emission, section merging, symbol resolution, PC-relative/GOT/PLT relocation patching, and DWARF v5 debug info."
+    },
+    {
+      "id": "ISS-079",
+      "name": "precise-gc-safepoints-barriers",
+      "path": "skills/precise-gc-safepoints-barriers/SKILL.md",
+      "tokens": 574,
+      "sha256_prefix": "b2b69a2a68a25f29",
+      "chain_with": [
+        "wasm-llvm-ir-lowering",
+        "java-low-latency-jvm",
+        "go-concurrent-runtime"
+      ],
+      "description": "Generational/Concurrent Garbage Collectors, Tri-Color Marking invariants, SATB/Dijkstra Write Barriers, compiler stackmaps/safepoints, and FFI pinning."
+    },
+    {
+      "id": "ISS-080",
+      "name": "translation-validation-self-hosting",
+      "path": "skills/translation-validation-self-hosting/SKILL.md",
+      "tokens": 606,
+      "sha256_prefix": "4dd55ffc9810f87a",
+      "chain_with": [
+        "dataflow-alias-loop-optimizations",
+        "z3-angr-symbolic-concolic-execution",
+        "linux-from-scratch-bootstrap"
+      ],
+      "description": "Alive2 SMT translation validation, differential compiler fuzzing (Csmith/YARPGen), Diverse Double-Compiling (DDC), and 3-stage self-hosting bootstrap."
+    },
+    {
+      "id": "ISS-081",
+      "name": "elf-pe-macho-binary-triage",
+      "path": "skills/elf-pe-macho-binary-triage/SKILL.md",
+      "tokens": 609,
+      "sha256_prefix": "dc15275708e01b6b",
+      "chain_with": [
+        "x86-arm-riscv-isa-disassembly",
+        "elf-pe-macho-linker-relocations",
+        "malware-sandbox-memory-forensics"
+      ],
+      "description": "Static binary triage across ELF64, PE32+, and Mach-O: section entropy analysis, import/export reconstruction, packer detection, and mitigation audits."
+    },
+    {
+      "id": "ISS-082",
+      "name": "x86-arm-riscv-isa-disassembly",
+      "path": "skills/x86-arm-riscv-isa-disassembly/SKILL.md",
+      "tokens": 568,
+      "sha256_prefix": "14ce77f87c223e4c",
+      "chain_with": [
+        "ssa-lifting-type-reconstruction",
+        "elf-pe-macho-binary-triage",
+        "x86-64-avx-assembly"
+      ],
+      "description": "Recursive-descent vs linear-sweep disassembly across x86-64, AArch64, and RISC-V, jump-table recovery, ABI calling-convention analysis, and CFG lifting."
+    },
+    {
+      "id": "ISS-083",
+      "name": "ssa-lifting-type-reconstruction",
+      "path": "skills/ssa-lifting-type-reconstruction/SKILL.md",
+      "tokens": 590,
+      "sha256_prefix": "74ea21a6b80b169b",
+      "chain_with": [
+        "ssa-construction-dominance-frontier",
+        "x86-arm-riscv-isa-disassembly",
+        "mba-control-flow-deobfuscation"
+      ],
+      "description": "Binary-to-SSA IR lifting (Ghidra P-Code / Binary Ninja LLIL-HLIL), stack-frame variable recovery, structural control-flow structuring, and constraint type recovery."
+    },
+    {
+      "id": "ISS-084",
+      "name": "frida-pin-dynamic-instrumentation",
+      "path": "skills/frida-pin-dynamic-instrumentation/SKILL.md",
+      "tokens": 556,
+      "sha256_prefix": "b0dae1c924362063",
+      "chain_with": [
+        "elf-pe-macho-binary-triage",
+        "mba-control-flow-deobfuscation",
+        "kernel-crash-dump-kprobes"
+      ],
+      "description": "Dynamic Binary Instrumentation (DBI) with Frida/Pin/DynamoRIO, inline trampolines, GDB/QEMU hardware watchpoints, and anti-debug-safe tracing."
+    },
+    {
+      "id": "ISS-085",
+      "name": "firmware-binwalk-jtag-extraction",
+      "path": "skills/firmware-binwalk-jtag-extraction/SKILL.md",
+      "tokens": 585,
+      "sha256_prefix": "94f616c3001cd10f",
+      "chain_with": [
+        "arm-cortex-m-baremetal-cmsis",
+        "elf-pe-macho-binary-triage",
+        "riscv-privileged-csr-firmware"
+      ],
+      "description": "Embedded firmware extraction (SquashFS, UBIFS, JFFS2, U-Boot uImage/FIT, raw MCU flash), base-address recovery, SVD register mapping, and QEMU emulation."
+    },
+    {
+      "id": "ISS-086",
+      "name": "network-protocol-framing-reversing",
+      "path": "skills/network-protocol-framing-reversing/SKILL.md",
+      "tokens": 594,
+      "sha256_prefix": "e59a6aef16dc369a",
+      "chain_with": [
+        "length-prefixed-binary-parsers",
+        "frida-pin-dynamic-instrumentation",
+        "elf-pe-macho-binary-triage"
+      ],
+      "description": "Proprietary binary & encrypted network protocol reverse engineering, length/TLV/varint framing inference, state-machine reconstruction, and Wireshark dissectors."
+    },
+    {
+      "id": "ISS-087",
+      "name": "mba-control-flow-deobfuscation",
+      "path": "skills/mba-control-flow-deobfuscation/SKILL.md",
+      "tokens": 609,
+      "sha256_prefix": "b25afec13692dd2c",
+      "chain_with": [
+        "z3-angr-symbolic-concolic-execution",
+        "ssa-lifting-type-reconstruction",
+        "dataflow-alias-loop-optimizations"
+      ],
+      "description": "Deobfuscation of Mixed Boolean-Arithmetic (MBA) expressions, opaque predicates, control-flow flattening (CFF), and custom bytecode VM virtualization."
+    },
+    {
+      "id": "ISS-088",
+      "name": "z3-angr-symbolic-concolic-execution",
+      "path": "skills/z3-angr-symbolic-concolic-execution/SKILL.md",
+      "tokens": 567,
+      "sha256_prefix": "3dbbc27e086c631d",
+      "chain_with": [
+        "mba-control-flow-deobfuscation",
+        "libfuzzer-afl-sanitizer-harnesses",
+        "translation-validation-self-hosting"
+      ],
+      "description": "SMT bitvector/array constraint solving (Z3), symbolic & concolic execution, path-explosion mitigation (veritesting), and vulnerability/input synthesis."
+    },
+    {
+      "id": "ISS-089",
+      "name": "bindiff-patch-root-cause-analysis",
+      "path": "skills/bindiff-patch-root-cause-analysis/SKILL.md",
+      "tokens": 579,
+      "sha256_prefix": "54e4e933557b628f",
+      "chain_with": [
+        "elf-pe-macho-binary-triage",
+        "ssa-lifting-type-reconstruction",
+        "spatial-temporal-memory-mitigations"
+      ],
+      "description": "Binary diffing (BinDiff/Diaphora graph isomorphism), security patch analysis (1-day root-cause extraction), and regression invariant verification."
+    },
+    {
+      "id": "ISS-090",
+      "name": "malware-sandbox-memory-forensics",
+      "path": "skills/malware-sandbox-memory-forensics/SKILL.md",
+      "tokens": 602,
+      "sha256_prefix": "b1455da29361985c",
+      "chain_with": [
+        "elf-pe-macho-binary-triage",
+        "seccomp-landlock-namespace-jails",
+        "frida-pin-dynamic-instrumentation"
+      ],
+      "description": "Isolated malware/binary forensics, Linux/Windows memory dump analysis (Volatility/ `/proc/pid/maps`), API call tracing, and YARA signature engineering."
+    },
+    {
+      "id": "ISS-091",
+      "name": "stride-attack-tree-threat-modeling",
+      "path": "skills/stride-attack-tree-threat-modeling/SKILL.md",
+      "tokens": 580,
+      "sha256_prefix": "a5ed51504508c0b9",
+      "chain_with": [
+        "zero-injection-context-parsers",
+        "oauth2-mtls-zero-trust-auth",
+        "seccomp-landlock-namespace-jails"
+      ],
+      "description": "STRIDE threat modeling, Trust-Boundary dataflow decomposition, DREAD/CVSS risk quantification, and defense-in-depth security invariants."
+    },
+    {
+      "id": "ISS-092",
+      "name": "spatial-temporal-memory-mitigations",
+      "path": "skills/spatial-temporal-memory-mitigations/SKILL.md",
+      "tokens": 580,
+      "sha256_prefix": "aee9ee640bcc36cf",
+      "chain_with": [
+        "c-systems-kernel",
+        "rust-ownership-nostd",
+        "libfuzzer-afl-sanitizer-harnesses"
+      ],
+      "description": "Elimination of spatial (OOB read/write, integer wrap) and temporal (Use-After-Free, double-free, uninitialized read) memory vulnerabilities."
+    },
+    {
+      "id": "ISS-093",
+      "name": "zero-injection-context-parsers",
+      "path": "skills/zero-injection-context-parsers/SKILL.md",
+      "tokens": 566,
+      "sha256_prefix": "cd86c9c17f0c3981",
+      "chain_with": [
+        "length-prefixed-binary-parsers",
+        "sql-query-planner-acid",
+        "typescript-sound-types"
+      ],
+      "description": "Structural elimination of SQLi, Command Injection, XSS, Path Traversal, SSRF, and XXE via LangSec parameterized APIs and context-aware encoding."
+    },
+    {
+      "id": "ISS-094",
+      "name": "aead-ecc-pqc-constant-time-crypto",
+      "path": "skills/aead-ecc-pqc-constant-time-crypto/SKILL.md",
+      "tokens": 617,
+      "sha256_prefix": "b06c55af4616f9c1",
+      "chain_with": [
+        "oauth2-mtls-zero-trust-auth",
+        "spatial-temporal-memory-mitigations",
+        "c-systems-kernel"
+      ],
+      "description": "Modern cryptographic engineering: AEAD (AES-256-GCM, ChaCha20-Poly1305, XChaCha20), Ed25519/X25519, ML-KEM/ML-DSA (PQC), Argon2id, and constant-time execution."
+    },
+    {
+      "id": "ISS-095",
+      "name": "length-prefixed-binary-parsers",
+      "path": "skills/length-prefixed-binary-parsers/SKILL.md",
+      "tokens": 599,
+      "sha256_prefix": "ef34de49d4edb717",
+      "chain_with": [
+        "zero-injection-context-parsers",
+        "spatial-temporal-memory-mitigations",
+        "libfuzzer-afl-sanitizer-harnesses"
+      ],
+      "description": "Hardened zero-copy binary protocol & file format parsers (cursor readers, TLV bounds, varint caps, recursion limits, and state validation)."
+    },
+    {
+      "id": "ISS-096",
+      "name": "libfuzzer-afl-sanitizer-harnesses",
+      "path": "skills/libfuzzer-afl-sanitizer-harnesses/SKILL.md",
+      "tokens": 606,
+      "sha256_prefix": "9a0dae7e1cc8eb62",
+      "chain_with": [
+        "length-prefixed-binary-parsers",
+        "z3-angr-symbolic-concolic-execution",
+        "spatial-temporal-memory-mitigations"
+      ],
+      "description": "Coverage-guided fuzzing (`libFuzzer`, `AFL++`, `cargo-fuzz`), structure-aware grammar/protobuf mutators, sanitizer dictionaries, and differential invariants."
+    },
+    {
+      "id": "ISS-097",
+      "name": "oauth2-mtls-zero-trust-auth",
+      "path": "skills/oauth2-mtls-zero-trust-auth/SKILL.md",
+      "tokens": 576,
+      "sha256_prefix": "3307e9e85c59955f",
+      "chain_with": [
+        "aead-ecc-pqc-constant-time-crypto",
+        "stride-attack-tree-threat-modeling",
+        "zero-injection-context-parsers"
+      ],
+      "description": "Zero-Trust authentication & authorization: OAuth 2.1 + PKCE, mTLS workload identity (SPIFFE), WebAuthn/Passkeys, JWT/PASETO verification, and RBAC/ABAC."
+    },
+    {
+      "id": "ISS-098",
+      "name": "seccomp-landlock-namespace-jails",
+      "path": "skills/seccomp-landlock-namespace-jails/SKILL.md",
+      "tokens": 633,
+      "sha256_prefix": "9a3c3e07230f2d2b",
+      "chain_with": [
+        "os-microkernel-capabilities",
+        "immutable-os-init-containers",
+        "linux-kernel-modules-ebpf-lsm"
+      ],
+      "description": "Linux kernel sandboxing: `seccomp-bpf` syscall allowlists, Landlock unprivileged FS ACLs, user/mount/net/pid namespaces, Capabilities, and cgroups v2."
+    },
+    {
+      "id": "ISS-099",
+      "name": "slsa-sbom-reproducible-supply-chain",
+      "path": "skills/slsa-sbom-reproducible-supply-chain/SKILL.md",
+      "tokens": 569,
+      "sha256_prefix": "edd486f5c507f385",
+      "chain_with": [
+        "translation-validation-self-hosting",
+        "hermetic-bazel-nix-ci-pipelines",
+        "linux-from-scratch-bootstrap"
+      ],
+      "description": "Software supply-chain security: SLSA Level 3 provenance, CycloneDX/SPDX SBOMs, Sigstore/Ed25519 artifact signing, and bit-for-bit reproducible builds."
+    },
+    {
+      "id": "ISS-100",
+      "name": "codeql-semgrep-taint-verification",
+      "path": "skills/codeql-semgrep-taint-verification/SKILL.md",
+      "tokens": 564,
+      "sha256_prefix": "e2e407121e9d3abe",
+      "chain_with": [
+        "zero-injection-context-parsers",
+        "spatial-temporal-memory-mitigations",
+        "ssa-construction-dominance-frontier"
+      ],
+      "description": "Static application security testing (SAST), interprocedural Source-to-Sink taint dataflow analysis, dominator sanitizer verification, and variant hunting."
+    },
+    {
+      "id": "ISS-101",
+      "name": "zero-leakage-feature-pipelines",
+      "path": "skills/zero-leakage-feature-pipelines/SKILL.md",
+      "tokens": 535,
+      "sha256_prefix": "3c4c6be08c0b9724",
+      "chain_with": [
+        "gradient-boosted-tabular-ensembles",
+        "probabilistic-calibration-conformal",
+        "python-deterministic-typing"
+      ],
+      "description": "Zero-leakage ML feature engineering, group/temporal train-val-test splitting, out-of-fold target encoding, and deterministic baseline comparison."
+    },
+    {
+      "id": "ISS-102",
+      "name": "gradient-boosted-tabular-ensembles",
+      "path": "skills/gradient-boosted-tabular-ensembles/SKILL.md",
+      "tokens": 539,
+      "sha256_prefix": "53e42fdee719f48f",
+      "chain_with": [
+        "zero-leakage-feature-pipelines",
+        "probabilistic-calibration-conformal",
+        "ablation-power-p-hacking-audit"
+      ],
+      "description": "Gradient Boosted Decision Trees (XGBoost/LightGBM/CatBoost), monotonic/interaction constraints, Optuna purged CV tuning, and SHAP attribution."
+    },
+    {
+      "id": "ISS-103",
+      "name": "probabilistic-calibration-conformal",
+      "path": "skills/probabilistic-calibration-conformal/SKILL.md",
+      "tokens": 561,
+      "sha256_prefix": "7579a018257e60cc",
+      "chain_with": [
+        "zero-leakage-feature-pipelines",
+        "mcmc-variational-bayesian-inference"
+      ],
+      "description": "Probabilistic model calibration (Platt scaling, Isotonic regression, Temperature scaling), Expected Calibration Error (ECE), Brier score, and Conformal Prediction."
+    },
+    {
+      "id": "ISS-104",
+      "name": "transformer-flash-attention-math",
+      "path": "skills/transformer-flash-attention-math/SKILL.md",
+      "tokens": 594,
+      "sha256_prefix": "fe519e8c6afc5978",
+      "chain_with": [
+        "rope-alibi-long-context-mechanics",
+        "paged-attention-kv-cache-engine",
+        "triton-cutlass-fused-gpu-kernels"
+      ],
+      "description": "Causal Scaled Dot-Product & FlashAttention online softmax tiling, Pre-LN RMSNorm residual streams, SwiGLU FFN, and numerical overflow safety."
+    },
+    {
+      "id": "ISS-105",
+      "name": "rope-alibi-long-context-mechanics",
+      "path": "skills/rope-alibi-long-context-mechanics/SKILL.md",
+      "tokens": 575,
+      "sha256_prefix": "0b4f78f626d686be",
+      "chain_with": [
+        "transformer-flash-attention-math",
+        "paged-attention-kv-cache-engine",
+        "fsdp-zero-3d-parallel-training"
+      ],
+      "description": "Rotary Position Embeddings (RoPE), YaRN/NTK-aware frequency scaling, Grouped-Query Attention (GQA/MLA), and ring/context-parallel long sequences."
+    },
+    {
+      "id": "ISS-106",
+      "name": "moe-routing-load-balancing",
+      "path": "skills/moe-routing-load-balancing/SKILL.md",
+      "tokens": 555,
+      "sha256_prefix": "0b8363be48320c24",
+      "chain_with": [
+        "transformer-flash-attention-math",
+        "fsdp-zero-3d-parallel-training",
+        "triton-cutlass-fused-gpu-kernels"
+      ],
+      "description": "Sparse Mixture-of-Experts (MoE) top-k token routing, auxiliary-loss-free load balancing, capacity factors, and expert-parallel all-to-all dispatch."
+    },
+    {
+      "id": "ISS-107",
+      "name": "diffusion-flow-matching-models",
+      "path": "skills/diffusion-flow-matching-models/SKILL.md",
+      "tokens": 577,
+      "sha256_prefix": "01d8e082ce9a834b",
+      "chain_with": [
+        "transformer-flash-attention-math",
+        "rk45-bdf-symplectic-pde-integrators",
+        "vision-language-multimodal-fusion"
+      ],
+      "description": "Score-based Diffusion (DDPM/DDIM/EDM) & Conditional Flow Matching (Rectified Flow), ODE/SDE solvers, SNR log-weighting, and Classifier-Free Guidance."
+    },
+    {
+      "id": "ISS-108",
+      "name": "vision-language-multimodal-fusion",
+      "path": "skills/vision-language-multimodal-fusion/SKILL.md",
+      "tokens": 539,
+      "sha256_prefix": "22740bd0efaf5a76",
+      "chain_with": [
+        "transformer-flash-attention-math",
+        "pinhole-fisheye-camera-calibration"
+      ],
+      "description": "Vision-Language Models (VLMs), ViT patchify/2D-RoPE dynamic resolution, Perceiver/MLP projector alignment, and contrastive InfoNCE loss."
+    },
+    {
+      "id": "ISS-109",
+      "name": "gnn-message-passing-topologies",
+      "path": "skills/gnn-message-passing-topologies/SKILL.md",
+      "tokens": 619,
+      "sha256_prefix": "71ed33ad62565dae",
+      "chain_with": [
+        "svd-qr-cholesky-conditioned-linalg",
+        "se3-so3-lie-algebra-kinematics",
+        "transformer-flash-attention-math"
+      ],
+      "description": "Graph Neural Networks (GCN, GATv2, GIN, E(3)-Equivariant MPNNs), sparse CSR/COO scatter-gather, over-smoothing mitigation, and graph batching."
+    },
+    {
+      "id": "ISS-110",
+      "name": "mechanistic-interpretability-sae",
+      "path": "skills/mechanistic-interpretability-sae/SKILL.md",
+      "tokens": 628,
+      "sha256_prefix": "59cb70852123da6b",
+      "chain_with": [
+        "transformer-flash-attention-math",
+        "ablation-power-p-hacking-audit",
+        "llm-eval-harnesses-contamination-audit"
+      ],
+      "description": "Mechanistic interpretability, residual-stream activation patching, Sparse Autoencoders (TopK/JumpReLU SAEs), steering vectors, and circuit tracing."
+    },
+    {
+      "id": "ISS-111",
+      "name": "paged-attention-kv-cache-engine",
+      "path": "skills/paged-attention-kv-cache-engine/SKILL.md",
+      "tokens": 603,
+      "sha256_prefix": "a91308dc8258aed5",
+      "chain_with": [
+        "speculative-decoding-medusa-draft",
+        "transformer-flash-attention-math",
+        "awq-gptq-fp8-int4-quantization"
+      ],
+      "description": "vLLM/TensorRT-LLM PagedAttention block tables, continuous iteration-level batching, prefix-caching radix trees, and prefill/decode disaggregation."
+    },
+    {
+      "id": "ISS-112",
+      "name": "speculative-decoding-medusa-draft",
+      "path": "skills/speculative-decoding-medusa-draft/SKILL.md",
+      "tokens": 612,
+      "sha256_prefix": "9d5bccfd45e7dff1",
+      "chain_with": [
+        "paged-attention-kv-cache-engine",
+        "structured-grammar-constrained-decoding",
+        "triton-cutlass-fused-gpu-kernels"
+      ],
+      "description": "Lossless Speculative Decoding (Draft-Target rejection sampling), EAGLE/Medusa multi-head drafting, and n-gram prompt lookup acceleration."
+    },
+    {
+      "id": "ISS-113",
+      "name": "awq-gptq-fp8-int4-quantization",
+      "path": "skills/awq-gptq-fp8-int4-quantization/SKILL.md",
+      "tokens": 603,
+      "sha256_prefix": "a276dd3147647c64",
+      "chain_with": [
+        "triton-cutlass-fused-gpu-kernels",
+        "paged-attention-kv-cache-engine",
+        "lora-qlora-dora-peft-finetuning"
+      ],
+      "description": "LLM weight & activation quantization (FP8 E4M3, INT8 SmoothQuant, INT4 AWQ/GPTQ group-wise asymmetric/symmetric), calibration, and Marlin dequant GEMM."
+    },
+    {
+      "id": "ISS-114",
+      "name": "lora-qlora-dora-peft-finetuning",
+      "path": "skills/lora-qlora-dora-peft-finetuning/SKILL.md",
+      "tokens": 608,
+      "sha256_prefix": "95f9e1c577cefa7a",
+      "chain_with": [
+        "awq-gptq-fp8-int4-quantization",
+        "ppo-grpo-dpo-rlhf-alignment",
+        "transformer-flash-attention-math"
+      ],
+      "description": "Parameter-Efficient Fine-Tuning (LoRA, QLoRA NF4 double-quantization, DoRA magnitude-direction decomposition, rsLoRA scaling) and NEFTune/packing."
+    },
+    {
+      "id": "ISS-115",
+      "name": "fsdp-zero-3d-parallel-training",
+      "path": "skills/fsdp-zero-3d-parallel-training/SKILL.md",
+      "tokens": 610,
+      "sha256_prefix": "525e05dbd84b79c9",
+      "chain_with": [
+        "triton-cutlass-fused-gpu-kernels",
+        "moe-routing-load-balancing",
+        "io-uring-epoll-zero-copy-networking"
+      ],
+      "description": "Distributed GPU training across 3D Parallelism (Data/ZeRO-3/FSDP, Tensor Parallelism, Pipeline Parallelism 1F1B), Ring-Attention, and NCCL collectives."
+    },
+    {
+      "id": "ISS-116",
+      "name": "triton-cutlass-fused-gpu-kernels",
+      "path": "skills/triton-cutlass-fused-gpu-kernels/SKILL.md",
+      "tokens": 575,
+      "sha256_prefix": "8d8c1096b4a5eff4",
+      "chain_with": [
+        "cuda-cpp-warp-tensor",
+        "transformer-flash-attention-math",
+        "roofline-ilp-simd-optimization"
+      ],
+      "description": "OpenAI Triton & CUTLASS fused GPU kernels (fused RMSNorm, Cross-Entropy, SwiGLU, RoPE, FlashDecoding), SRAM tiling, and autotuning."
+    },
+    {
+      "id": "ISS-117",
+      "name": "ppo-grpo-dpo-rlhf-alignment",
+      "path": "skills/ppo-grpo-dpo-rlhf-alignment/SKILL.md",
+      "tokens": 660,
+      "sha256_prefix": "8f607285cfba9869",
+      "chain_with": [
+        "lora-qlora-dora-peft-finetuning",
+        "llm-eval-harnesses-contamination-audit",
+        "web-agent-token-budget-compression"
+      ],
+      "description": "LLM post-training alignment: DPO (Direct Preference Optimization), GRPO (Group Relative Policy Optimization), PPO with GAE, and verifiable reward environments."
+    },
+    {
+      "id": "ISS-118",
+      "name": "hybrid-bm25-hnsw-rag-reranking",
+      "path": "skills/hybrid-bm25-hnsw-rag-reranking/SKILL.md",
+      "tokens": 601,
+      "sha256_prefix": "2011e495e34880d6",
+      "chain_with": [
+        "structured-grammar-constrained-decoding",
+        "zero-injection-context-parsers",
+        "sql-query-planner-acid"
+      ],
+      "description": "Production Retrieval-Augmented Generation (RAG): AST/semantic chunking, Hybrid BM25 + Dense HNSW retrieval, Reciprocal Rank Fusion (RRF), and Cross-Encoder reranking."
+    },
+    {
+      "id": "ISS-119",
+      "name": "structured-grammar-constrained-decoding",
+      "path": "skills/structured-grammar-constrained-decoding/SKILL.md",
+      "tokens": 565,
+      "sha256_prefix": "63adc264db9268c2",
+      "chain_with": [
+        "lexer-pratt-lr-glr-parsers",
+        "paged-attention-kv-cache-engine",
+        "web-agent-token-budget-compression"
+      ],
+      "description": "FSM/PDA grammar-constrained token decoding (JSON Schema / CFG / Regex), vocabulary bitmask compilation, and zero-syntax-error tool calls."
+    },
+    {
+      "id": "ISS-120",
+      "name": "llm-eval-harnesses-contamination-audit",
+      "path": "skills/llm-eval-harnesses-contamination-audit/SKILL.md",
+      "tokens": 546,
+      "sha256_prefix": "58c99945c4c2c30c",
+      "chain_with": [
+        "ablation-power-p-hacking-audit",
+        "ppo-grpo-dpo-rlhf-alignment",
+        "honest-evidence-verification-gate"
+      ],
+      "description": "Rigorous LLM evaluation harnesses, n-gram/minhash benchmark decontamination, `pass@k` unbiased estimator, Bradley-Terry Elo, and deterministic judge rubrics."
+    },
+    {
+      "id": "ISS-121",
+      "name": "accessibility-tree-dom-distillation",
+      "path": "skills/accessibility-tree-dom-distillation/SKILL.md",
+      "tokens": 619,
+      "sha256_prefix": "9a4ff934f6f5b3a2",
+      "chain_with": [
+        "web-agent-token-budget-compression",
+        "deterministic-css-xpath-locators",
+        "visual-grounding-som-bounding-boxes"
+      ],
+      "description": "Ultra-low-token DOM-to-Accessibility-Tree (AXTree) distillation (`90%+` token reduction), interactive element indexing (`[id]`), and viewport pruning."
+    },
+    {
+      "id": "ISS-122",
+      "name": "deterministic-css-xpath-locators",
+      "path": "skills/deterministic-css-xpath-locators/SKILL.md",
+      "tokens": 637,
+      "sha256_prefix": "17e159f4e7cf47ec",
+      "chain_with": [
+        "accessibility-tree-dom-distillation",
+        "self-healing-selector-fallback-graphs",
+        "spa-hydration-network-idle-sync"
+      ],
+      "description": "Resilient semantic web locators (`getByRole`, `data-testid`, ARIA attributes, anchored XPath), strict single-element resolution, and shadow-DOM piercing."
+    },
+    {
+      "id": "ISS-123",
+      "name": "spa-hydration-network-idle-sync",
+      "path": "skills/spa-hydration-network-idle-sync/SKILL.md",
+      "tokens": 632,
+      "sha256_prefix": "5015c0d7caf8d9c4",
+      "chain_with": [
+        "deterministic-css-xpath-locators",
+        "accessibility-tree-dom-distillation",
+        "javascript-v8-eventloop"
+      ],
+      "description": "Event-driven SPA synchronization (React/Next.js/Vue/Angular hydration readiness, MutationObserver settlement, inflight fetch/XHR tracking, zero `sleep()`)."
+    },
+    {
+      "id": "ISS-124",
+      "name": "session-cookie-oauth-state-persistence",
+      "path": "skills/session-cookie-oauth-state-persistence/SKILL.md",
+      "tokens": 576,
+      "sha256_prefix": "afdfea367d0a0f06",
+      "chain_with": [
+        "oauth2-mtls-zero-trust-auth",
+        "multi-tab-parallel-extraction-pipelines",
+        "web-agent-token-budget-compression"
+      ],
+      "description": "Browser context storage-state serialization (`cookies`, `localStorage`, `IndexedDB`), OAuth/SSO token reuse, and multi-tenant context isolation."
+    },
+    {
+      "id": "ISS-125",
+      "name": "anti-bot-resilient-navigation-etik",
+      "path": "skills/anti-bot-resilient-navigation-etik/SKILL.md",
+      "tokens": 637,
+      "sha256_prefix": "6b7c950a7f5751c7",
+      "chain_with": [
+        "web-agent-token-budget-compression",
+        "multi-tab-parallel-extraction-pipelines",
+        "accessibility-tree-dom-distillation"
+      ],
+      "description": "Compliant, resilient web navigation: API/JSON-LD/SSR data-first extraction, RFC 9309 robots/rate-limit etiquette, and human-in-the-loop verification handoff."
+    },
+    {
+      "id": "ISS-126",
+      "name": "multi-tab-parallel-extraction-pipelines",
+      "path": "skills/multi-tab-parallel-extraction-pipelines/SKILL.md",
+      "tokens": 595,
+      "sha256_prefix": "4390541bf36f6351",
+      "chain_with": [
+        "anti-bot-resilient-navigation-etik",
+        "accessibility-tree-dom-distillation",
+        "go-concurrent-runtime"
+      ],
+      "description": "Bounded parallel browser tab/context orchestration, network response interception (`page.on('response')`), streaming pagination, and deduplicated extraction."
+    },
+    {
+      "id": "ISS-127",
+      "name": "form-validation-transactional-safety",
+      "path": "skills/form-validation-transactional-safety/SKILL.md",
+      "tokens": 622,
+      "sha256_prefix": "b3b24b7366f0643d",
+      "chain_with": [
+        "deterministic-css-xpath-locators",
+        "spa-hydration-network-idle-sync",
+        "web-agent-token-budget-compression"
+      ],
+      "description": "Transactional web form automation, multi-step wizard state verification, file uploads, date-picker/combobox mastery, and pre-commit confirmation gates."
+    },
+    {
+      "id": "ISS-128",
+      "name": "visual-grounding-som-bounding-boxes",
+      "path": "skills/visual-grounding-som-bounding-boxes/SKILL.md",
+      "tokens": 633,
+      "sha256_prefix": "d2e18f40f9e4238e",
+      "chain_with": [
+        "accessibility-tree-dom-distillation",
+        "vision-language-multimodal-fusion",
+        "web-agent-token-budget-compression"
+      ],
+      "description": "Set-of-Mark (SoM) visual grounding, Canvas/WebGL/PDF viewport coordinate mapping, devicePixelRatio scaling, and hybrid DOM+Vision actuation."
+    },
+    {
+      "id": "ISS-129",
+      "name": "web-agent-token-budget-compression",
+      "path": "skills/web-agent-token-budget-compression/SKILL.md",
+      "tokens": 625,
+      "sha256_prefix": "1b48c32e640c517c",
+      "chain_with": [
+        "accessibility-tree-dom-distillation",
+        "shannon-minimum-token-synthesis",
+        "skill-graph-chaining-router"
+      ],
+      "description": "Web-agent & tool-agent trajectory token compression: macro-action batching, sliding-window state pruning, loop detection, and O(1) first-pass completion."
+    },
+    {
+      "id": "ISS-130",
+      "name": "self-healing-selector-fallback-graphs",
+      "path": "skills/self-healing-selector-fallback-graphs/SKILL.md",
+      "tokens": 611,
+      "sha256_prefix": "cdff03ee3088af5d",
+      "chain_with": [
+        "deterministic-css-xpath-locators",
+        "accessibility-tree-dom-distillation",
+        "web-agent-token-budget-compression"
+      ],
+      "description": "Self-healing web automation: multi-attribute selector fingerprints, weighted similarity recovery, layout-shift resilience, and deterministic audit logs."
+    },
+    {
+      "id": "ISS-131",
+      "name": "hierarchical-autonomy-architecture",
+      "path": "skills/hierarchical-autonomy-architecture/SKILL.md",
+      "tokens": 641,
+      "sha256_prefix": "88f69076424101d4",
+      "chain_with": [
+        "behavior-trees-hfsm-arbitration",
+        "ros2-dds-qos-realtime-executors",
+        "iso26262-asil-fmea-fault-watchdogs"
+      ],
+      "description": "Sense-Plan-Act hybrid autonomy architecture (`Mission -> Behavior -> Local Planner -> Reactive Controller -> Safety Monitor`), timing budgets, and REP-105 frames."
+    },
+    {
+      "id": "ISS-132",
+      "name": "behavior-trees-hfsm-arbitration",
+      "path": "skills/behavior-trees-hfsm-arbitration/SKILL.md",
+      "tokens": 594,
+      "sha256_prefix": "2eab81e937b0c1f8",
+      "chain_with": [
+        "hierarchical-autonomy-architecture",
+        "ltl-mission-planning-contingencies",
+        "iso26262-asil-fmea-fault-watchdogs"
+      ],
+      "description": "Behavior Trees (`SUCCESS`/`FAILURE`/`RUNNING` tick engine), Hierarchical Finite State Machines (HFSM), preemption, blackboard contracts, and recovery watchdogs."
+    },
+    {
+      "id": "ISS-133",
+      "name": "ltl-mission-planning-contingencies",
+      "path": "skills/ltl-mission-planning-contingencies/SKILL.md",
+      "tokens": 583,
+      "sha256_prefix": "703e965ebd092835",
+      "chain_with": [
+        "behavior-trees-hfsm-arbitration",
+        "astar-hybrid-astar-lattice-search",
+        "probabilistic-calibration-conformal"
+      ],
+      "description": "High-level autonomous mission planning, Linear Temporal Logic (LTL) task specifications, resource-constrained DAG scheduling, and contingency replanning."
+    },
+    {
+      "id": "ISS-134",
+      "name": "pinhole-fisheye-camera-calibration",
+      "path": "skills/pinhole-fisheye-camera-calibration/SKILL.md",
+      "tokens": 649,
+      "sha256_prefix": "96a007388efbe812",
+      "chain_with": [
+        "stereo-disparity-optical-flow-vo",
+        "visual-inertial-lidar-odometry",
+        "se3-so3-lie-algebra-kinematics"
+      ],
+      "description": "Camera intrinsic/extrinsic calibration (Pinhole, Brown-Conrady radial-tangential, Kannala-Brandt fisheye), PnP, Epipolar geometry, and Bundle Adjustment."
+    },
+    {
+      "id": "ISS-135",
+      "name": "stereo-disparity-optical-flow-vo",
+      "path": "skills/stereo-disparity-optical-flow-vo/SKILL.md",
+      "tokens": 624,
+      "sha256_prefix": "ec912af9f3f11ec6",
+      "chain_with": [
+        "pinhole-fisheye-camera-calibration",
+        "visual-inertial-lidar-odometry",
+        "pointcloud-voxel-icp-ndt-registration"
+      ],
+      "description": "Stereo epipolar rectification, Semi-Global Matching (SGM) disparity & depth uncertainty ($\\sigma_Z \\propto Z^2$), Lucas-Kanade optical flow, and Visual Odometry."
+    },
+    {
+      "id": "ISS-136",
+      "name": "pointcloud-voxel-icp-ndt-registration",
+      "path": "skills/pointcloud-voxel-icp-ndt-registration/SKILL.md",
+      "tokens": 635,
+      "sha256_prefix": "c9a48af09682c623",
+      "chain_with": [
+        "visual-inertial-lidar-odometry",
+        "3d-lidar-radar-camera-bev-fusion",
+        "se3-so3-lie-algebra-kinematics"
+      ],
+      "description": "3D LiDAR point-cloud processing: voxel downsampling, RANSAC ground segmentation, Point-to-Plane ICP, GICP, NDT registration, and deskewing."
+    },
+    {
+      "id": "ISS-137",
+      "name": "3d-lidar-radar-camera-bev-fusion",
+      "path": "skills/3d-lidar-radar-camera-bev-fusion/SKILL.md",
+      "tokens": 626,
+      "sha256_prefix": "a3260752de077067",
+      "chain_with": [
+        "pointcloud-voxel-icp-ndt-registration",
+        "imm-jpda-multi-object-tracking",
+        "adas-sotif-odd-monitoring"
+      ],
+      "description": "Multi-modal 3D perception (LiDAR + Camera + 4D Imaging Radar), Bird's-Eye-View (BEV) feature fusion, Doppler velocity compensation, and 3D IoU NMS."
+    },
+    {
+      "id": "ISS-138",
+      "name": "imm-jpda-multi-object-tracking",
+      "path": "skills/imm-jpda-multi-object-tracking/SKILL.md",
+      "tokens": 646,
+      "sha256_prefix": "b9227c723d75bf48",
+      "chain_with": [
+        "3d-lidar-radar-camera-bev-fusion",
+        "ekf-ukf-esekf-imu-preintegration",
+        "frenet-corridor-dynamic-avoidance"
+      ],
+      "description": "Multi-Object Tracking (MOT): Interacting Multiple Model (IMM) filters (CV/CA/CTRV), Mahalanobis gating, Hungarian/Murty data association, and track lifecycle."
+    },
+    {
+      "id": "ISS-139",
+      "name": "semantic-occupancy-grid-mapping",
+      "path": "skills/semantic-occupancy-grid-mapping/SKILL.md",
+      "tokens": 655,
+      "sha256_prefix": "e2c3d0337e4055a0",
+      "chain_with": [
+        "pointcloud-voxel-icp-ndt-registration",
+        "astar-hybrid-astar-lattice-search",
+        "frenet-corridor-dynamic-avoidance"
+      ],
+      "description": "2D/3D probabilistic log-odds occupancy grids (OctoMap/Voxblox), TSDF/ESDF signed distance fields, dynamic clearing, and C-space inflation."
+    },
+    {
+      "id": "ISS-140",
+      "name": "adas-sotif-odd-monitoring",
+      "path": "skills/adas-sotif-odd-monitoring/SKILL.md",
+      "tokens": 655,
+      "sha256_prefix": "8f8fa13f807736bb",
+      "chain_with": [
+        "ackermann-bicycle-tire-dynamics",
+        "control-barrier-functions-qp-shield",
+        "iso26262-asil-fmea-fault-watchdogs"
+      ],
+      "description": "ADAS systems (ACC, LKA, AEB), Time-to-Collision (TTC) & Responsibility-Sensitive Safety (RSS) longitudinal/lateral distances, and ISO 21448 SOTIF ODD monitors."
+    },
+    {
+      "id": "ISS-141",
+      "name": "se3-so3-lie-algebra-kinematics",
+      "path": "skills/se3-so3-lie-algebra-kinematics/SKILL.md",
+      "tokens": 693,
+      "sha256_prefix": "755a2c9dd805343d",
+      "chain_with": [
+        "ekf-ukf-esekf-imu-preintegration",
+        "factor-graph-isam2-pose-slam",
+        "computed-torque-sliding-mode-control"
+      ],
+      "description": "3D rigid-body kinematics on $SO(3)$ and $SE(3)$ Lie groups, Rodriguez exponential/logarithmic maps, Adjoint transformations, and Damped Least-Squares IK."
+    },
+    {
+      "id": "ISS-142",
+      "name": "ekf-ukf-esekf-imu-preintegration",
+      "path": "skills/ekf-ukf-esekf-imu-preintegration/SKILL.md",
+      "tokens": 657,
+      "sha256_prefix": "c312db53efe5472e",
+      "chain_with": [
+        "se3-so3-lie-algebra-kinematics",
+        "factor-graph-isam2-pose-slam",
+        "visual-inertial-lidar-odometry"
+      ],
+      "description": "Error-State Extended Kalman Filter (ES-EKF), Unscented Kalman Filter (UKF), Forster on-manifold IMU preintegration, and Joseph-form covariance updates."
+    },
+    {
+      "id": "ISS-143",
+      "name": "factor-graph-isam2-pose-slam",
+      "path": "skills/factor-graph-isam2-pose-slam/SKILL.md",
+      "tokens": 610,
+      "sha256_prefix": "0d4c9c881f6d47c7",
+      "chain_with": [
+        "se3-so3-lie-algebra-kinematics",
+        "ekf-ukf-esekf-imu-preintegration",
+        "visual-inertial-lidar-odometry"
+      ],
+      "description": "Factor-graph nonlinear least-squares SLAM (Gauss-Newton, Levenberg-Marquardt, Dogleg, iSAM2 Bayes Tree), Gauge freedom fixing, and robust M-estimators."
+    },
+    {
+      "id": "ISS-144",
+      "name": "particle-filter-mcl-localization",
+      "path": "skills/particle-filter-mcl-localization/SKILL.md",
+      "tokens": 679,
+      "sha256_prefix": "c65fd96c1ebc278c",
+      "chain_with": [
+        "semantic-occupancy-grid-mapping",
+        "ekf-ukf-esekf-imu-preintegration",
+        "pointcloud-voxel-icp-ndt-registration"
+      ],
+      "description": "Monte Carlo Localization (AMCL / KLD-sampling Particle Filter), log-weight numerical stability, Low-Variance Resampling, and kidnapped-robot recovery."
+    },
+    {
+      "id": "ISS-145",
+      "name": "visual-inertial-lidar-odometry",
+      "path": "skills/visual-inertial-lidar-odometry/SKILL.md",
+      "tokens": 640,
+      "sha256_prefix": "80b6c7b70a3f56f3",
+      "chain_with": [
+        "ekf-ukf-esekf-imu-preintegration",
+        "pointcloud-voxel-icp-ndt-registration",
+        "factor-graph-isam2-pose-slam"
+      ],
+      "description": "Tightly-coupled Visual-Inertial & LiDAR-Inertial Odometry (VIO/LIO), camera-IMU-LiDAR time-offset calibration, and observability-aware initialization."
+    },
+    {
+      "id": "ISS-146",
+      "name": "astar-hybrid-astar-lattice-search",
+      "path": "skills/astar-hybrid-astar-lattice-search/SKILL.md",
+      "tokens": 623,
+      "sha256_prefix": "802c19559b4bffad",
+      "chain_with": [
+        "rrt-star-prm-informed-sampling",
+        "frenet-corridor-dynamic-avoidance",
+        "semantic-occupancy-grid-mapping"
+      ],
+      "description": "Grid & State-Lattice graph search: A*, Weighted/Anytime A*, Lifelike D* Lite incremental replanning, Theta*, and Kinematic Hybrid A* (Reeds-Shepp/Dubins)."
+    },
+    {
+      "id": "ISS-147",
+      "name": "rrt-star-prm-informed-sampling",
+      "path": "skills/rrt-star-prm-informed-sampling/SKILL.md",
+      "tokens": 665,
+      "sha256_prefix": "68e479b348c2e465",
+      "chain_with": [
+        "astar-hybrid-astar-lattice-search",
+        "se3-so3-lie-algebra-kinematics",
+        "scp-ipopt-trajectory-optimization"
+      ],
+      "description": "Sampling-based motion planning in high-DOF configuration spaces: Bi-RRT, RRT*, Informed RRT* prolate hyperellipsoid sampling, BIT*, PRM, and shortcutting."
+    },
+    {
+      "id": "ISS-148",
+      "name": "frenet-corridor-dynamic-avoidance",
+      "path": "skills/frenet-corridor-dynamic-avoidance/SKILL.md",
+      "tokens": 675,
+      "sha256_prefix": "117d2f95bd6e978e",
+      "chain_with": [
+        "astar-hybrid-astar-lattice-search",
+        "minimum-snap-jerk-spline-generation",
+        "imm-jpda-multi-object-tracking"
+      ],
+      "description": "Frenet-frame $(s, d)$ spatio-temporal trajectory planning, Velocity Obstacles / ORCA, Safe Flight Corridors (SFC), and contingency braking profiles."
+    },
+    {
+      "id": "ISS-149",
+      "name": "minimum-snap-jerk-spline-generation",
+      "path": "skills/minimum-snap-jerk-spline-generation/SKILL.md",
+      "tokens": 668,
+      "sha256_prefix": "662c36764383da39",
+      "chain_with": [
+        "frenet-corridor-dynamic-avoidance",
+        "uav-se3-geometric-flight-control",
+        "scp-ipopt-trajectory-optimization"
+      ],
+      "description": "Piecewise polynomial trajectory generation (Minimum-Jerk $C^3$ 5th-order & Minimum-Snap $C^4$ 7th-order splines), flat-output differential flatness, and time allocation."
+    },
+    {
+      "id": "ISS-150",
+      "name": "scp-ipopt-trajectory-optimization",
+      "path": "skills/scp-ipopt-trajectory-optimization/SKILL.md",
+      "tokens": 668,
+      "sha256_prefix": "85a2c92780122394",
+      "chain_with": [
+        "minimum-snap-jerk-spline-generation",
+        "linear-nonlinear-mpc-qp-solvers",
+        "kkt-admm-interior-point-optimization"
+      ],
+      "description": "Direct collocation (Hermite-Simpson / Trapezoidal), Sequential Convex Programming (SCP), trust-region + virtual control slack, and warm-started NLP."
+    },
+    {
+      "id": "ISS-151",
+      "name": "pid-cascade-antiwindup-loops",
+      "path": "skills/pid-cascade-antiwindup-loops/SKILL.md",
+      "tokens": 658,
+      "sha256_prefix": "93b480112185e74f",
+      "chain_with": [
+        "lqr-ilqr-ddp-optimal-control",
+        "stm32-dma-timer-peripherals",
+        "buck-boost-foc-power-electronics"
+      ],
+      "description": "Discrete-time PID & Cascade control loops, back-calculation integrator anti-windup, filtered derivative on measurement, and Bode/Nyquist stability margins."
+    },
+    {
+      "id": "ISS-152",
+      "name": "lqr-ilqr-ddp-optimal-control",
+      "path": "skills/lqr-ilqr-ddp-optimal-control/SKILL.md",
+      "tokens": 657,
+      "sha256_prefix": "54ce7434f73754cb",
+      "chain_with": [
+        "linear-nonlinear-mpc-qp-solvers",
+        "pid-cascade-antiwindup-loops",
+        "ackermann-bicycle-tire-dynamics"
+      ],
+      "description": "Discrete-time LQR (DARE Riccati solver), LQG, Iterative LQR (iLQR) & Differential Dynamic Programming (DDP) with backtracking line search."
+    },
+    {
+      "id": "ISS-153",
+      "name": "linear-nonlinear-mpc-qp-solvers",
+      "path": "skills/linear-nonlinear-mpc-qp-solvers/SKILL.md",
+      "tokens": 693,
+      "sha256_prefix": "20a43c2c6f39a289",
+      "chain_with": [
+        "lqr-ilqr-ddp-optimal-control",
+        "control-barrier-functions-qp-shield",
+        "kkt-admm-interior-point-optimization"
+      ],
+      "description": "Model Predictive Control (Linear QP-MPC & Real-Time Iteration Nonlinear MPC), terminal Lyapunov invariant sets ($P_N = P_{\\text{DARE}}$), and soft-constraint slack."
+    },
+    {
+      "id": "ISS-154",
+      "name": "computed-torque-sliding-mode-control",
+      "path": "skills/computed-torque-sliding-mode-control/SKILL.md",
+      "tokens": 643,
+      "sha256_prefix": "6caaa7330f4df1ef",
+      "chain_with": [
+        "se3-so3-lie-algebra-kinematics",
+        "h-infinity-mrac-robust-control",
+        "pid-cascade-antiwindup-loops"
+      ],
+      "description": "Nonlinear robot manipulator control: Euler-Lagrange dynamics $M(q)\\ddot{q} + C(q,\\dot{q})\\dot{q} + g(q) = \\tau$, Slotine-Li passivity, Computed Torque, and Impedance/SMC."
+    },
+    {
+      "id": "ISS-155",
+      "name": "h-infinity-mrac-robust-control",
+      "path": "skills/h-infinity-mrac-robust-control/SKILL.md",
+      "tokens": 657,
+      "sha256_prefix": "bfe7da101c516c86",
+      "chain_with": [
+        "computed-torque-sliding-mode-control",
+        "pid-cascade-antiwindup-loops",
+        "lqr-ilqr-ddp-optimal-control"
+      ],
+      "description": "Robust & Adaptive Control: $\\mathcal{H}_\\infty$ mixed-sensitivity loop shaping, $\\mu$-synthesis, Model Reference Adaptive Control (MRAC), and $\\mathcal{L}_1$ adaptive control."
+    },
+    {
+      "id": "ISS-156",
+      "name": "ackermann-bicycle-tire-dynamics",
+      "path": "skills/ackermann-bicycle-tire-dynamics/SKILL.md",
+      "tokens": 699,
+      "sha256_prefix": "4c007fbbe3338f9f",
+      "chain_with": [
+        "adas-sotif-odd-monitoring",
+        "linear-nonlinear-mpc-qp-solvers",
+        "frenet-corridor-dynamic-avoidance"
+      ],
+      "description": "Autonomous ground vehicle dynamics: kinematic & dynamic single-track bicycle models, Pacejka tire slip/cornering stiffness, Stanley/Pure Pursuit, and friction circles."
+    },
+    {
+      "id": "ISS-157",
+      "name": "uav-se3-geometric-flight-control",
+      "path": "skills/uav-se3-geometric-flight-control/SKILL.md",
+      "tokens": 674,
+      "sha256_prefix": "db6d967993e707a6",
+      "chain_with": [
+        "se3-so3-lie-algebra-kinematics",
+        "minimum-snap-jerk-spline-generation",
+        "ekf-ukf-esekf-imu-preintegration"
+      ],
+      "description": "UAV / Multirotor flight dynamics, Lee geometric tracking control on $SE(3)$ (zero gimbal lock), control allocation mixer pseudo-inverse, and motor saturation."
+    },
+    {
+      "id": "ISS-158",
+      "name": "ros2-dds-qos-realtime-executors",
+      "path": "skills/ros2-dds-qos-realtime-executors/SKILL.md",
+      "tokens": 652,
+      "sha256_prefix": "05df9657b57658c7",
+      "chain_with": [
+        "hierarchical-autonomy-architecture",
+        "ipc-zero-copy-ringbuffers",
+        "rtos-rma-edf-schedulability"
+      ],
+      "description": "ROS 2 (`rclcpp`/`rclpy`) Lifecycle Managed Nodes, DDS QoS compatibility contracts, lock-free Intra-Process zero-copy comms, and deterministic real-time executors."
+    },
+    {
+      "id": "ISS-159",
+      "name": "control-barrier-functions-qp-shield",
+      "path": "skills/control-barrier-functions-qp-shield/SKILL.md",
+      "tokens": 724,
+      "sha256_prefix": "8309af895c47102a",
+      "chain_with": [
+        "linear-nonlinear-mpc-qp-solvers",
+        "adas-sotif-odd-monitoring",
+        "iso26262-asil-fmea-fault-watchdogs"
+      ],
+      "description": "Control Barrier Functions (CBF), Exponential/High-Order CBFs (HOCBF) for relative degree $r \\ge 2$, CLF-CBF-QP runtime safety shields, and reachability sets."
+    },
+    {
+      "id": "ISS-160",
+      "name": "iso26262-asil-fmea-fault-watchdogs",
+      "path": "skills/iso26262-asil-fmea-fault-watchdogs/SKILL.md",
+      "tokens": 619,
+      "sha256_prefix": "00916a04dc3e3e65",
+      "chain_with": [
+        "control-barrier-functions-qp-shield",
+        "rtos-rma-edf-schedulability",
+        "can-fd-spi-i2c-automotive-bus"
+      ],
+      "description": "ISO 26262 (ASIL A-D) & IEC 61508 Functional Safety, FMEA/FTA hazard analysis, Simplex runtime assurance, windowed watchdogs, and Minimal Risk Maneuvers."
+    },
+    {
+      "id": "ISS-161",
+      "name": "raft-paxos-consensus-replication",
+      "path": "skills/raft-paxos-consensus-replication/SKILL.md",
+      "tokens": 636,
+      "sha256_prefix": "28107f599a8d42a2",
+      "chain_with": [
+        "crdt-hlc-causal-consistency",
+        "btree-lsm-wal-storage-engines",
+        "jepsen-nemesis-fault-injection"
+      ],
+      "description": "Raft & Multi-Paxos replicated state machines, Leader Election & Log Matching invariants, `fsync` persistence order, ReadIndex linearizable reads, and membership changes."
+    },
+    {
+      "id": "ISS-162",
+      "name": "crdt-hlc-causal-consistency",
+      "path": "skills/crdt-hlc-causal-consistency/SKILL.md",
+      "tokens": 636,
+      "sha256_prefix": "fb16a9cf5d8ca4e5",
+      "chain_with": [
+        "raft-paxos-consensus-replication",
+        "mvcc-ssi-acid-transaction-managers",
+        "consistent-hashing-sharding-rebalance"
+      ],
+      "description": "State-based (CvRDT) & Operation-based (CmRDT) Conflict-Free Replicated Data Types, Hybrid Logical Clocks (HLC), Vector Clocks, and Merkle anti-entropy."
+    },
+    {
+      "id": "ISS-163",
+      "name": "btree-lsm-wal-storage-engines",
+      "path": "skills/btree-lsm-wal-storage-engines/SKILL.md",
+      "tokens": 638,
+      "sha256_prefix": "d108197eb7d52c93",
+      "chain_with": [
+        "mvcc-ssi-acid-transaction-managers",
+        "vfs-journaling-cow-filesystems",
+        "sql-query-planner-acid"
+      ],
+      "description": "Database storage engines: Write-Ahead Logging (ARIES recovery), B+Tree latch crabbing & slotted pages, LSM-Tree (MemTable, SSTables, Bloom filters, Leveled Compaction)."
+    },
+    {
+      "id": "ISS-164",
+      "name": "mvcc-ssi-acid-transaction-managers",
+      "path": "skills/mvcc-ssi-acid-transaction-managers/SKILL.md",
+      "tokens": 703,
+      "sha256_prefix": "a3f028b51e09fc4f",
+      "chain_with": [
+        "btree-lsm-wal-storage-engines",
+        "two-phase-commit-saga-orchestration",
+        "sql-query-planner-acid"
+      ],
+      "description": "Multi-Version Concurrency Control (MVCC `[xmin, xmax)` tuple visibility), Snapshot Isolation, Serializable Snapshot Isolation (SSI `rw`-antidependency cycles), and Deadlock Detection."
+    },
+    {
+      "id": "ISS-165",
+      "name": "two-phase-commit-saga-orchestration",
+      "path": "skills/two-phase-commit-saga-orchestration/SKILL.md",
+      "tokens": 665,
+      "sha256_prefix": "ef522f6c0727d00b",
+      "chain_with": [
+        "mvcc-ssi-acid-transaction-managers",
+        "grpc-http3-backpressure-load-shedding",
+        "raft-paxos-consensus-replication"
+      ],
+      "description": "Distributed transactions: Presumed-Abort Two-Phase Commit (2PC), Transactional Outbox + Change-Data-Capture (CDC), and Saga orchestration with idempotent compensations."
+    },
+    {
+      "id": "ISS-166",
+      "name": "io-uring-epoll-zero-copy-networking",
+      "path": "skills/io-uring-epoll-zero-copy-networking/SKILL.md",
+      "tokens": 625,
+      "sha256_prefix": "e0f6bc20323c1e85",
+      "chain_with": [
+        "grpc-http3-backpressure-load-shedding",
+        "ipc-zero-copy-ringbuffers",
+        "c-systems-kernel"
+      ],
+      "description": "High-performance Linux network & storage I/O: `io_uring` SQ/CQ rings & registered buffers, `epoll` edge-triggered (`EPOLLET`) state machines, and TCP backpressure."
+    },
+    {
+      "id": "ISS-167",
+      "name": "grpc-http3-backpressure-load-shedding",
+      "path": "skills/grpc-http3-backpressure-load-shedding/SKILL.md",
+      "tokens": 653,
+      "sha256_prefix": "47497de3ae4fcff9",
+      "chain_with": [
+        "io-uring-epoll-zero-copy-networking",
+        "consistent-hashing-sharding-rebalance",
+        "two-phase-commit-saga-orchestration"
+      ],
+      "description": "Resilient RPC microservices: deadline propagation, token-bucket & Little's Law concurrency limits (`Vegas`/`Gradient2`), circuit breakers, and retry storms."
+    },
+    {
+      "id": "ISS-168",
+      "name": "consistent-hashing-sharding-rebalance",
+      "path": "skills/consistent-hashing-sharding-rebalance/SKILL.md",
+      "tokens": 657,
+      "sha256_prefix": "49bf720dfc434cb7",
+      "chain_with": [
+        "raft-paxos-consensus-replication",
+        "crdt-hlc-causal-consistency",
+        "grpc-http3-backpressure-load-shedding"
+      ],
+      "description": "Partitioned distributed storage: Consistent Hashing with Bounded Loads, Rendezvous (HRW) hashing, virtual nodes, hot-key splitting, and zero-downtime migration."
+    },
+    {
+      "id": "ISS-169",
+      "name": "distributed-tracing-ebpf-flamegraphs",
+      "path": "skills/distributed-tracing-ebpf-flamegraphs/SKILL.md",
+      "tokens": 644,
+      "sha256_prefix": "8303846650a12f9e",
+      "chain_with": [
+        "linux-kernel-modules-ebpf-lsm",
+        "grpc-http3-backpressure-load-shedding",
+        "roofline-ilp-simd-optimization"
+      ],
+      "description": "OpenTelemetry W3C `traceparent` context propagation, HDR Histogram tail-latency (`p99`/`p99.9`) analysis, tail-based sampling, and CPU/off-CPU FlameGraphs."
+    },
+    {
+      "id": "ISS-170",
+      "name": "jepsen-nemesis-fault-injection",
+      "path": "skills/jepsen-nemesis-fault-injection/SKILL.md",
+      "tokens": 667,
+      "sha256_prefix": "0468671341c34761",
+      "chain_with": [
+        "raft-paxos-consensus-replication",
+        "mvcc-ssi-acid-transaction-managers",
+        "btree-lsm-wal-storage-engines"
+      ],
+      "description": "Deterministic Simulation Testing (`FoundationDB`/`TigerBeetle` style), Jepsen Nemesis fault injection (asymmetric partitions, clock skew, fsync stalls), and Elle/Knossos."
+    },
+    {
+      "id": "ISS-171",
+      "name": "svd-qr-cholesky-conditioned-linalg",
+      "path": "skills/svd-qr-cholesky-conditioned-linalg/SKILL.md",
+      "tokens": 704,
+      "sha256_prefix": "4acdbad1ed851ae8",
+      "chain_with": [
+        "kkt-admm-interior-point-optimization",
+        "rk45-bdf-symplectic-pde-integrators",
+        "fortran-modern-hpc"
+      ],
+      "description": "Numerical linear algebra: condition number $\\kappa(A)$ auditing, Cholesky/QR/SVD factorizations, Kahan/pairwise summation, and preconditioned Krylov solvers."
+    },
+    {
+      "id": "ISS-172",
+      "name": "rk45-bdf-symplectic-pde-integrators",
+      "path": "skills/rk45-bdf-symplectic-pde-integrators/SKILL.md",
+      "tokens": 733,
+      "sha256_prefix": "fac753eed9a8b025",
+      "chain_with": [
+        "svd-qr-cholesky-conditioned-linalg",
+        "cauchy-von-mises-fea-solid-mechanics",
+        "navier-stokes-conjugate-heat-transfer"
+      ],
+      "description": "Ordinary & Partial Differential Equation solvers: Dormand-Prince RK45 adaptive step control, implicit BDF/Radau stiff solvers, symplectic Hamiltonian integrators, and CFL."
+    },
+    {
+      "id": "ISS-173",
+      "name": "kkt-admm-interior-point-optimization",
+      "path": "skills/kkt-admm-interior-point-optimization/SKILL.md",
+      "tokens": 722,
+      "sha256_prefix": "8f4331b089be1582",
+      "chain_with": [
+        "svd-qr-cholesky-conditioned-linalg",
+        "linear-nonlinear-mpc-qp-solvers",
+        "scp-ipopt-trajectory-optimization"
+      ],
+      "description": "Convex & Non-Convex Optimization: KKT optimality conditions, L-BFGS, Primal-Dual Interior Point, ADMM operator splitting, and Branch-and-Bound MILP."
+    },
+    {
+      "id": "ISS-174",
+      "name": "mcmc-variational-bayesian-inference",
+      "path": "skills/mcmc-variational-bayesian-inference/SKILL.md",
+      "tokens": 665,
+      "sha256_prefix": "bd41c83315622447",
+      "chain_with": [
+        "probabilistic-calibration-conformal",
+        "r-vectorized-statistics",
+        "ablation-power-p-hacking-audit"
+      ],
+      "description": "Bayesian inference & probabilistic programming: HMC/NUTS MCMC, Variational Inference (ELBO), Gelman-Rubin $\\hat{R}$ / ESS diagnostics, and Posterior Predictive Checks."
+    },
+    {
+      "id": "ISS-175",
+      "name": "modified-nodal-analysis-spice-circuits",
+      "path": "skills/modified-nodal-analysis-spice-circuits/SKILL.md",
+      "tokens": 728,
+      "sha256_prefix": "9a39c9a434736cfa",
+      "chain_with": [
+        "buck-boost-foc-power-electronics",
+        "pcb-impedance-crosstalk-emc-layout",
+        "svd-qr-cholesky-conditioned-linalg"
+      ],
+      "description": "Analog & digital circuit analysis: Modified Nodal Analysis (MNA $G x = i$), Newton-Raphson nonlinear diode/MOSFET DC operating point, AC Bode response, and transient BDF."
+    },
+    {
+      "id": "ISS-176",
+      "name": "buck-boost-foc-power-electronics",
+      "path": "skills/buck-boost-foc-power-electronics/SKILL.md",
+      "tokens": 772,
+      "sha256_prefix": "70b2602d85de16a3",
+      "chain_with": [
+        "modified-nodal-analysis-spice-circuits",
+        "pid-cascade-antiwindup-loops",
+        "stm32-dma-timer-peripherals"
+      ],
+      "description": "Power electronics & motor drives: Buck/Boost/Inverter state-space averaging, volt-second/charge balance, MOSFET/SiC switching losses, and Clarke/Park FOC."
+    },
+    {
+      "id": "ISS-177",
+      "name": "fir-iir-fft-kalman-dsp-pipelines",
+      "path": "skills/fir-iir-fft-kalman-dsp-pipelines/SKILL.md",
+      "tokens": 686,
+      "sha256_prefix": "88db9d171083a177",
+      "chain_with": [
+        "matlab-octave-matrix-dsp",
+        "modified-nodal-analysis-spice-circuits",
+        "ekf-ukf-esekf-imu-preintegration"
+      ],
+      "description": "Digital Signal Processing (DSP): Nyquist anti-aliasing, linear-phase FIR & cascaded Biquad (SOS) IIR filters, windowed Welch PSD/FFT, and polyphase multirate decimation."
+    },
+    {
+      "id": "ISS-178",
+      "name": "pcb-impedance-crosstalk-emc-layout",
+      "path": "skills/pcb-impedance-crosstalk-emc-layout/SKILL.md",
+      "tokens": 715,
+      "sha256_prefix": "a29d5c0b13114600",
+      "chain_with": [
+        "modified-nodal-analysis-spice-circuits",
+        "buck-boost-foc-power-electronics",
+        "can-fd-spi-i2c-automotive-bus"
+      ],
+      "description": "High-speed PCB & hardware engineering: controlled microstrip/stripline impedance ($Z_0$), return-path continuity, decoupling capacitor PDN, crosstalk, and IPC-2152 thermal."
+    },
+    {
+      "id": "ISS-179",
+      "name": "cauchy-von-mises-fea-solid-mechanics",
+      "path": "skills/cauchy-von-mises-fea-solid-mechanics/SKILL.md",
+      "tokens": 766,
+      "sha256_prefix": "4aaa11683981f973",
+      "chain_with": [
+        "navier-stokes-conjugate-heat-transfer",
+        "svd-qr-cholesky-conditioned-linalg",
+        "rk45-bdf-symplectic-pde-integrators"
+      ],
+      "description": "Solid mechanics & Finite Element Analysis (FEA): 3D Cauchy stress tensor invariants, von Mises/Tresca yield safety factors, Euler column buckling, and mesh convergence."
+    },
+    {
+      "id": "ISS-180",
+      "name": "navier-stokes-conjugate-heat-transfer",
+      "path": "skills/navier-stokes-conjugate-heat-transfer/SKILL.md",
+      "tokens": 779,
+      "sha256_prefix": "13a31551dd1e80e4",
+      "chain_with": [
+        "cauchy-von-mises-fea-solid-mechanics",
+        "rk45-bdf-symplectic-pde-integrators",
+        "svd-qr-cholesky-conditioned-linalg"
+      ],
+      "description": "Fluid dynamics & heat transfer: Reynolds/Nusselt/Prandtl dimensionless scaling, Darcy-Weisbach pipe networks, SIMPLE/PISO incompressible CFD, and thermal networks."
+    },
+    {
+      "id": "ISS-181",
+      "name": "feynman-first-principles-reduction",
+      "path": "skills/feynman-first-principles-reduction/SKILL.md",
+      "tokens": 580,
+      "sha256_prefix": "8a2b9f82e6e19b2b",
+      "chain_with": [
+        "fsrs-active-recall-knowledge-graphs",
+        "induction-contradiction-coq-lean-proofs",
+        "musk-five-step-deletion-engine"
+      ],
+      "description": "Feynman First-Principles Deconstruction: stripping jargon to axiomatic ground truths, dimensional scaling laws, minimal toy implementations, and edge-case falsification."
+    },
+    {
+      "id": "ISS-182",
+      "name": "fsrs-active-recall-knowledge-graphs",
+      "path": "skills/fsrs-active-recall-knowledge-graphs/SKILL.md",
+      "tokens": 586,
+      "sha256_prefix": "33b9989152ac25d1",
+      "chain_with": [
+        "feynman-first-principles-reduction",
+        "polya-invariant-extremal-problem-solving",
+        "induction-contradiction-coq-lean-proofs"
+      ],
+      "description": "FSRS (Free Spaced Repetition Scheduler) DSR memory modeling, dependency-DAG curriculum sequencing, desirable-difficulty retrieval drills, and error-taxonomy loops."
+    },
+    {
+      "id": "ISS-183",
+      "name": "callgraph-slice-codebase-archaeology",
+      "path": "skills/callgraph-slice-codebase-archaeology/SKILL.md",
+      "tokens": 593,
+      "sha256_prefix": "ca256a11bd54ed37",
+      "chain_with": [
+        "binary-search-git-bisect-root-cause",
+        "strangler-fig-multi-file-refactoring",
+        "lexer-pratt-lr-glr-parsers"
+      ],
+      "description": "Rapid multi-million-line codebase comprehension: entry-point callgraph tracing, core data-structure ownership mapping, backward program slicing, and invariant extraction."
+    },
+    {
+      "id": "ISS-184",
+      "name": "paper-equation-to-code-reproduction",
+      "path": "skills/paper-equation-to-code-reproduction/SKILL.md",
+      "tokens": 605,
+      "sha256_prefix": "9b472af7b87e2042",
+      "chain_with": [
+        "ablation-power-p-hacking-audit",
+        "feynman-first-principles-reduction",
+        "transformer-flash-attention-math"
+      ],
+      "description": "Scientific paper-to-code reproduction: equation-to-tensor shape verification, implicit hyperparameter uncovering, synthetic toy sanity checks, and ablation validation."
+    },
+    {
+      "id": "ISS-185",
+      "name": "induction-contradiction-coq-lean-proofs",
+      "path": "skills/induction-contradiction-coq-lean-proofs/SKILL.md",
+      "tokens": 636,
+      "sha256_prefix": "15b076a542796fb4",
+      "chain_with": [
+        "spark-formal-verification",
+        "z3-angr-symbolic-concolic-execution",
+        "polya-invariant-extremal-problem-solving"
+      ],
+      "description": "Mathematical proof engineering & formal verification (Lean 4 / Coq / Z3 / SymPy): structural induction, loop invariants, contradiction, and counterexample search."
+    },
+    {
+      "id": "ISS-186",
+      "name": "polya-invariant-extremal-problem-solving",
+      "path": "skills/polya-invariant-extremal-problem-solving/SKILL.md",
+      "tokens": 717,
+      "sha256_prefix": "34d79cb2786d626e",
+      "chain_with": [
+        "knuth-asymptotic-cache-precision",
+        "induction-contradiction-coq-lean-proofs",
+        "feynman-first-principles-reduction"
+      ],
+      "description": "P\u00f3lya 4-step algorithmic & mathematical problem solving: extremal principle, monovariants/invariants, pigeonhole, dynamic programming state reduction, and duality."
+    },
+    {
+      "id": "ISS-187",
+      "name": "binary-search-git-bisect-root-cause",
+      "path": "skills/binary-search-git-bisect-root-cause/SKILL.md",
+      "tokens": 613,
+      "sha256_prefix": "40e96bf56d9efc4e",
+      "chain_with": [
+        "callgraph-slice-codebase-archaeology",
+        "frida-pin-dynamic-instrumentation",
+        "ten-point-zero-defect-precommit-gate"
+      ],
+      "description": "Scientific root-cause debugging: Wolf Fence binary search (`git bisect`), minimal deterministic reproducers, delta debugging, and five-whys fix verification."
+    },
+    {
+      "id": "ISS-188",
+      "name": "rfc-adr-axiomatic-technical-writing",
+      "path": "skills/rfc-adr-axiomatic-technical-writing/SKILL.md",
+      "tokens": 591,
+      "sha256_prefix": "bb30a51b8e4793da",
+      "chain_with": [
+        "shannon-minimum-token-synthesis",
+        "stride-attack-tree-threat-modeling",
+        "feynman-first-principles-reduction"
+      ],
+      "description": "High-density technical writing: Architecture Decision Records (ADRs), IETF-style RFC specifications (MUST/SHOULD/MAY), threat/failure tables, and zero-fluff prose."
+    },
+    {
+      "id": "ISS-189",
+      "name": "category-isomorphism-mental-models",
+      "path": "skills/category-isomorphism-mental-models/SKILL.md",
+      "tokens": 727,
+      "sha256_prefix": "7a6aa0ffdc5df4db",
+      "chain_with": [
+        "feynman-first-principles-reduction",
+        "shannon-minimum-token-synthesis",
+        "polya-invariant-extremal-problem-solving"
+      ],
+      "description": "Cross-domain mathematical isomorphism & mental models: Category Theory (Functors/Monads), Information Theory (Shannon entropy/KL), Control/Thermodynamics/Queueing duality."
+    },
+    {
+      "id": "ISS-190",
+      "name": "ablation-power-p-hacking-audit",
+      "path": "skills/ablation-power-p-hacking-audit/SKILL.md",
+      "tokens": 643,
+      "sha256_prefix": "0cd718be947529be",
+      "chain_with": [
+        "mcmc-variational-bayesian-inference",
+        "llm-eval-harnesses-contamination-audit",
+        "zero-leakage-feature-pipelines"
+      ],
+      "description": "Experimental design & statistical rigor: statistical power analysis, multiple-hypothesis FWER/FDR correction (Holm-Bonferroni / Benjamini-Hochberg), Simpson's Paradox, and ablations."
+    },
+    {
+      "id": "ISS-191",
+      "name": "linus-good-taste-pointer-ownership",
+      "path": "skills/linus-good-taste-pointer-ownership/SKILL.md",
+      "tokens": 617,
+      "sha256_prefix": "9ae68d3d772ec43a",
+      "chain_with": [
+        "c-systems-kernel",
+        "musk-five-step-deletion-engine",
+        "ten-point-zero-defect-precommit-gate"
+      ],
+      "description": "Linus Torvalds 'Good Taste' engineering: eliminating edge-case branches via data-structure redesign, indirect pointers, shallow nesting (`<= 3`), and ABI stability."
+    },
+    {
+      "id": "ISS-192",
+      "name": "musk-five-step-deletion-engine",
+      "path": "skills/musk-five-step-deletion-engine/SKILL.md",
+      "tokens": 651,
+      "sha256_prefix": "b1cba342ed86bf24",
+      "chain_with": [
+        "linus-good-taste-pointer-ownership",
+        "feynman-first-principles-reduction",
+        "shannon-minimum-token-synthesis"
+      ],
+      "description": "Elon Musk 5-Step First-Principles Engineering Algorithm: question requirements, delete parts/processes, simplify/optimize, accelerate cycle time, and automate last."
+    },
+    {
+      "id": "ISS-193",
+      "name": "knuth-asymptotic-cache-precision",
+      "path": "skills/knuth-asymptotic-cache-precision/SKILL.md",
+      "tokens": 650,
+      "sha256_prefix": "2f839867193e73f5",
+      "chain_with": [
+        "roofline-ilp-simd-optimization",
+        "polya-invariant-extremal-problem-solving",
+        "svd-qr-cholesky-conditioned-linalg"
+      ],
+      "description": "Donald Knuth algorithmic & numerical precision: exact asymptotic + constant-factor analysis, cache-oblivious/cache-conscious data layouts, and branchless kernels."
+    },
+    {
+      "id": "ISS-194",
+      "name": "shannon-minimum-token-synthesis",
+      "path": "skills/shannon-minimum-token-synthesis/SKILL.md",
+      "tokens": 595,
+      "sha256_prefix": "213b5ff9365147d6",
+      "chain_with": [
+        "skill-graph-chaining-router",
+        "web-agent-token-budget-compression",
+        "ten-point-zero-defect-precommit-gate"
+      ],
+      "description": "Claude Shannon Information-Theoretic Token Compression: maximum semantic entropy per token, batched tool execution, zero-filler synthesis, and first-pass accuracy."
+    },
+    {
+      "id": "ISS-195",
+      "name": "skill-graph-chaining-router",
+      "path": "skills/skill-graph-chaining-router/SKILL.md",
+      "tokens": 703,
+      "sha256_prefix": "4dc182afd8283b9d",
+      "chain_with": [
+        "shannon-minimum-token-synthesis",
+        "ten-point-zero-defect-precommit-gate",
+        "honest-evidence-verification-gate"
+      ],
+      "description": "O(1) Skill-to-Skill Chaining & DAG Router (`ISS-001`..`ISS-200`): automatic multi-skill composition (`Upstream -> Active -> Downstream`), web/coding fastpaths, and budget enforcement."
+    },
+    {
+      "id": "ISS-196",
+      "name": "ten-point-zero-defect-precommit-gate",
+      "path": "skills/ten-point-zero-defect-precommit-gate/SKILL.md",
+      "tokens": 590,
+      "sha256_prefix": "0a751952b073437c",
+      "chain_with": [
+        "spatial-temporal-memory-mitigations",
+        "zero-injection-context-parsers",
+        "honest-evidence-verification-gate"
+      ],
+      "description": "Mandatory 10-Point Zero-Bug & Zero-Vulnerability Pre-Commit Audit across memory, arithmetic, concurrency, injection, crypto, timeouts, and boundary cases."
+    },
+    {
+      "id": "ISS-197",
+      "name": "strangler-fig-multi-file-refactoring",
+      "path": "skills/strangler-fig-multi-file-refactoring/SKILL.md",
+      "tokens": 573,
+      "sha256_prefix": "6590e4be12d6461f",
+      "chain_with": [
+        "callgraph-slice-codebase-archaeology",
+        "hermetic-bazel-nix-ci-pipelines",
+        "ten-point-zero-defect-precommit-gate"
+      ],
+      "description": "Large-scale multi-file refactoring: Characterization (Golden Master) pinning tests, Strangler Fig seam extraction, Expand-Contract ABI evolution, and atomic commits."
+    },
+    {
+      "id": "ISS-198",
+      "name": "hermetic-bazel-nix-ci-pipelines",
+      "path": "skills/hermetic-bazel-nix-ci-pipelines/SKILL.md",
+      "tokens": 584,
+      "sha256_prefix": "678ce9ca79aa997b",
+      "chain_with": [
+        "slsa-sbom-reproducible-supply-chain",
+        "translation-validation-self-hosting",
+        "linux-from-scratch-bootstrap"
+      ],
+      "description": "Hermetic, content-addressable build systems (Bazel/Buck2/Nix/CMake-Ninja), fine-grained DAG caching, sanitizer matrix gates, and zero-flake test isolation."
+    },
+    {
+      "id": "ISS-199",
+      "name": "roofline-ilp-simd-optimization",
+      "path": "skills/roofline-ilp-simd-optimization/SKILL.md",
+      "tokens": 704,
+      "sha256_prefix": "1da90ac03265e966",
+      "chain_with": [
+        "knuth-asymptotic-cache-precision",
+        "polyhedral-autovectorization-passes",
+        "cuda-cpp-warp-tensor"
+      ],
+      "description": "Hardware-sympathetic performance engineering: Williams Roofline Model (Arithmetic Intensity $\\text{AI} = \\text{FLOPs}/\\text{Bytes}$), ILP superscalar unrolling, SIMD, and L1/L2 cache blocking."
+    },
+    {
+      "id": "ISS-200",
+      "name": "honest-evidence-verification-gate",
+      "path": "skills/honest-evidence-verification-gate/SKILL.md",
+      "tokens": 620,
+      "sha256_prefix": "427679f1d4d761ac",
+      "chain_with": [
+        "ten-point-zero-defect-precommit-gate",
+        "skill-graph-chaining-router",
+        "ablation-power-p-hacking-audit"
+      ],
+      "description": "Final Autonomous Verification & Truth Gate: strict separation of verified evidence from assumptions, 6-stage QA validation, and transparent status classification."
+    }
+  ]
+}

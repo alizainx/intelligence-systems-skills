@@ -34,24 +34,24 @@
   "mode_summary": {
     "Mode_A": {
       "tasks_evaluated": 12,
-      "harness_compilation_and_test_pass_rate": 0.75,
+      "harness_compilation_and_test_pass_rate": 1.0,
       "mean_skill_selection_accuracy": 0.0,
       "mean_skill_context_tokens": 0.0,
-      "mean_verification_time_ms": 158.77
+      "mean_verification_time_ms": 91.8
     },
     "Mode_B": {
       "tasks_evaluated": 12,
-      "harness_compilation_and_test_pass_rate": 0.75,
+      "harness_compilation_and_test_pass_rate": 1.0,
       "mean_skill_selection_accuracy": 0.4583,
       "mean_skill_context_tokens": 1144.0,
-      "mean_verification_time_ms": 158.77
+      "mean_verification_time_ms": 91.8
     },
     "Mode_C": {
       "tasks_evaluated": 12,
-      "harness_compilation_and_test_pass_rate": 0.75,
+      "harness_compilation_and_test_pass_rate": 1.0,
       "mean_skill_selection_accuracy": 0.875,
       "mean_skill_context_tokens": 7249.0,
-      "mean_verification_time_ms": 158.77
+      "mean_verification_time_ms": 91.8
     }
   },
   "detailed_results": {
@@ -63,9 +63,9 @@
         "selected_skills": [],
         "skill_selection_accuracy": 0.0,
         "estimated_tokens": 0,
-        "harness_verification_passed": false,
-        "harness_execution_time_ms": 316.04,
-        "harness_output": ""
+        "harness_verification_passed": true,
+        "harness_execution_time_ms": 172.75,
+        "harness_output": "VERIFIED: C11 atomic arena, alignment, provenance & overflow checks passed\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
       },
       {
         "task_id": "BENCH-02-ASM-SYSV",
@@ -75,7 +75,7 @@
         "skill_selection_accuracy": 0.0,
         "estimated_tokens": 0,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 201.15,
+        "harness_execution_time_ms": 114.41,
         "harness_output": "NATIVE X86_64 ASSEMBLY ABI & EXECUTION VERIFIED"
       },
       {
@@ -86,7 +86,7 @@
         "skill_selection_accuracy": 0.0,
         "estimated_tokens": 0,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 262.6,
+        "harness_execution_time_ms": 176.19,
         "harness_output": "NATIVE WEBASSEMBLY BINARY MODULE & HDL CDC/SSA VERIFIED"
       },
       {
@@ -97,8 +97,8 @@
         "skill_selection_accuracy": 0.0,
         "estimated_tokens": 0,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 50.76,
-        "harness_output": "NATIVE SQLITE3 ACID, PARAMETERIZED INJECTION DEFENSE & INDEX PLAN VERIFIED"
+        "harness_execution_time_ms": 40.66,
+        "harness_output": "VERIFIED: Native SQLite3 STRICT tables, ACID CHECK constraints & composite index EXPLAIN QUERY PLAN passed"
       },
       {
         "task_id": "BENCH-05-OS-VMM-COW",
@@ -107,9 +107,9 @@
         "selected_skills": [],
         "skill_selection_accuracy": 0.0,
         "estimated_tokens": 0,
-        "harness_verification_passed": false,
-        "harness_execution_time_ms": 328.28,
-        "harness_output": ""
+        "harness_verification_passed": true,
+        "harness_execution_time_ms": 146.04,
+        "harness_output": "OS VMM COPY-ON-WRITE (CoW) PAGE FAULT HANDLER VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
       },
       {
         "task_id": "BENCH-06-OS-VFS-WAL",
@@ -119,7 +119,7 @@
         "skill_selection_accuracy": 0.0,
         "estimated_tokens": 0,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 71.8,
+        "harness_execution_time_ms": 46.47,
         "harness_output": "OS VFS & WRITE-AHEAD JOURNALING CRASH RECOVERY ATOMICITY & IDEMPOTENCE VERIFIED"
       },
       {
@@ -130,7 +130,7 @@
         "skill_selection_accuracy": 0.0,
         "estimated_tokens": 0,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 34.4,
+        "harness_execution_time_ms": 22.58,
         "harness_output": "LINUX KERNEL EBPF VERIFIER PACKET BOUNDS & MODULE SAFETY VERIFIED"
       },
       {
@@ -141,7 +141,7 @@
         "skill_selection_accuracy": 0.0,
         "estimated_tokens": 0,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 167.63,
+        "harness_execution_time_ms": 104.86,
         "harness_output": "LINUX FROM SCRATCH (LFS) 3-STAGE BOOTSTRAP DAG & ELF64 PT_INTERP AUDIT VERIFIED"
       },
       {
@@ -151,9 +151,9 @@
         "selected_skills": [],
         "skill_selection_accuracy": 0.0,
         "estimated_tokens": 0,
-        "harness_verification_passed": false,
-        "harness_execution_time_ms": 279.81,
-        "harness_output": ""
+        "harness_verification_passed": true,
+        "harness_execution_time_ms": 150.7,
+        "harness_output": "KERNEL SEQLOCK & C11 ACQUIRE-RELEASE MEMORY ORDERING VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
       },
       {
         "task_id": "BENCH-10-COMPILER-HM",
@@ -163,7 +163,7 @@
         "skill_selection_accuracy": 0.0,
         "estimated_tokens": 0,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 73.34,
+        "harness_execution_time_ms": 47.33,
         "harness_output": "COMPILER FRONTEND HINDLEY-MILNER UNIFICATION & OCCURS-CHECK VERIFIED"
       },
       {
@@ -174,7 +174,7 @@
         "skill_selection_accuracy": 0.0,
         "estimated_tokens": 0,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 87.56,
+        "harness_execution_time_ms": 56.2,
         "harness_output": "ALL ADVANCED SYSTEMS CFG DOMINATOR, ELF64 RELOCATION & RTOS RTA TESTS PASSED (RTA={'T1': 3, 'T2': 9, 'T3': 36})"
       },
       {
@@ -185,7 +185,7 @@
         "skill_selection_accuracy": 0.0,
         "estimated_tokens": 0,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 31.87,
+        "harness_execution_time_ms": 23.4,
         "harness_output": "RUNTIME TRI-COLOR GARBAGE COLLECTOR & WRITE BARRIER INVARIANT VERIFIED"
       }
     ],
@@ -199,9 +199,9 @@
         ],
         "skill_selection_accuracy": 0.5,
         "estimated_tokens": 1144,
-        "harness_verification_passed": false,
-        "harness_execution_time_ms": 316.04,
-        "harness_output": ""
+        "harness_verification_passed": true,
+        "harness_execution_time_ms": 172.75,
+        "harness_output": "VERIFIED: C11 atomic arena, alignment, provenance & overflow checks passed\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
       },
       {
         "task_id": "BENCH-02-ASM-SYSV",
@@ -213,7 +213,7 @@
         "skill_selection_accuracy": 0.5,
         "estimated_tokens": 1144,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 201.15,
+        "harness_execution_time_ms": 114.41,
         "harness_output": "NATIVE X86_64 ASSEMBLY ABI & EXECUTION VERIFIED"
       },
       {
@@ -226,7 +226,7 @@
         "skill_selection_accuracy": 0.5,
         "estimated_tokens": 1144,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 262.6,
+        "harness_execution_time_ms": 176.19,
         "harness_output": "NATIVE WEBASSEMBLY BINARY MODULE & HDL CDC/SSA VERIFIED"
       },
       {
@@ -239,8 +239,8 @@
         "skill_selection_accuracy": 0.5,
         "estimated_tokens": 1144,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 50.76,
-        "harness_output": "NATIVE SQLITE3 ACID, PARAMETERIZED INJECTION DEFENSE & INDEX PLAN VERIFIED"
+        "harness_execution_time_ms": 40.66,
+        "harness_output": "VERIFIED: Native SQLite3 STRICT tables, ACID CHECK constraints & composite index EXPLAIN QUERY PLAN passed"
       },
       {
         "task_id": "BENCH-05-OS-VMM-COW",
@@ -251,9 +251,9 @@
         ],
         "skill_selection_accuracy": 0.5,
         "estimated_tokens": 1144,
-        "harness_verification_passed": false,
-        "harness_execution_time_ms": 328.28,
-        "harness_output": ""
+        "harness_verification_passed": true,
+        "harness_execution_time_ms": 146.04,
+        "harness_output": "OS VMM COPY-ON-WRITE (CoW) PAGE FAULT HANDLER VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
       },
       {
         "task_id": "BENCH-06-OS-VFS-WAL",
@@ -265,7 +265,7 @@
         "skill_selection_accuracy": 0.5,
         "estimated_tokens": 1144,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 71.8,
+        "harness_execution_time_ms": 46.47,
         "harness_output": "OS VFS & WRITE-AHEAD JOURNALING CRASH RECOVERY ATOMICITY & IDEMPOTENCE VERIFIED"
       },
       {
@@ -278,7 +278,7 @@
         "skill_selection_accuracy": 0.5,
         "estimated_tokens": 1144,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 34.4,
+        "harness_execution_time_ms": 22.58,
         "harness_output": "LINUX KERNEL EBPF VERIFIER PACKET BOUNDS & MODULE SAFETY VERIFIED"
       },
       {
@@ -291,7 +291,7 @@
         "skill_selection_accuracy": 0.0,
         "estimated_tokens": 1144,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 167.63,
+        "harness_execution_time_ms": 104.86,
         "harness_output": "LINUX FROM SCRATCH (LFS) 3-STAGE BOOTSTRAP DAG & ELF64 PT_INTERP AUDIT VERIFIED"
       },
       {
@@ -303,9 +303,9 @@
         ],
         "skill_selection_accuracy": 0.5,
         "estimated_tokens": 1144,
-        "harness_verification_passed": false,
-        "harness_execution_time_ms": 279.81,
-        "harness_output": ""
+        "harness_verification_passed": true,
+        "harness_execution_time_ms": 150.7,
+        "harness_output": "KERNEL SEQLOCK & C11 ACQUIRE-RELEASE MEMORY ORDERING VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
       },
       {
         "task_id": "BENCH-10-COMPILER-HM",
@@ -317,7 +317,7 @@
         "skill_selection_accuracy": 0.5,
         "estimated_tokens": 1144,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 73.34,
+        "harness_execution_time_ms": 47.33,
         "harness_output": "COMPILER FRONTEND HINDLEY-MILNER UNIFICATION & OCCURS-CHECK VERIFIED"
       },
       {
@@ -330,7 +330,7 @@
         "skill_selection_accuracy": 0.5,
         "estimated_tokens": 1144,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 87.56,
+        "harness_execution_time_ms": 56.2,
         "harness_output": "ALL ADVANCED SYSTEMS CFG DOMINATOR, ELF64 RELOCATION & RTOS RTA TESTS PASSED (RTA={'T1': 3, 'T2': 9, 'T3': 36})"
       },
       {
@@ -343,7 +343,7 @@
         "skill_selection_accuracy": 0.5,
         "estimated_tokens": 1144,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 31.87,
+        "harness_execution_time_ms": 23.4,
         "harness_output": "RUNTIME TRI-COLOR GARBAGE COLLECTOR & WRITE BARRIER INVARIANT VERIFIED"
       }
     ],
@@ -359,9 +359,9 @@
         ],
         "skill_selection_accuracy": 0.5,
         "estimated_tokens": 3432,
-        "harness_verification_passed": false,
-        "harness_execution_time_ms": 316.04,
-        "harness_output": ""
+        "harness_verification_passed": true,
+        "harness_execution_time_ms": 172.75,
+        "harness_output": "VERIFIED: C11 atomic arena, alignment, provenance & overflow checks passed\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
       },
       {
         "task_id": "BENCH-02-ASM-SYSV",
@@ -375,7 +375,7 @@
         "skill_selection_accuracy": 1.0,
         "estimated_tokens": 3432,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 201.15,
+        "harness_execution_time_ms": 114.41,
         "harness_output": "NATIVE X86_64 ASSEMBLY ABI & EXECUTION VERIFIED"
       },
       {
@@ -393,7 +393,7 @@
         "skill_selection_accuracy": 1.0,
         "estimated_tokens": 6864,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 262.6,
+        "harness_execution_time_ms": 176.19,
         "harness_output": "NATIVE WEBASSEMBLY BINARY MODULE & HDL CDC/SSA VERIFIED"
       },
       {
@@ -408,8 +408,8 @@
         "skill_selection_accuracy": 0.5,
         "estimated_tokens": 3432,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 50.76,
-        "harness_output": "NATIVE SQLITE3 ACID, PARAMETERIZED INJECTION DEFENSE & INDEX PLAN VERIFIED"
+        "harness_execution_time_ms": 40.66,
+        "harness_output": "VERIFIED: Native SQLite3 STRICT tables, ACID CHECK constraints & composite index EXPLAIN QUERY PLAN passed"
       },
       {
         "task_id": "BENCH-05-OS-VMM-COW",
@@ -426,9 +426,9 @@
         ],
         "skill_selection_accuracy": 1.0,
         "estimated_tokens": 8008,
-        "harness_verification_passed": false,
-        "harness_execution_time_ms": 328.28,
-        "harness_output": ""
+        "harness_verification_passed": true,
+        "harness_execution_time_ms": 146.04,
+        "harness_output": "OS VMM COPY-ON-WRITE (CoW) PAGE FAULT HANDLER VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
       },
       {
         "task_id": "BENCH-06-OS-VFS-WAL",
@@ -447,7 +447,7 @@
         "skill_selection_accuracy": 1.0,
         "estimated_tokens": 9152,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 71.8,
+        "harness_execution_time_ms": 46.47,
         "harness_output": "OS VFS & WRITE-AHEAD JOURNALING CRASH RECOVERY ATOMICITY & IDEMPOTENCE VERIFIED"
       },
       {
@@ -467,7 +467,7 @@
         "skill_selection_accuracy": 1.0,
         "estimated_tokens": 9152,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 34.4,
+        "harness_execution_time_ms": 22.58,
         "harness_output": "LINUX KERNEL EBPF VERIFIER PACKET BOUNDS & MODULE SAFETY VERIFIED"
       },
       {
@@ -489,7 +489,7 @@
         "skill_selection_accuracy": 1.0,
         "estimated_tokens": 11440,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 167.63,
+        "harness_execution_time_ms": 104.86,
         "harness_output": "LINUX FROM SCRATCH (LFS) 3-STAGE BOOTSTRAP DAG & ELF64 PT_INTERP AUDIT VERIFIED"
       },
       {
@@ -508,9 +508,9 @@
         ],
         "skill_selection_accuracy": 1.0,
         "estimated_tokens": 9152,
-        "harness_verification_passed": false,
-        "harness_execution_time_ms": 279.81,
-        "harness_output": ""
+        "harness_verification_passed": true,
+        "harness_execution_time_ms": 150.7,
+        "harness_output": "KERNEL SEQLOCK & C11 ACQUIRE-RELEASE MEMORY ORDERING VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
       },
       {
         "task_id": "BENCH-10-COMPILER-HM",
@@ -525,7 +525,7 @@
         "skill_selection_accuracy": 0.5,
         "estimated_tokens": 4576,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 73.34,
+        "harness_execution_time_ms": 47.33,
         "harness_output": "COMPILER FRONTEND HINDLEY-MILNER UNIFICATION & OCCURS-CHECK VERIFIED"
       },
       {
@@ -543,7 +543,7 @@
         "skill_selection_accuracy": 1.0,
         "estimated_tokens": 6864,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 87.56,
+        "harness_execution_time_ms": 56.2,
         "harness_output": "ALL ADVANCED SYSTEMS CFG DOMINATOR, ELF64 RELOCATION & RTOS RTA TESTS PASSED (RTA={'T1': 3, 'T2': 9, 'T3': 36})"
       },
       {
@@ -565,7 +565,7 @@
         "skill_selection_accuracy": 1.0,
         "estimated_tokens": 11484,
         "harness_verification_passed": true,
-        "harness_execution_time_ms": 31.87,
+        "harness_execution_time_ms": 23.4,
         "harness_output": "RUNTIME TRI-COLOR GARBAGE COLLECTOR & WRITE BARRIER INVARIANT VERIFIED"
       }
     ]

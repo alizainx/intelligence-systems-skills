@@ -37,3 +37,9 @@ jobs:
         run: |
           python3 evaluation/pipeline.py
           python3 tests/regression/test_intelligence_systems.py
+
+      - name: Verify 200-skill agent pack
+        run: |
+          python3 tests/agents/build_index.py
+          git diff --exit-code agents/
+          python3 tests/agents/verify_agents.py

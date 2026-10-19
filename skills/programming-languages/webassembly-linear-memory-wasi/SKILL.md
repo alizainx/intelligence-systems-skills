@@ -18,7 +18,7 @@ Construct, inspect, optimize, and verify WebAssembly (.wasm/.wat) modules, linea
 - **Purpose**: Provide deep, language-specific engineering intelligence across all 20 language dimensions and 14 advanced coding capabilities for **WebAssembly**.
 - **Supported Tasks**: Production code generation, existing code analysis, multi-file implementation, complex debugging, refactoring, dependency troubleshooting, compilation error resolution, performance optimization, security auditing, algorithm implementation, unit/integration testing, build-system troubleshooting, and large-project maintenance.
 - **Required Knowledge**: W3C WebAssembly Core Specification 2.0, WASI (Preview 1 / Preview 2 Component Model) (Wasm 1.0 / 2.0 (SIMD128, Bulk Memory, Multi-Value, Tail Call))
-- **Dependencies**: Host verification harness (`tests/run_verification.py`) and target toolchain (``clang --target=wasm32-wasi`, `cargo build --target wasm32-wasip1`, `wasm-opt -O3`.`).
+- **Dependencies**: Target toolchain (``clang --target=wasm32-wasi`, `cargo build --target wasm32-wasip1`, `wasm-opt -O3`.`).
 - **Compatibility Requirements**: Model-agnostic Markdown + progressive disclosure (`references/language-engineering-matrix.md`).
 
 ## B. Activation Criteria
@@ -76,11 +76,7 @@ Follow `UNDERSTAND -> PLAN -> IMPLEMENT -> COMPILE -> TEST -> VERIFY -> REVIEW` 
 
 ### Verification Methods and Test Requirements
 
-Execute the language verification suite:
-
-```bash
-python3 skills/programming-languages/webassembly-linear-memory-wasi/tests/run_verification.py
-```
+Build and run the nominal, boundary, and negative cases with the target toolchain listed under Dependencies (strict warnings, sanitizers/analyzers where available), and record the exact toolchain status.
 
 ### Failure Conditions, Boundary Cases, and Tolerances
 
@@ -94,7 +90,7 @@ python3 skills/programming-languages/webassembly-linear-memory-wasi/tests/run_ve
 
 1. **Stage 1 (Requirement Verification)**: Confirm version (Wasm 1.0 / 2.0 (SIMD128, Bulk Memory, Multi-Value, Tail Call)), interfaces, and module layout.
 2. **Stage 2 (Technical Verification)**: Audit type soundness, memory lifetime/ownership, and concurrency ordering.
-3. **Stage 3 (Implementation Verification)**: Compile or execute nominal workloads via `run_verification.py`.
+3. **Stage 3 (Implementation Verification)**: Compile or execute nominal workloads with the target toolchain.
 4. **Stage 4 (Edge-Case Verification)**: Test boundary, overflow, malformed, and error-unwinding paths.
 5. **Stage 5 (Independent Review)**: Run static analysis, AST/model auditing, or dynamic sanitizers.
 6. **Stage 6 (Final Validation)**: Record honest verification status (`VERIFIED` vs. `PARTIALLY VERIFIED`) in `validation.md`.

@@ -18,7 +18,7 @@ Write, analyze, and verify RISC-V assembly code for RV32 and RV64 targets coveri
 - **Purpose**: Provide deep, language-specific engineering intelligence across all 20 language dimensions and 14 advanced coding capabilities for **Assembly (RISC-V)**.
 - **Supported Tasks**: Production code generation, existing code analysis, multi-file implementation, complex debugging, refactoring, dependency troubleshooting, compilation error resolution, performance optimization, security auditing, algorithm implementation, unit/integration testing, build-system troubleshooting, and large-project maintenance.
 - **Required Knowledge**: The RISC-V Instruction Set Manual (Volume I: Unprivileged ISA, Volume II: Privileged Architecture), RISC-V ELF psABI (RV32IMAC / RV64GC (IMAFDC_Zicsr_Zifencei) / RVV 1.0)
-- **Dependencies**: Host verification harness (`tests/run_verification.py`) and target toolchain (`GCC/Clang `-march=rv64gc -mabi=lp64d -mcmodel=medany`.`).
+- **Dependencies**: Target toolchain (`GCC/Clang `-march=rv64gc -mabi=lp64d -mcmodel=medany`.`).
 - **Compatibility Requirements**: Model-agnostic Markdown + progressive disclosure (`references/language-engineering-matrix.md`).
 
 ## B. Activation Criteria
@@ -76,11 +76,7 @@ Follow `UNDERSTAND -> PLAN -> IMPLEMENT -> COMPILE -> TEST -> VERIFY -> REVIEW` 
 
 ### Verification Methods and Test Requirements
 
-Execute the language verification suite:
-
-```bash
-python3 skills/systems-programming/riscv-assembly-engineering/tests/run_verification.py
-```
+Build and run the nominal, boundary, and negative cases with the target toolchain listed under Dependencies (strict warnings, sanitizers/analyzers where available), and record the exact toolchain status.
 
 ### Failure Conditions, Boundary Cases, and Tolerances
 
@@ -94,7 +90,7 @@ python3 skills/systems-programming/riscv-assembly-engineering/tests/run_verifica
 
 1. **Stage 1 (Requirement Verification)**: Confirm version (RV32IMAC / RV64GC (IMAFDC_Zicsr_Zifencei) / RVV 1.0), interfaces, and module layout.
 2. **Stage 2 (Technical Verification)**: Audit type soundness, memory lifetime/ownership, and concurrency ordering.
-3. **Stage 3 (Implementation Verification)**: Compile or execute nominal workloads via `run_verification.py`.
+3. **Stage 3 (Implementation Verification)**: Compile or execute nominal workloads with the target toolchain.
 4. **Stage 4 (Edge-Case Verification)**: Test boundary, overflow, malformed, and error-unwinding paths.
 5. **Stage 5 (Independent Review)**: Run static analysis, AST/model auditing, or dynamic sanitizers.
 6. **Stage 6 (Final Validation)**: Record honest verification status (`VERIFIED` vs. `PARTIALLY VERIFIED`) in `validation.md`.

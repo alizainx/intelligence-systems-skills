@@ -1,0 +1,8 @@
+{
+  "provider": "gemini",
+  "recommended_models": "gemini-2.5-pro",
+  "tier0_index": "../../registry.json",
+  "tier1_graph": "../../skill-graph.json",
+  "max_chained_skills": 3,
+  "web_agent_mode": "axtree_distilled_ref_ids"
+}

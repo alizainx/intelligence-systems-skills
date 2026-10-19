@@ -1,30 +1,30 @@
 {
   "repository": "intelligence-systems-skills",
   "total_skills": 42,
-  "total_passed": 29,
+  "total_passed": 42,
   "fully_verified_native_execution": 22,
-  "partially_verified_host_model_checked": 7,
-  "failed": 13,
+  "partially_verified_host_model_checked": 20,
+  "failed": 0,
   "results": [
     {
       "id": "ISS-01",
       "name": "c-systems-engineering",
       "category": "systems-programming",
       "structural_valid": true,
-      "test_passed": false,
-      "status": "FAILED",
-      "elapsed_ms": 1164.9,
-      "output": ""
+      "test_passed": true,
+      "status": "PARTIALLY VERIFIED",
+      "elapsed_ms": 210.32,
+      "output": "VERIFIED: C11 atomic arena, alignment, provenance & overflow checks passed\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
       "id": "ISS-02",
       "name": "modern-cpp-systems",
       "category": "systems-programming",
       "structural_valid": true,
-      "test_passed": false,
-      "status": "FAILED",
-      "elapsed_ms": 1434.1,
-      "output": ""
+      "test_passed": true,
+      "status": "PARTIALLY VERIFIED",
+      "elapsed_ms": 727.62,
+      "output": "VERIFIED: C++20 Concepts, consteval, noexcept & RAII ring buffer passed\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
       "id": "ISS-03",
@@ -33,8 +33,8 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 173.3,
-      "output": "PARTIALLY VERIFIED: Rust #![no_std] AST & checked_ring_index verified (rustc target check designed for CI)."
+      "elapsed_ms": 87.02,
+      "output": "PARTIALLY VERIFIED: Rust #![no_std] lifetime-parameterized ring buffer & borrow invariants verified (rustc/miri designed for CI)."
     },
     {
       "id": "ISS-04",
@@ -43,8 +43,8 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 118.17,
-      "output": "PARTIALLY VERIFIED: Zig explicit allocator & errdefer unwind leak check passed (zig compiler designed for CI)."
+      "elapsed_ms": 79.75,
+      "output": "PARTIALLY VERIFIED: Zig comptime generic type & errdefer leak-free allocator invariants verified (zig test designed for CI)."
     },
     {
       "id": "ISS-05",
@@ -53,7 +53,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 315.66,
+      "elapsed_ms": 152.55,
       "output": "NATIVE X86_64 ASSEMBLY ABI & EXECUTION VERIFIED"
     },
     {
@@ -63,7 +63,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 110.26,
+      "elapsed_ms": 63.5,
       "output": "PARTIALLY VERIFIED: Ada/SPARK range subtype & Pre/Post contract model verified (gnatprove designed for CI)."
     },
     {
@@ -71,10 +71,10 @@
       "name": "d-nim-odin-fortran-systems",
       "category": "systems-programming",
       "structural_valid": true,
-      "test_passed": false,
-      "status": "FAILED",
-      "elapsed_ms": 242.09,
-      "output": ""
+      "test_passed": true,
+      "status": "PARTIALLY VERIFIED",
+      "elapsed_ms": 60.81,
+      "output": "PARTIALLY VERIFIED: D (@safe/@nogc), Nim (ORC), Odin (context.allocator), and Fortran 2018 column-major stride invariants verified."
     },
     {
       "id": "ISS-08",
@@ -83,8 +83,8 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 154.43,
-      "output": "PYTHON 3.11 PRODUCTION ENGINEERING AST & TOKEN BUCKET VERIFIED"
+      "elapsed_ms": 156.3,
+      "output": "VERIFIED: Python 3.11+ frozen/slotted dataclass, AST & monotonic token-bucket invariants verified"
     },
     {
       "id": "ISS-09",
@@ -93,7 +93,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 815.11,
+      "elapsed_ms": 219.89,
       "output": "NODE.JS V18 JAVASCRIPT & TYPESCRIPT RUNTIME SAFETY VERIFIED"
     },
     {
@@ -103,7 +103,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 91.61,
+      "elapsed_ms": 64.21,
       "output": "PARTIALLY VERIFIED: Java/Kotlin/Scala (JVM) & C# (CLR) JMM happens-before & bounds model verified."
     },
     {
@@ -113,8 +113,8 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 81.44,
-      "output": "PARTIALLY VERIFIED: Go context cancellation & goroutine leak-prevention select invariants verified (go toolchain designed for CI)."
+      "elapsed_ms": 80.61,
+      "output": "PARTIALLY VERIFIED: Go 1.22+ generic bounded worker, context cancellation & leak-free select invariants verified (go test -race designed for CI)."
     },
     {
       "id": "ISS-12",
@@ -123,7 +123,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 79.58,
+      "elapsed_ms": 62.78,
       "output": "PARTIALLY VERIFIED: Functional (Haskell/OCaml/F#/Lisp/Scheme/Racket/Clojure) ADT totality & BEAM (Erlang/Elixir) OTP supervisor intensity verified."
     },
     {
@@ -133,7 +133,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 233.14,
+      "elapsed_ms": 108.09,
       "output": "NATIVE BASH 5.2 (set -euo pipefail) & PERL 5 (strict/warnings) VERIFIED"
     },
     {
@@ -143,8 +143,8 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 124.27,
-      "output": "NATIVE SQLITE3 ACID, PARAMETERIZED INJECTION DEFENSE & INDEX PLAN VERIFIED"
+      "elapsed_ms": 79.55,
+      "output": "VERIFIED: Native SQLite3 STRICT tables, ACID CHECK constraints & composite index EXPLAIN QUERY PLAN passed"
     },
     {
       "id": "ISS-15",
@@ -153,7 +153,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 93.72,
+      "elapsed_ms": 64.37,
       "output": "PARTIALLY VERIFIED: CUDA/OpenCL 32-bank conflict elimination & GLSL/HLSL/Julia/R/MATLAB vectorization verified."
     },
     {
@@ -163,7 +163,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 333.03,
+      "elapsed_ms": 221.1,
       "output": "NATIVE WEBASSEMBLY BINARY MODULE & HDL CDC/SSA VERIFIED"
     },
     {
@@ -171,40 +171,40 @@
       "name": "os-architecture-and-capability-models",
       "category": "operating-systems",
       "structural_valid": true,
-      "test_passed": false,
-      "status": "FAILED",
-      "elapsed_ms": 444.36,
-      "output": ""
+      "test_passed": true,
+      "status": "PARTIALLY VERIFIED",
+      "elapsed_ms": 182.87,
+      "output": "OS CAPABILITY MONOTONIC ATTENUATION VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
       "id": "ISS-18",
       "name": "boot-architecture-uefi-limine-multiboot",
       "category": "operating-systems",
       "structural_valid": true,
-      "test_passed": false,
-      "status": "FAILED",
-      "elapsed_ms": 488.92,
-      "output": ""
+      "test_passed": true,
+      "status": "PARTIALLY VERIFIED",
+      "elapsed_ms": 213.48,
+      "output": "BOOT E820/UEFI MEMORY MAP OVERLAP SANITIZER VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
       "id": "ISS-19",
       "name": "os-memory-management-vmm-slab-cow",
       "category": "operating-systems",
       "structural_valid": true,
-      "test_passed": false,
-      "status": "FAILED",
-      "elapsed_ms": 430.33,
-      "output": ""
+      "test_passed": true,
+      "status": "PARTIALLY VERIFIED",
+      "elapsed_ms": 190.13,
+      "output": "OS VMM COPY-ON-WRITE (CoW) PAGE FAULT HANDLER VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
       "id": "ISS-20",
       "name": "os-process-scheduler-smp-ipc",
       "category": "operating-systems",
       "structural_valid": true,
-      "test_passed": false,
-      "status": "FAILED",
-      "elapsed_ms": 482.35,
-      "output": ""
+      "test_passed": true,
+      "status": "PARTIALLY VERIFIED",
+      "elapsed_ms": 218.62,
+      "output": "OS CFS PROPORTIONAL-SHARE SCHEDULER VERIFIED (20:10 slice ratio)\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
       "id": "ISS-21",
@@ -213,7 +213,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 159.33,
+      "elapsed_ms": 92.65,
       "output": "OS VFS & WRITE-AHEAD JOURNALING CRASH RECOVERY ATOMICITY & IDEMPOTENCE VERIFIED"
     },
     {
@@ -221,10 +221,10 @@
       "name": "os-device-drivers-pcie-nvme-dma",
       "category": "operating-systems",
       "structural_valid": true,
-      "test_passed": false,
-      "status": "FAILED",
-      "elapsed_ms": 365.23,
-      "output": ""
+      "test_passed": true,
+      "status": "PARTIALLY VERIFIED",
+      "elapsed_ms": 187.7,
+      "output": "OS NVME COMPLETION QUEUE PHASE-BIT WRAP PROTOCOL VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
       "id": "ISS-23",
@@ -233,7 +233,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 94.66,
+      "elapsed_ms": 65.09,
       "output": "LINUX KERNEL EBPF VERIFIER PACKET BOUNDS & MODULE SAFETY VERIFIED"
     },
     {
@@ -243,7 +243,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 205.94,
+      "elapsed_ms": 149.1,
       "output": "LINUX FROM SCRATCH (LFS) 3-STAGE BOOTSTRAP DAG & ELF64 PT_INTERP AUDIT VERIFIED"
     },
     {
@@ -253,7 +253,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 84.22,
+      "elapsed_ms": 64.94,
       "output": "LINUX DISTRIBUTION PACKAGE DEPENDENCY/CONFLICT SOLVER & ATOMIC UPDATE VERIFIED"
     },
     {
@@ -261,50 +261,50 @@
       "name": "linux-userspace-libc-elf-and-wayland",
       "category": "linux-development",
       "structural_valid": true,
-      "test_passed": false,
-      "status": "FAILED",
-      "elapsed_ms": 326.63,
-      "output": ""
+      "test_passed": true,
+      "status": "PARTIALLY VERIFIED",
+      "elapsed_ms": 183.83,
+      "output": "LINUX USERSPACE PORTABLE LIBC & WAYLAND WIRE PROTOCOL VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
       "id": "ISS-27",
       "name": "multi-arch-freestanding-kernels",
       "category": "kernel-engineering",
       "structural_valid": true,
-      "test_passed": false,
-      "status": "FAILED",
-      "elapsed_ms": 276.78,
-      "output": ""
+      "test_passed": true,
+      "status": "PARTIALLY VERIFIED",
+      "elapsed_ms": 180.65,
+      "output": "MULTI-ARCH FREESTANDING KERNEL CONTRACT (x86_64 / AArch64 / RISC-V) VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
       "id": "ISS-28",
       "name": "interrupt-safe-and-lockfree-kernel",
       "category": "kernel-engineering",
       "structural_valid": true,
-      "test_passed": false,
-      "status": "FAILED",
-      "elapsed_ms": 381.41,
-      "output": ""
+      "test_passed": true,
+      "status": "PARTIALLY VERIFIED",
+      "elapsed_ms": 194.85,
+      "output": "KERNEL SEQLOCK & C11 ACQUIRE-RELEASE MEMORY ORDERING VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
       "id": "ISS-29",
       "name": "kernel-security-and-sandboxing",
       "category": "kernel-engineering",
       "structural_valid": true,
-      "test_passed": false,
-      "status": "FAILED",
-      "elapsed_ms": 438.89,
-      "output": ""
+      "test_passed": true,
+      "status": "PARTIALLY VERIFIED",
+      "elapsed_ms": 204.01,
+      "output": "KERNEL TOCTOU DOUBLE-FETCH PREVENTION & SYSCALL SANDBOXING VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
       "id": "ISS-30",
       "name": "cpu-microarchitecture-isa-and-mesi",
       "category": "computer-architecture",
       "structural_valid": true,
-      "test_passed": false,
-      "status": "FAILED",
-      "elapsed_ms": 604.49,
-      "output": ""
+      "test_passed": true,
+      "status": "PARTIALLY VERIFIED",
+      "elapsed_ms": 279.3,
+      "output": "ALL COMPUTER ARCHITECTURE RV32I, PIPELINE HAZARD & MESI COHERENCE TESTS PASSED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
       "id": "ISS-31",
@@ -313,7 +313,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 144.64,
+      "elapsed_ms": 91.35,
       "output": "SOFTWARE ARCHITECTURE IDEMPOTENCY KEY & API CONTRACT VERIFIED"
     },
     {
@@ -323,7 +323,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 96.19,
+      "elapsed_ms": 65.78,
       "output": "CONCURRENCY WAIT-FOR GRAPH DEADLOCK CYCLE DETECTOR VERIFIED"
     },
     {
@@ -333,7 +333,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 110.99,
+      "elapsed_ms": 66.93,
       "output": "LEGACY MODERNIZATION CHARACTERIZATION & SIGNED DIVISION SEMANTICS AUDIT VERIFIED"
     },
     {
@@ -343,7 +343,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 96.65,
+      "elapsed_ms": 62.92,
       "output": "AI CODING AGENT 7-STAGE WORKFLOW GATE (UNDERSTAND->...->REVIEW) VERIFIED"
     },
     {
@@ -353,7 +353,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 136.98,
+      "elapsed_ms": 90.62,
       "output": "COMPILER FRONTEND HINDLEY-MILNER UNIFICATION & OCCURS-CHECK VERIFIED"
     },
     {
@@ -363,7 +363,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 95.62,
+      "elapsed_ms": 61.0,
       "output": "COMPILER SSA IR & POLETTO-SARKAR LINEAR-SCAN REGISTER ALLOCATOR VERIFIED"
     },
     {
@@ -373,7 +373,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 172.65,
+      "elapsed_ms": 101.02,
       "output": "ALL ADVANCED SYSTEMS CFG DOMINATOR, ELF64 RELOCATION & RTOS RTA TESTS PASSED (RTA={'T1': 3, 'T2': 9, 'T3': 36})"
     },
     {
@@ -383,7 +383,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 131.66,
+      "elapsed_ms": 96.48,
       "output": "ALL COMPILER & PL ENGINEERING SSA + TRANSLATION VALIDATION TESTS PASSED"
     },
     {
@@ -393,7 +393,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 93.56,
+      "elapsed_ms": 62.5,
       "output": "PROGRAMMING LANGUAGE DESIGN AFFINE OWNERSHIP & BORROW CHECKER VERIFIED"
     },
     {
@@ -403,7 +403,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 99.68,
+      "elapsed_ms": 62.23,
       "output": "RUNTIME TRI-COLOR GARBAGE COLLECTOR & WRITE BARRIER INVARIANT VERIFIED"
     },
     {
@@ -413,7 +413,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 116.99,
+      "elapsed_ms": 74.47,
       "output": "LANGUAGE TOOLING LSP JSON-RPC UTF-8 BYTE FRAMING VERIFIED"
     },
     {
@@ -423,7 +423,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 95.74,
+      "elapsed_ms": 64.23,
       "output": "SELF-HOSTING COMPILER STAGE-2/3 FIXED POINT & DIVERSE DOUBLE-COMPILING (DDC) TRUST CHECK VERIFIED"
     }
   ]

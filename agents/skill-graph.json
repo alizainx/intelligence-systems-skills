@@ -1,0 +1,4192 @@
+{
+  "schema_version": "2.0.0",
+  "description": "O(1) skill-to-skill chaining and routing graph",
+  "total_nodes": 200,
+  "nodes": {
+    "c-systems-kernel": {
+      "id": "ISS-001",
+      "path": "skills/c-systems-kernel/SKILL.md",
+      "chain_with": [
+        {
+          "name": "zig-comptime-allocators",
+          "id": "ISS-004",
+          "path": "skills/zig-comptime-allocators/SKILL.md"
+        },
+        {
+          "name": "virtual-memory-cow-slab",
+          "id": "ISS-053",
+          "path": "skills/virtual-memory-cow-slab/SKILL.md"
+        },
+        {
+          "name": "spatial-temporal-memory-mitigations",
+          "id": "ISS-092",
+          "path": "skills/spatial-temporal-memory-mitigations/SKILL.md"
+        }
+      ]
+    },
+    "cpp-modern-raii": {
+      "id": "ISS-002",
+      "path": "skills/cpp-modern-raii/SKILL.md",
+      "chain_with": [
+        {
+          "name": "rust-ownership-nostd",
+          "id": "ISS-003",
+          "path": "skills/rust-ownership-nostd/SKILL.md"
+        },
+        {
+          "name": "c-systems-kernel",
+          "id": "ISS-001",
+          "path": "skills/c-systems-kernel/SKILL.md"
+        },
+        {
+          "name": "roofline-ilp-simd-optimization",
+          "id": "ISS-199",
+          "path": "skills/roofline-ilp-simd-optimization/SKILL.md"
+        }
+      ]
+    },
+    "rust-ownership-nostd": {
+      "id": "ISS-003",
+      "path": "skills/rust-ownership-nostd/SKILL.md",
+      "chain_with": [
+        {
+          "name": "ownership-borrow-region-checkers",
+          "id": "ISS-073",
+          "path": "skills/ownership-borrow-region-checkers/SKILL.md"
+        },
+        {
+          "name": "c-systems-kernel",
+          "id": "ISS-001",
+          "path": "skills/c-systems-kernel/SKILL.md"
+        },
+        {
+          "name": "arm-cortex-m-baremetal-cmsis",
+          "id": "ISS-066",
+          "path": "skills/arm-cortex-m-baremetal-cmsis/SKILL.md"
+        }
+      ]
+    },
+    "zig-comptime-allocators": {
+      "id": "ISS-004",
+      "path": "skills/zig-comptime-allocators/SKILL.md",
+      "chain_with": [
+        {
+          "name": "c-systems-kernel",
+          "id": "ISS-001",
+          "path": "skills/c-systems-kernel/SKILL.md"
+        },
+        {
+          "name": "uefi-limine-multiboot",
+          "id": "ISS-052",
+          "path": "skills/uefi-limine-multiboot/SKILL.md"
+        },
+        {
+          "name": "elf-pe-macho-linker-relocations",
+          "id": "ISS-078",
+          "path": "skills/elf-pe-macho-linker-relocations/SKILL.md"
+        }
+      ]
+    },
+    "x86-64-avx-assembly": {
+      "id": "ISS-005",
+      "path": "skills/x86-64-avx-assembly/SKILL.md",
+      "chain_with": [
+        {
+          "name": "arm-aarch64-neon-assembly",
+          "id": "ISS-006",
+          "path": "skills/arm-aarch64-neon-assembly/SKILL.md"
+        },
+        {
+          "name": "riscv-rv64gc-assembly",
+          "id": "ISS-007",
+          "path": "skills/riscv-rv64gc-assembly/SKILL.md"
+        },
+        {
+          "name": "roofline-ilp-simd-optimization",
+          "id": "ISS-199",
+          "path": "skills/roofline-ilp-simd-optimization/SKILL.md"
+        }
+      ]
+    },
+    "arm-aarch64-neon-assembly": {
+      "id": "ISS-006",
+      "path": "skills/arm-aarch64-neon-assembly/SKILL.md",
+      "chain_with": [
+        {
+          "name": "x86-64-avx-assembly",
+          "id": "ISS-005",
+          "path": "skills/x86-64-avx-assembly/SKILL.md"
+        },
+        {
+          "name": "arm-cortex-m-baremetal-cmsis",
+          "id": "ISS-066",
+          "path": "skills/arm-cortex-m-baremetal-cmsis/SKILL.md"
+        },
+        {
+          "name": "riscv-rv64gc-assembly",
+          "id": "ISS-007",
+          "path": "skills/riscv-rv64gc-assembly/SKILL.md"
+        }
+      ]
+    },
+    "riscv-rv64gc-assembly": {
+      "id": "ISS-007",
+      "path": "skills/riscv-rv64gc-assembly/SKILL.md",
+      "chain_with": [
+        {
+          "name": "x86-64-avx-assembly",
+          "id": "ISS-005",
+          "path": "skills/x86-64-avx-assembly/SKILL.md"
+        },
+        {
+          "name": "arm-aarch64-neon-assembly",
+          "id": "ISS-006",
+          "path": "skills/arm-aarch64-neon-assembly/SKILL.md"
+        },
+        {
+          "name": "riscv-privileged-csr-firmware",
+          "id": "ISS-068",
+          "path": "skills/riscv-privileged-csr-firmware/SKILL.md"
+        }
+      ]
+    },
+    "ada-high-integrity": {
+      "id": "ISS-008",
+      "path": "skills/ada-high-integrity/SKILL.md",
+      "chain_with": [
+        {
+          "name": "spark-formal-verification",
+          "id": "ISS-009",
+          "path": "skills/spark-formal-verification/SKILL.md"
+        },
+        {
+          "name": "rtos-rma-edf-schedulability",
+          "id": "ISS-069",
+          "path": "skills/rtos-rma-edf-schedulability/SKILL.md"
+        },
+        {
+          "name": "iso26262-asil-fmea-fault-watchdogs",
+          "id": "ISS-160",
+          "path": "skills/iso26262-asil-fmea-fault-watchdogs/SKILL.md"
+        }
+      ]
+    },
+    "spark-formal-verification": {
+      "id": "ISS-009",
+      "path": "skills/spark-formal-verification/SKILL.md",
+      "chain_with": [
+        {
+          "name": "ada-high-integrity",
+          "id": "ISS-008",
+          "path": "skills/ada-high-integrity/SKILL.md"
+        },
+        {
+          "name": "induction-contradiction-coq-lean-proofs",
+          "id": "ISS-185",
+          "path": "skills/induction-contradiction-coq-lean-proofs/SKILL.md"
+        },
+        {
+          "name": "control-barrier-functions-qp-shield",
+          "id": "ISS-159",
+          "path": "skills/control-barrier-functions-qp-shield/SKILL.md"
+        }
+      ]
+    },
+    "d-systems-metaprogramming": {
+      "id": "ISS-010",
+      "path": "skills/d-systems-metaprogramming/SKILL.md",
+      "chain_with": [
+        {
+          "name": "cpp-modern-raii",
+          "id": "ISS-002",
+          "path": "skills/cpp-modern-raii/SKILL.md"
+        },
+        {
+          "name": "nim-ast-systems",
+          "id": "ISS-011",
+          "path": "skills/nim-ast-systems/SKILL.md"
+        },
+        {
+          "name": "odin-data-oriented",
+          "id": "ISS-012",
+          "path": "skills/odin-data-oriented/SKILL.md"
+        }
+      ]
+    },
+    "nim-ast-systems": {
+      "id": "ISS-011",
+      "path": "skills/nim-ast-systems/SKILL.md",
+      "chain_with": [
+        {
+          "name": "c-systems-kernel",
+          "id": "ISS-001",
+          "path": "skills/c-systems-kernel/SKILL.md"
+        },
+        {
+          "name": "zig-comptime-allocators",
+          "id": "ISS-004",
+          "path": "skills/zig-comptime-allocators/SKILL.md"
+        },
+        {
+          "name": "d-systems-metaprogramming",
+          "id": "ISS-010",
+          "path": "skills/d-systems-metaprogramming/SKILL.md"
+        }
+      ]
+    },
+    "odin-data-oriented": {
+      "id": "ISS-012",
+      "path": "skills/odin-data-oriented/SKILL.md",
+      "chain_with": [
+        {
+          "name": "zig-comptime-allocators",
+          "id": "ISS-004",
+          "path": "skills/zig-comptime-allocators/SKILL.md"
+        },
+        {
+          "name": "c-systems-kernel",
+          "id": "ISS-001",
+          "path": "skills/c-systems-kernel/SKILL.md"
+        },
+        {
+          "name": "glsl-hlsl-gpu-shaders",
+          "id": "ISS-046",
+          "path": "skills/glsl-hlsl-gpu-shaders/SKILL.md"
+        }
+      ]
+    },
+    "fortran-modern-hpc": {
+      "id": "ISS-013",
+      "path": "skills/fortran-modern-hpc/SKILL.md",
+      "chain_with": [
+        {
+          "name": "svd-qr-cholesky-conditioned-linalg",
+          "id": "ISS-171",
+          "path": "skills/svd-qr-cholesky-conditioned-linalg/SKILL.md"
+        },
+        {
+          "name": "rk45-bdf-symplectic-pde-integrators",
+          "id": "ISS-172",
+          "path": "skills/rk45-bdf-symplectic-pde-integrators/SKILL.md"
+        },
+        {
+          "name": "roofline-ilp-simd-optimization",
+          "id": "ISS-199",
+          "path": "skills/roofline-ilp-simd-optimization/SKILL.md"
+        }
+      ]
+    },
+    "go-concurrent-runtime": {
+      "id": "ISS-014",
+      "path": "skills/go-concurrent-runtime/SKILL.md",
+      "chain_with": [
+        {
+          "name": "grpc-http3-backpressure-load-shedding",
+          "id": "ISS-167",
+          "path": "skills/grpc-http3-backpressure-load-shedding/SKILL.md"
+        },
+        {
+          "name": "raft-paxos-consensus-replication",
+          "id": "ISS-161",
+          "path": "skills/raft-paxos-consensus-replication/SKILL.md"
+        },
+        {
+          "name": "io-uring-epoll-zero-copy-networking",
+          "id": "ISS-166",
+          "path": "skills/io-uring-epoll-zero-copy-networking/SKILL.md"
+        }
+      ]
+    },
+    "java-low-latency-jvm": {
+      "id": "ISS-015",
+      "path": "skills/java-low-latency-jvm/SKILL.md",
+      "chain_with": [
+        {
+          "name": "kotlin-coroutines-multiplatform",
+          "id": "ISS-016",
+          "path": "skills/kotlin-coroutines-multiplatform/SKILL.md"
+        },
+        {
+          "name": "scala-typelevel-akka",
+          "id": "ISS-017",
+          "path": "skills/scala-typelevel-akka/SKILL.md"
+        },
+        {
+          "name": "roofline-ilp-simd-optimization",
+          "id": "ISS-199",
+          "path": "skills/roofline-ilp-simd-optimization/SKILL.md"
+        }
+      ]
+    },
+    "kotlin-coroutines-multiplatform": {
+      "id": "ISS-016",
+      "path": "skills/kotlin-coroutines-multiplatform/SKILL.md",
+      "chain_with": [
+        {
+          "name": "java-low-latency-jvm",
+          "id": "ISS-015",
+          "path": "skills/java-low-latency-jvm/SKILL.md"
+        },
+        {
+          "name": "swift-arc-concurrency",
+          "id": "ISS-019",
+          "path": "skills/swift-arc-concurrency/SKILL.md"
+        },
+        {
+          "name": "dart-isolates-aot",
+          "id": "ISS-020",
+          "path": "skills/dart-isolates-aot/SKILL.md"
+        }
+      ]
+    },
+    "scala-typelevel-akka": {
+      "id": "ISS-017",
+      "path": "skills/scala-typelevel-akka/SKILL.md",
+      "chain_with": [
+        {
+          "name": "haskell-ghc-laziness-types",
+          "id": "ISS-031",
+          "path": "skills/haskell-ghc-laziness-types/SKILL.md"
+        },
+        {
+          "name": "ocaml-modules-effects",
+          "id": "ISS-032",
+          "path": "skills/ocaml-modules-effects/SKILL.md"
+        },
+        {
+          "name": "java-low-latency-jvm",
+          "id": "ISS-015",
+          "path": "skills/java-low-latency-jvm/SKILL.md"
+        }
+      ]
+    },
+    "csharp-dotnet-simd": {
+      "id": "ISS-018",
+      "path": "skills/csharp-dotnet-simd/SKILL.md",
+      "chain_with": [
+        {
+          "name": "cpp-modern-raii",
+          "id": "ISS-002",
+          "path": "skills/cpp-modern-raii/SKILL.md"
+        },
+        {
+          "name": "fsharp-algebraic-async",
+          "id": "ISS-033",
+          "path": "skills/fsharp-algebraic-async/SKILL.md"
+        },
+        {
+          "name": "java-low-latency-jvm",
+          "id": "ISS-015",
+          "path": "skills/java-low-latency-jvm/SKILL.md"
+        }
+      ]
+    },
+    "swift-arc-concurrency": {
+      "id": "ISS-019",
+      "path": "skills/swift-arc-concurrency/SKILL.md",
+      "chain_with": [
+        {
+          "name": "rust-ownership-nostd",
+          "id": "ISS-003",
+          "path": "skills/rust-ownership-nostd/SKILL.md"
+        },
+        {
+          "name": "kotlin-coroutines-multiplatform",
+          "id": "ISS-016",
+          "path": "skills/kotlin-coroutines-multiplatform/SKILL.md"
+        },
+        {
+          "name": "dart-isolates-aot",
+          "id": "ISS-020",
+          "path": "skills/dart-isolates-aot/SKILL.md"
+        }
+      ]
+    },
+    "dart-isolates-aot": {
+      "id": "ISS-020",
+      "path": "skills/dart-isolates-aot/SKILL.md",
+      "chain_with": [
+        {
+          "name": "typescript-sound-types",
+          "id": "ISS-023",
+          "path": "skills/typescript-sound-types/SKILL.md"
+        },
+        {
+          "name": "kotlin-coroutines-multiplatform",
+          "id": "ISS-016",
+          "path": "skills/kotlin-coroutines-multiplatform/SKILL.md"
+        },
+        {
+          "name": "swift-arc-concurrency",
+          "id": "ISS-019",
+          "path": "skills/swift-arc-concurrency/SKILL.md"
+        }
+      ]
+    },
+    "python-deterministic-typing": {
+      "id": "ISS-021",
+      "path": "skills/python-deterministic-typing/SKILL.md",
+      "chain_with": [
+        {
+          "name": "zero-leakage-feature-pipelines",
+          "id": "ISS-101",
+          "path": "skills/zero-leakage-feature-pipelines/SKILL.md"
+        },
+        {
+          "name": "svd-qr-cholesky-conditioned-linalg",
+          "id": "ISS-171",
+          "path": "skills/svd-qr-cholesky-conditioned-linalg/SKILL.md"
+        },
+        {
+          "name": "typescript-sound-types",
+          "id": "ISS-023",
+          "path": "skills/typescript-sound-types/SKILL.md"
+        }
+      ]
+    },
+    "javascript-v8-eventloop": {
+      "id": "ISS-022",
+      "path": "skills/javascript-v8-eventloop/SKILL.md",
+      "chain_with": [
+        {
+          "name": "typescript-sound-types",
+          "id": "ISS-023",
+          "path": "skills/typescript-sound-types/SKILL.md"
+        },
+        {
+          "name": "accessibility-tree-dom-distillation",
+          "id": "ISS-121",
+          "path": "skills/accessibility-tree-dom-distillation/SKILL.md"
+        },
+        {
+          "name": "wasm-llvm-ir-lowering",
+          "id": "ISS-050",
+          "path": "skills/wasm-llvm-ir-lowering/SKILL.md"
+        }
+      ]
+    },
+    "typescript-sound-types": {
+      "id": "ISS-023",
+      "path": "skills/typescript-sound-types/SKILL.md",
+      "chain_with": [
+        {
+          "name": "javascript-v8-eventloop",
+          "id": "ISS-022",
+          "path": "skills/javascript-v8-eventloop/SKILL.md"
+        },
+        {
+          "name": "accessibility-tree-dom-distillation",
+          "id": "ISS-121",
+          "path": "skills/accessibility-tree-dom-distillation/SKILL.md"
+        },
+        {
+          "name": "zero-injection-context-parsers",
+          "id": "ISS-093",
+          "path": "skills/zero-injection-context-parsers/SKILL.md"
+        }
+      ]
+    },
+    "ruby-yjit-metaprogramming": {
+      "id": "ISS-024",
+      "path": "skills/ruby-yjit-metaprogramming/SKILL.md",
+      "chain_with": [
+        {
+          "name": "elixir-otp-supervision",
+          "id": "ISS-034",
+          "path": "skills/elixir-otp-supervision/SKILL.md"
+        },
+        {
+          "name": "python-deterministic-typing",
+          "id": "ISS-021",
+          "path": "skills/python-deterministic-typing/SKILL.md"
+        },
+        {
+          "name": "sql-query-planner-acid",
+          "id": "ISS-030",
+          "path": "skills/sql-query-planner-acid/SKILL.md"
+        }
+      ]
+    },
+    "php-jit-strict-types": {
+      "id": "ISS-025",
+      "path": "skills/php-jit-strict-types/SKILL.md",
+      "chain_with": [
+        {
+          "name": "sql-query-planner-acid",
+          "id": "ISS-030",
+          "path": "skills/sql-query-planner-acid/SKILL.md"
+        },
+        {
+          "name": "zero-injection-context-parsers",
+          "id": "ISS-093",
+          "path": "skills/zero-injection-context-parsers/SKILL.md"
+        },
+        {
+          "name": "typescript-sound-types",
+          "id": "ISS-023",
+          "path": "skills/typescript-sound-types/SKILL.md"
+        }
+      ]
+    },
+    "lua-luajit-embedding": {
+      "id": "ISS-026",
+      "path": "skills/lua-luajit-embedding/SKILL.md",
+      "chain_with": [
+        {
+          "name": "c-systems-kernel",
+          "id": "ISS-001",
+          "path": "skills/c-systems-kernel/SKILL.md"
+        },
+        {
+          "name": "javascript-v8-eventloop",
+          "id": "ISS-022",
+          "path": "skills/javascript-v8-eventloop/SKILL.md"
+        },
+        {
+          "name": "wasm-llvm-ir-lowering",
+          "id": "ISS-050",
+          "path": "skills/wasm-llvm-ir-lowering/SKILL.md"
+        }
+      ]
+    },
+    "perl-text-systems": {
+      "id": "ISS-027",
+      "path": "skills/perl-text-systems/SKILL.md",
+      "chain_with": [
+        {
+          "name": "bash-posix-hardened",
+          "id": "ISS-028",
+          "path": "skills/bash-posix-hardened/SKILL.md"
+        },
+        {
+          "name": "zero-injection-context-parsers",
+          "id": "ISS-093",
+          "path": "skills/zero-injection-context-parsers/SKILL.md"
+        },
+        {
+          "name": "python-deterministic-typing",
+          "id": "ISS-021",
+          "path": "skills/python-deterministic-typing/SKILL.md"
+        }
+      ]
+    },
+    "bash-posix-hardened": {
+      "id": "ISS-028",
+      "path": "skills/bash-posix-hardened/SKILL.md",
+      "chain_with": [
+        {
+          "name": "linux-from-scratch-bootstrap",
+          "id": "ISS-061",
+          "path": "skills/linux-from-scratch-bootstrap/SKILL.md"
+        },
+        {
+          "name": "immutable-os-init-containers",
+          "id": "ISS-065",
+          "path": "skills/immutable-os-init-containers/SKILL.md"
+        },
+        {
+          "name": "hermetic-bazel-nix-ci-pipelines",
+          "id": "ISS-198",
+          "path": "skills/hermetic-bazel-nix-ci-pipelines/SKILL.md"
+        }
+      ]
+    },
+    "powershell-object-pipeline": {
+      "id": "ISS-029",
+      "path": "skills/powershell-object-pipeline/SKILL.md",
+      "chain_with": [
+        {
+          "name": "bash-posix-hardened",
+          "id": "ISS-028",
+          "path": "skills/bash-posix-hardened/SKILL.md"
+        },
+        {
+          "name": "csharp-dotnet-simd",
+          "id": "ISS-018",
+          "path": "skills/csharp-dotnet-simd/SKILL.md"
+        },
+        {
+          "name": "oauth2-mtls-zero-trust-auth",
+          "id": "ISS-097",
+          "path": "skills/oauth2-mtls-zero-trust-auth/SKILL.md"
+        }
+      ]
+    },
+    "sql-query-planner-acid": {
+      "id": "ISS-030",
+      "path": "skills/sql-query-planner-acid/SKILL.md",
+      "chain_with": [
+        {
+          "name": "btree-lsm-wal-storage-engines",
+          "id": "ISS-163",
+          "path": "skills/btree-lsm-wal-storage-engines/SKILL.md"
+        },
+        {
+          "name": "mvcc-ssi-acid-transaction-managers",
+          "id": "ISS-164",
+          "path": "skills/mvcc-ssi-acid-transaction-managers/SKILL.md"
+        },
+        {
+          "name": "zero-injection-context-parsers",
+          "id": "ISS-093",
+          "path": "skills/zero-injection-context-parsers/SKILL.md"
+        }
+      ]
+    },
+    "haskell-ghc-laziness-types": {
+      "id": "ISS-031",
+      "path": "skills/haskell-ghc-laziness-types/SKILL.md",
+      "chain_with": [
+        {
+          "name": "hindley-milner-bidirectional-types",
+          "id": "ISS-072",
+          "path": "skills/hindley-milner-bidirectional-types/SKILL.md"
+        },
+        {
+          "name": "ocaml-modules-effects",
+          "id": "ISS-032",
+          "path": "skills/ocaml-modules-effects/SKILL.md"
+        },
+        {
+          "name": "scala-typelevel-akka",
+          "id": "ISS-017",
+          "path": "skills/scala-typelevel-akka/SKILL.md"
+        }
+      ]
+    },
+    "ocaml-modules-effects": {
+      "id": "ISS-032",
+      "path": "skills/ocaml-modules-effects/SKILL.md",
+      "chain_with": [
+        {
+          "name": "hindley-milner-bidirectional-types",
+          "id": "ISS-072",
+          "path": "skills/hindley-milner-bidirectional-types/SKILL.md"
+        },
+        {
+          "name": "haskell-ghc-laziness-types",
+          "id": "ISS-031",
+          "path": "skills/haskell-ghc-laziness-types/SKILL.md"
+        },
+        {
+          "name": "rust-ownership-nostd",
+          "id": "ISS-003",
+          "path": "skills/rust-ownership-nostd/SKILL.md"
+        }
+      ]
+    },
+    "fsharp-algebraic-async": {
+      "id": "ISS-033",
+      "path": "skills/fsharp-algebraic-async/SKILL.md",
+      "chain_with": [
+        {
+          "name": "csharp-dotnet-simd",
+          "id": "ISS-018",
+          "path": "skills/csharp-dotnet-simd/SKILL.md"
+        },
+        {
+          "name": "ocaml-modules-effects",
+          "id": "ISS-032",
+          "path": "skills/ocaml-modules-effects/SKILL.md"
+        },
+        {
+          "name": "haskell-ghc-laziness-types",
+          "id": "ISS-031",
+          "path": "skills/haskell-ghc-laziness-types/SKILL.md"
+        }
+      ]
+    },
+    "elixir-otp-supervision": {
+      "id": "ISS-034",
+      "path": "skills/elixir-otp-supervision/SKILL.md",
+      "chain_with": [
+        {
+          "name": "erlang-beam-fault-tolerance",
+          "id": "ISS-035",
+          "path": "skills/erlang-beam-fault-tolerance/SKILL.md"
+        },
+        {
+          "name": "raft-paxos-consensus-replication",
+          "id": "ISS-161",
+          "path": "skills/raft-paxos-consensus-replication/SKILL.md"
+        },
+        {
+          "name": "grpc-http3-backpressure-load-shedding",
+          "id": "ISS-167",
+          "path": "skills/grpc-http3-backpressure-load-shedding/SKILL.md"
+        }
+      ]
+    },
+    "erlang-beam-fault-tolerance": {
+      "id": "ISS-035",
+      "path": "skills/erlang-beam-fault-tolerance/SKILL.md",
+      "chain_with": [
+        {
+          "name": "elixir-otp-supervision",
+          "id": "ISS-034",
+          "path": "skills/elixir-otp-supervision/SKILL.md"
+        },
+        {
+          "name": "raft-paxos-consensus-replication",
+          "id": "ISS-161",
+          "path": "skills/raft-paxos-consensus-replication/SKILL.md"
+        },
+        {
+          "name": "crdt-hlc-causal-consistency",
+          "id": "ISS-162",
+          "path": "skills/crdt-hlc-causal-consistency/SKILL.md"
+        }
+      ]
+    },
+    "common-lisp-clos-macros": {
+      "id": "ISS-036",
+      "path": "skills/common-lisp-clos-macros/SKILL.md",
+      "chain_with": [
+        {
+          "name": "scheme-continuations-hygiene",
+          "id": "ISS-037",
+          "path": "skills/scheme-continuations-hygiene/SKILL.md"
+        },
+        {
+          "name": "racket-language-oriented",
+          "id": "ISS-038",
+          "path": "skills/racket-language-oriented/SKILL.md"
+        },
+        {
+          "name": "clojure-persistent-stm",
+          "id": "ISS-039",
+          "path": "skills/clojure-persistent-stm/SKILL.md"
+        }
+      ]
+    },
+    "scheme-continuations-hygiene": {
+      "id": "ISS-037",
+      "path": "skills/scheme-continuations-hygiene/SKILL.md",
+      "chain_with": [
+        {
+          "name": "racket-language-oriented",
+          "id": "ISS-038",
+          "path": "skills/racket-language-oriented/SKILL.md"
+        },
+        {
+          "name": "common-lisp-clos-macros",
+          "id": "ISS-036",
+          "path": "skills/common-lisp-clos-macros/SKILL.md"
+        },
+        {
+          "name": "lexer-pratt-lr-glr-parsers",
+          "id": "ISS-071",
+          "path": "skills/lexer-pratt-lr-glr-parsers/SKILL.md"
+        }
+      ]
+    },
+    "racket-language-oriented": {
+      "id": "ISS-038",
+      "path": "skills/racket-language-oriented/SKILL.md",
+      "chain_with": [
+        {
+          "name": "scheme-continuations-hygiene",
+          "id": "ISS-037",
+          "path": "skills/scheme-continuations-hygiene/SKILL.md"
+        },
+        {
+          "name": "hindley-milner-bidirectional-types",
+          "id": "ISS-072",
+          "path": "skills/hindley-milner-bidirectional-types/SKILL.md"
+        },
+        {
+          "name": "lexer-pratt-lr-glr-parsers",
+          "id": "ISS-071",
+          "path": "skills/lexer-pratt-lr-glr-parsers/SKILL.md"
+        }
+      ]
+    },
+    "clojure-persistent-stm": {
+      "id": "ISS-039",
+      "path": "skills/clojure-persistent-stm/SKILL.md",
+      "chain_with": [
+        {
+          "name": "java-low-latency-jvm",
+          "id": "ISS-015",
+          "path": "skills/java-low-latency-jvm/SKILL.md"
+        },
+        {
+          "name": "scala-typelevel-akka",
+          "id": "ISS-017",
+          "path": "skills/scala-typelevel-akka/SKILL.md"
+        },
+        {
+          "name": "common-lisp-clos-macros",
+          "id": "ISS-036",
+          "path": "skills/common-lisp-clos-macros/SKILL.md"
+        }
+      ]
+    },
+    "prolog-unification-constraints": {
+      "id": "ISS-040",
+      "path": "skills/prolog-unification-constraints/SKILL.md",
+      "chain_with": [
+        {
+          "name": "z3-angr-symbolic-concolic-execution",
+          "id": "ISS-088",
+          "path": "skills/z3-angr-symbolic-concolic-execution/SKILL.md"
+        },
+        {
+          "name": "induction-contradiction-coq-lean-proofs",
+          "id": "ISS-185",
+          "path": "skills/induction-contradiction-coq-lean-proofs/SKILL.md"
+        },
+        {
+          "name": "ltl-mission-planning-contingencies",
+          "id": "ISS-133",
+          "path": "skills/ltl-mission-planning-contingencies/SKILL.md"
+        }
+      ]
+    },
+    "julia-multiple-dispatch-llvm": {
+      "id": "ISS-041",
+      "path": "skills/julia-multiple-dispatch-llvm/SKILL.md",
+      "chain_with": [
+        {
+          "name": "fortran-modern-hpc",
+          "id": "ISS-013",
+          "path": "skills/fortran-modern-hpc/SKILL.md"
+        },
+        {
+          "name": "svd-qr-cholesky-conditioned-linalg",
+          "id": "ISS-171",
+          "path": "skills/svd-qr-cholesky-conditioned-linalg/SKILL.md"
+        },
+        {
+          "name": "cuda-cpp-warp-tensor",
+          "id": "ISS-044",
+          "path": "skills/cuda-cpp-warp-tensor/SKILL.md"
+        }
+      ]
+    },
+    "r-vectorized-statistics": {
+      "id": "ISS-042",
+      "path": "skills/r-vectorized-statistics/SKILL.md",
+      "chain_with": [
+        {
+          "name": "mcmc-variational-bayesian-inference",
+          "id": "ISS-174",
+          "path": "skills/mcmc-variational-bayesian-inference/SKILL.md"
+        },
+        {
+          "name": "ablation-power-p-hacking-audit",
+          "id": "ISS-190",
+          "path": "skills/ablation-power-p-hacking-audit/SKILL.md"
+        },
+        {
+          "name": "python-deterministic-typing",
+          "id": "ISS-021",
+          "path": "skills/python-deterministic-typing/SKILL.md"
+        }
+      ]
+    },
+    "matlab-octave-matrix-dsp": {
+      "id": "ISS-043",
+      "path": "skills/matlab-octave-matrix-dsp/SKILL.md",
+      "chain_with": [
+        {
+          "name": "fortran-modern-hpc",
+          "id": "ISS-013",
+          "path": "skills/fortran-modern-hpc/SKILL.md"
+        },
+        {
+          "name": "fir-iir-fft-kalman-dsp-pipelines",
+          "id": "ISS-177",
+          "path": "skills/fir-iir-fft-kalman-dsp-pipelines/SKILL.md"
+        },
+        {
+          "name": "pid-cascade-antiwindup-loops",
+          "id": "ISS-151",
+          "path": "skills/pid-cascade-antiwindup-loops/SKILL.md"
+        }
+      ]
+    },
+    "cuda-cpp-warp-tensor": {
+      "id": "ISS-044",
+      "path": "skills/cuda-cpp-warp-tensor/SKILL.md",
+      "chain_with": [
+        {
+          "name": "triton-cutlass-fused-gpu-kernels",
+          "id": "ISS-116",
+          "path": "skills/triton-cutlass-fused-gpu-kernels/SKILL.md"
+        },
+        {
+          "name": "opencl-heterogeneous-kernels",
+          "id": "ISS-045",
+          "path": "skills/opencl-heterogeneous-kernels/SKILL.md"
+        },
+        {
+          "name": "roofline-ilp-simd-optimization",
+          "id": "ISS-199",
+          "path": "skills/roofline-ilp-simd-optimization/SKILL.md"
+        }
+      ]
+    },
+    "opencl-heterogeneous-kernels": {
+      "id": "ISS-045",
+      "path": "skills/opencl-heterogeneous-kernels/SKILL.md",
+      "chain_with": [
+        {
+          "name": "cuda-cpp-warp-tensor",
+          "id": "ISS-044",
+          "path": "skills/cuda-cpp-warp-tensor/SKILL.md"
+        },
+        {
+          "name": "glsl-hlsl-gpu-shaders",
+          "id": "ISS-046",
+          "path": "skills/glsl-hlsl-gpu-shaders/SKILL.md"
+        },
+        {
+          "name": "roofline-ilp-simd-optimization",
+          "id": "ISS-199",
+          "path": "skills/roofline-ilp-simd-optimization/SKILL.md"
+        }
+      ]
+    },
+    "glsl-hlsl-gpu-shaders": {
+      "id": "ISS-046",
+      "path": "skills/glsl-hlsl-gpu-shaders/SKILL.md",
+      "chain_with": [
+        {
+          "name": "cuda-cpp-warp-tensor",
+          "id": "ISS-044",
+          "path": "skills/cuda-cpp-warp-tensor/SKILL.md"
+        },
+        {
+          "name": "opencl-heterogeneous-kernels",
+          "id": "ISS-045",
+          "path": "skills/opencl-heterogeneous-kernels/SKILL.md"
+        },
+        {
+          "name": "odin-data-oriented",
+          "id": "ISS-012",
+          "path": "skills/odin-data-oriented/SKILL.md"
+        }
+      ]
+    },
+    "verilog-rtl-synthesis": {
+      "id": "ISS-047",
+      "path": "skills/verilog-rtl-synthesis/SKILL.md",
+      "chain_with": [
+        {
+          "name": "systemverilog-uvm-assertions",
+          "id": "ISS-048",
+          "path": "skills/systemverilog-uvm-assertions/SKILL.md"
+        },
+        {
+          "name": "vhdl-deterministic-rtl",
+          "id": "ISS-049",
+          "path": "skills/vhdl-deterministic-rtl/SKILL.md"
+        },
+        {
+          "name": "arm-cortex-m-baremetal-cmsis",
+          "id": "ISS-066",
+          "path": "skills/arm-cortex-m-baremetal-cmsis/SKILL.md"
+        }
+      ]
+    },
+    "systemverilog-uvm-assertions": {
+      "id": "ISS-048",
+      "path": "skills/systemverilog-uvm-assertions/SKILL.md",
+      "chain_with": [
+        {
+          "name": "verilog-rtl-synthesis",
+          "id": "ISS-047",
+          "path": "skills/verilog-rtl-synthesis/SKILL.md"
+        },
+        {
+          "name": "vhdl-deterministic-rtl",
+          "id": "ISS-049",
+          "path": "skills/vhdl-deterministic-rtl/SKILL.md"
+        },
+        {
+          "name": "z3-angr-symbolic-concolic-execution",
+          "id": "ISS-088",
+          "path": "skills/z3-angr-symbolic-concolic-execution/SKILL.md"
+        }
+      ]
+    },
+    "vhdl-deterministic-rtl": {
+      "id": "ISS-049",
+      "path": "skills/vhdl-deterministic-rtl/SKILL.md",
+      "chain_with": [
+        {
+          "name": "verilog-rtl-synthesis",
+          "id": "ISS-047",
+          "path": "skills/verilog-rtl-synthesis/SKILL.md"
+        },
+        {
+          "name": "systemverilog-uvm-assertions",
+          "id": "ISS-048",
+          "path": "skills/systemverilog-uvm-assertions/SKILL.md"
+        },
+        {
+          "name": "spark-formal-verification",
+          "id": "ISS-009",
+          "path": "skills/spark-formal-verification/SKILL.md"
+        }
+      ]
+    },
+    "wasm-llvm-ir-lowering": {
+      "id": "ISS-050",
+      "path": "skills/wasm-llvm-ir-lowering/SKILL.md",
+      "chain_with": [
+        {
+          "name": "ssa-construction-dominance-frontier",
+          "id": "ISS-074",
+          "path": "skills/ssa-construction-dominance-frontier/SKILL.md"
+        },
+        {
+          "name": "dataflow-alias-loop-optimizations",
+          "id": "ISS-075",
+          "path": "skills/dataflow-alias-loop-optimizations/SKILL.md"
+        },
+        {
+          "name": "rust-ownership-nostd",
+          "id": "ISS-003",
+          "path": "skills/rust-ownership-nostd/SKILL.md"
+        }
+      ]
+    },
+    "os-microkernel-capabilities": {
+      "id": "ISS-051",
+      "path": "skills/os-microkernel-capabilities/SKILL.md",
+      "chain_with": [
+        {
+          "name": "virtual-memory-cow-slab",
+          "id": "ISS-053",
+          "path": "skills/virtual-memory-cow-slab/SKILL.md"
+        },
+        {
+          "name": "smp-scheduler-cfs-eevdf",
+          "id": "ISS-054",
+          "path": "skills/smp-scheduler-cfs-eevdf/SKILL.md"
+        },
+        {
+          "name": "seccomp-landlock-namespace-jails",
+          "id": "ISS-098",
+          "path": "skills/seccomp-landlock-namespace-jails/SKILL.md"
+        }
+      ]
+    },
+    "uefi-limine-multiboot": {
+      "id": "ISS-052",
+      "path": "skills/uefi-limine-multiboot/SKILL.md",
+      "chain_with": [
+        {
+          "name": "virtual-memory-cow-slab",
+          "id": "ISS-053",
+          "path": "skills/virtual-memory-cow-slab/SKILL.md"
+        },
+        {
+          "name": "multi-arch-hal-bringup",
+          "id": "ISS-058",
+          "path": "skills/multi-arch-hal-bringup/SKILL.md"
+        },
+        {
+          "name": "x86-64-avx-assembly",
+          "id": "ISS-005",
+          "path": "skills/x86-64-avx-assembly/SKILL.md"
+        }
+      ]
+    },
+    "virtual-memory-cow-slab": {
+      "id": "ISS-053",
+      "path": "skills/virtual-memory-cow-slab/SKILL.md",
+      "chain_with": [
+        {
+          "name": "os-microkernel-capabilities",
+          "id": "ISS-051",
+          "path": "skills/os-microkernel-capabilities/SKILL.md"
+        },
+        {
+          "name": "smp-scheduler-cfs-eevdf",
+          "id": "ISS-054",
+          "path": "skills/smp-scheduler-cfs-eevdf/SKILL.md"
+        },
+        {
+          "name": "c-systems-kernel",
+          "id": "ISS-001",
+          "path": "skills/c-systems-kernel/SKILL.md"
+        }
+      ]
+    },
+    "smp-scheduler-cfs-eevdf": {
+      "id": "ISS-054",
+      "path": "skills/smp-scheduler-cfs-eevdf/SKILL.md",
+      "chain_with": [
+        {
+          "name": "interrupt-safe-lockfree-rcu",
+          "id": "ISS-057",
+          "path": "skills/interrupt-safe-lockfree-rcu/SKILL.md"
+        },
+        {
+          "name": "rtos-rma-edf-schedulability",
+          "id": "ISS-069",
+          "path": "skills/rtos-rma-edf-schedulability/SKILL.md"
+        },
+        {
+          "name": "virtual-memory-cow-slab",
+          "id": "ISS-053",
+          "path": "skills/virtual-memory-cow-slab/SKILL.md"
+        }
+      ]
+    },
+    "vfs-journaling-cow-filesystems": {
+      "id": "ISS-055",
+      "path": "skills/vfs-journaling-cow-filesystems/SKILL.md",
+      "chain_with": [
+        {
+          "name": "btree-lsm-wal-storage-engines",
+          "id": "ISS-163",
+          "path": "skills/btree-lsm-wal-storage-engines/SKILL.md"
+        },
+        {
+          "name": "pcie-nvme-virtio-dma-drivers",
+          "id": "ISS-056",
+          "path": "skills/pcie-nvme-virtio-dma-drivers/SKILL.md"
+        },
+        {
+          "name": "c-systems-kernel",
+          "id": "ISS-001",
+          "path": "skills/c-systems-kernel/SKILL.md"
+        }
+      ]
+    },
+    "pcie-nvme-virtio-dma-drivers": {
+      "id": "ISS-056",
+      "path": "skills/pcie-nvme-virtio-dma-drivers/SKILL.md",
+      "chain_with": [
+        {
+          "name": "interrupt-safe-lockfree-rcu",
+          "id": "ISS-057",
+          "path": "skills/interrupt-safe-lockfree-rcu/SKILL.md"
+        },
+        {
+          "name": "virtual-memory-cow-slab",
+          "id": "ISS-053",
+          "path": "skills/virtual-memory-cow-slab/SKILL.md"
+        },
+        {
+          "name": "stm32-dma-timer-peripherals",
+          "id": "ISS-067",
+          "path": "skills/stm32-dma-timer-peripherals/SKILL.md"
+        }
+      ]
+    },
+    "interrupt-safe-lockfree-rcu": {
+      "id": "ISS-057",
+      "path": "skills/interrupt-safe-lockfree-rcu/SKILL.md",
+      "chain_with": [
+        {
+          "name": "smp-scheduler-cfs-eevdf",
+          "id": "ISS-054",
+          "path": "skills/smp-scheduler-cfs-eevdf/SKILL.md"
+        },
+        {
+          "name": "c-systems-kernel",
+          "id": "ISS-001",
+          "path": "skills/c-systems-kernel/SKILL.md"
+        }
+      ]
+    },
+    "multi-arch-hal-bringup": {
+      "id": "ISS-058",
+      "path": "skills/multi-arch-hal-bringup/SKILL.md",
+      "chain_with": [
+        {
+          "name": "x86-64-avx-assembly",
+          "id": "ISS-005",
+          "path": "skills/x86-64-avx-assembly/SKILL.md"
+        },
+        {
+          "name": "arm-aarch64-neon-assembly",
+          "id": "ISS-006",
+          "path": "skills/arm-aarch64-neon-assembly/SKILL.md"
+        },
+        {
+          "name": "riscv-rv64gc-assembly",
+          "id": "ISS-007",
+          "path": "skills/riscv-rv64gc-assembly/SKILL.md"
+        }
+      ]
+    },
+    "ipc-zero-copy-ringbuffers": {
+      "id": "ISS-059",
+      "path": "skills/ipc-zero-copy-ringbuffers/SKILL.md",
+      "chain_with": [
+        {
+          "name": "interrupt-safe-lockfree-rcu",
+          "id": "ISS-057",
+          "path": "skills/interrupt-safe-lockfree-rcu/SKILL.md"
+        },
+        {
+          "name": "io-uring-epoll-zero-copy-networking",
+          "id": "ISS-166",
+          "path": "skills/io-uring-epoll-zero-copy-networking/SKILL.md"
+        },
+        {
+          "name": "ros2-dds-qos-realtime-executors",
+          "id": "ISS-158",
+          "path": "skills/ros2-dds-qos-realtime-executors/SKILL.md"
+        }
+      ]
+    },
+    "kernel-crash-dump-kprobes": {
+      "id": "ISS-060",
+      "path": "skills/kernel-crash-dump-kprobes/SKILL.md",
+      "chain_with": [
+        {
+          "name": "elf-pe-macho-binary-triage",
+          "id": "ISS-081",
+          "path": "skills/elf-pe-macho-binary-triage/SKILL.md"
+        },
+        {
+          "name": "linux-kernel-modules-ebpf-lsm",
+          "id": "ISS-062",
+          "path": "skills/linux-kernel-modules-ebpf-lsm/SKILL.md"
+        },
+        {
+          "name": "binary-search-git-bisect-root-cause",
+          "id": "ISS-187",
+          "path": "skills/binary-search-git-bisect-root-cause/SKILL.md"
+        }
+      ]
+    },
+    "linux-from-scratch-bootstrap": {
+      "id": "ISS-061",
+      "path": "skills/linux-from-scratch-bootstrap/SKILL.md",
+      "chain_with": [
+        {
+          "name": "musl-glibc-relibc-elf-abi",
+          "id": "ISS-063",
+          "path": "skills/musl-glibc-relibc-elf-abi/SKILL.md"
+        },
+        {
+          "name": "immutable-os-init-containers",
+          "id": "ISS-065",
+          "path": "skills/immutable-os-init-containers/SKILL.md"
+        },
+        {
+          "name": "hermetic-bazel-nix-ci-pipelines",
+          "id": "ISS-198",
+          "path": "skills/hermetic-bazel-nix-ci-pipelines/SKILL.md"
+        }
+      ]
+    },
+    "linux-kernel-modules-ebpf-lsm": {
+      "id": "ISS-062",
+      "path": "skills/linux-kernel-modules-ebpf-lsm/SKILL.md",
+      "chain_with": [
+        {
+          "name": "interrupt-safe-lockfree-rcu",
+          "id": "ISS-057",
+          "path": "skills/interrupt-safe-lockfree-rcu/SKILL.md"
+        },
+        {
+          "name": "seccomp-landlock-namespace-jails",
+          "id": "ISS-098",
+          "path": "skills/seccomp-landlock-namespace-jails/SKILL.md"
+        },
+        {
+          "name": "distributed-tracing-ebpf-flamegraphs",
+          "id": "ISS-169",
+          "path": "skills/distributed-tracing-ebpf-flamegraphs/SKILL.md"
+        }
+      ]
+    },
+    "musl-glibc-relibc-elf-abi": {
+      "id": "ISS-063",
+      "path": "skills/musl-glibc-relibc-elf-abi/SKILL.md",
+      "chain_with": [
+        {
+          "name": "elf-pe-macho-linker-relocations",
+          "id": "ISS-078",
+          "path": "skills/elf-pe-macho-linker-relocations/SKILL.md"
+        },
+        {
+          "name": "c-systems-kernel",
+          "id": "ISS-001",
+          "path": "skills/c-systems-kernel/SKILL.md"
+        },
+        {
+          "name": "linux-from-scratch-bootstrap",
+          "id": "ISS-061",
+          "path": "skills/linux-from-scratch-bootstrap/SKILL.md"
+        }
+      ]
+    },
+    "wayland-compositor-drm-kms": {
+      "id": "ISS-064",
+      "path": "skills/wayland-compositor-drm-kms/SKILL.md",
+      "chain_with": [
+        {
+          "name": "ipc-zero-copy-ringbuffers",
+          "id": "ISS-059",
+          "path": "skills/ipc-zero-copy-ringbuffers/SKILL.md"
+        },
+        {
+          "name": "glsl-hlsl-gpu-shaders",
+          "id": "ISS-046",
+          "path": "skills/glsl-hlsl-gpu-shaders/SKILL.md"
+        },
+        {
+          "name": "c-systems-kernel",
+          "id": "ISS-001",
+          "path": "skills/c-systems-kernel/SKILL.md"
+        }
+      ]
+    },
+    "immutable-os-init-containers": {
+      "id": "ISS-065",
+      "path": "skills/immutable-os-init-containers/SKILL.md",
+      "chain_with": [
+        {
+          "name": "seccomp-landlock-namespace-jails",
+          "id": "ISS-098",
+          "path": "skills/seccomp-landlock-namespace-jails/SKILL.md"
+        },
+        {
+          "name": "linux-from-scratch-bootstrap",
+          "id": "ISS-061",
+          "path": "skills/linux-from-scratch-bootstrap/SKILL.md"
+        },
+        {
+          "name": "slsa-sbom-reproducible-supply-chain",
+          "id": "ISS-099",
+          "path": "skills/slsa-sbom-reproducible-supply-chain/SKILL.md"
+        }
+      ]
+    },
+    "arm-cortex-m-baremetal-cmsis": {
+      "id": "ISS-066",
+      "path": "skills/arm-cortex-m-baremetal-cmsis/SKILL.md",
+      "chain_with": [
+        {
+          "name": "stm32-dma-timer-peripherals",
+          "id": "ISS-067",
+          "path": "skills/stm32-dma-timer-peripherals/SKILL.md"
+        },
+        {
+          "name": "rtos-rma-edf-schedulability",
+          "id": "ISS-069",
+          "path": "skills/rtos-rma-edf-schedulability/SKILL.md"
+        },
+        {
+          "name": "c-systems-kernel",
+          "id": "ISS-001",
+          "path": "skills/c-systems-kernel/SKILL.md"
+        }
+      ]
+    },
+    "stm32-dma-timer-peripherals": {
+      "id": "ISS-067",
+      "path": "skills/stm32-dma-timer-peripherals/SKILL.md",
+      "chain_with": [
+        {
+          "name": "arm-cortex-m-baremetal-cmsis",
+          "id": "ISS-066",
+          "path": "skills/arm-cortex-m-baremetal-cmsis/SKILL.md"
+        },
+        {
+          "name": "can-fd-spi-i2c-automotive-bus",
+          "id": "ISS-070",
+          "path": "skills/can-fd-spi-i2c-automotive-bus/SKILL.md"
+        },
+        {
+          "name": "pid-cascade-antiwindup-loops",
+          "id": "ISS-151",
+          "path": "skills/pid-cascade-antiwindup-loops/SKILL.md"
+        }
+      ]
+    },
+    "riscv-privileged-csr-firmware": {
+      "id": "ISS-068",
+      "path": "skills/riscv-privileged-csr-firmware/SKILL.md",
+      "chain_with": [
+        {
+          "name": "riscv-rv64gc-assembly",
+          "id": "ISS-007",
+          "path": "skills/riscv-rv64gc-assembly/SKILL.md"
+        },
+        {
+          "name": "multi-arch-hal-bringup",
+          "id": "ISS-058",
+          "path": "skills/multi-arch-hal-bringup/SKILL.md"
+        },
+        {
+          "name": "arm-cortex-m-baremetal-cmsis",
+          "id": "ISS-066",
+          "path": "skills/arm-cortex-m-baremetal-cmsis/SKILL.md"
+        }
+      ]
+    },
+    "rtos-rma-edf-schedulability": {
+      "id": "ISS-069",
+      "path": "skills/rtos-rma-edf-schedulability/SKILL.md",
+      "chain_with": [
+        {
+          "name": "arm-cortex-m-baremetal-cmsis",
+          "id": "ISS-066",
+          "path": "skills/arm-cortex-m-baremetal-cmsis/SKILL.md"
+        },
+        {
+          "name": "smp-scheduler-cfs-eevdf",
+          "id": "ISS-054",
+          "path": "skills/smp-scheduler-cfs-eevdf/SKILL.md"
+        },
+        {
+          "name": "iso26262-asil-fmea-fault-watchdogs",
+          "id": "ISS-160",
+          "path": "skills/iso26262-asil-fmea-fault-watchdogs/SKILL.md"
+        }
+      ]
+    },
+    "can-fd-spi-i2c-automotive-bus": {
+      "id": "ISS-070",
+      "path": "skills/can-fd-spi-i2c-automotive-bus/SKILL.md",
+      "chain_with": [
+        {
+          "name": "stm32-dma-timer-peripherals",
+          "id": "ISS-067",
+          "path": "skills/stm32-dma-timer-peripherals/SKILL.md"
+        },
+        {
+          "name": "adas-sotif-odd-monitoring",
+          "id": "ISS-140",
+          "path": "skills/adas-sotif-odd-monitoring/SKILL.md"
+        },
+        {
+          "name": "iso26262-asil-fmea-fault-watchdogs",
+          "id": "ISS-160",
+          "path": "skills/iso26262-asil-fmea-fault-watchdogs/SKILL.md"
+        }
+      ]
+    },
+    "lexer-pratt-lr-glr-parsers": {
+      "id": "ISS-071",
+      "path": "skills/lexer-pratt-lr-glr-parsers/SKILL.md",
+      "chain_with": [
+        {
+          "name": "hindley-milner-bidirectional-types",
+          "id": "ISS-072",
+          "path": "skills/hindley-milner-bidirectional-types/SKILL.md"
+        },
+        {
+          "name": "ssa-construction-dominance-frontier",
+          "id": "ISS-074",
+          "path": "skills/ssa-construction-dominance-frontier/SKILL.md"
+        },
+        {
+          "name": "zero-injection-context-parsers",
+          "id": "ISS-093",
+          "path": "skills/zero-injection-context-parsers/SKILL.md"
+        }
+      ]
+    },
+    "hindley-milner-bidirectional-types": {
+      "id": "ISS-072",
+      "path": "skills/hindley-milner-bidirectional-types/SKILL.md",
+      "chain_with": [
+        {
+          "name": "ownership-borrow-region-checkers",
+          "id": "ISS-073",
+          "path": "skills/ownership-borrow-region-checkers/SKILL.md"
+        },
+        {
+          "name": "lexer-pratt-lr-glr-parsers",
+          "id": "ISS-071",
+          "path": "skills/lexer-pratt-lr-glr-parsers/SKILL.md"
+        },
+        {
+          "name": "haskell-ghc-laziness-types",
+          "id": "ISS-031",
+          "path": "skills/haskell-ghc-laziness-types/SKILL.md"
+        }
+      ]
+    },
+    "ownership-borrow-region-checkers": {
+      "id": "ISS-073",
+      "path": "skills/ownership-borrow-region-checkers/SKILL.md",
+      "chain_with": [
+        {
+          "name": "rust-ownership-nostd",
+          "id": "ISS-003",
+          "path": "skills/rust-ownership-nostd/SKILL.md"
+        },
+        {
+          "name": "hindley-milner-bidirectional-types",
+          "id": "ISS-072",
+          "path": "skills/hindley-milner-bidirectional-types/SKILL.md"
+        },
+        {
+          "name": "ssa-construction-dominance-frontier",
+          "id": "ISS-074",
+          "path": "skills/ssa-construction-dominance-frontier/SKILL.md"
+        }
+      ]
+    },
+    "ssa-construction-dominance-frontier": {
+      "id": "ISS-074",
+      "path": "skills/ssa-construction-dominance-frontier/SKILL.md",
+      "chain_with": [
+        {
+          "name": "dataflow-alias-loop-optimizations",
+          "id": "ISS-075",
+          "path": "skills/dataflow-alias-loop-optimizations/SKILL.md"
+        },
+        {
+          "name": "wasm-llvm-ir-lowering",
+          "id": "ISS-050",
+          "path": "skills/wasm-llvm-ir-lowering/SKILL.md"
+        },
+        {
+          "name": "ssa-lifting-type-reconstruction",
+          "id": "ISS-083",
+          "path": "skills/ssa-lifting-type-reconstruction/SKILL.md"
+        }
+      ]
+    },
+    "dataflow-alias-loop-optimizations": {
+      "id": "ISS-075",
+      "path": "skills/dataflow-alias-loop-optimizations/SKILL.md",
+      "chain_with": [
+        {
+          "name": "ssa-construction-dominance-frontier",
+          "id": "ISS-074",
+          "path": "skills/ssa-construction-dominance-frontier/SKILL.md"
+        },
+        {
+          "name": "polyhedral-autovectorization-passes",
+          "id": "ISS-076",
+          "path": "skills/polyhedral-autovectorization-passes/SKILL.md"
+        },
+        {
+          "name": "translation-validation-self-hosting",
+          "id": "ISS-080",
+          "path": "skills/translation-validation-self-hosting/SKILL.md"
+        }
+      ]
+    },
+    "polyhedral-autovectorization-passes": {
+      "id": "ISS-076",
+      "path": "skills/polyhedral-autovectorization-passes/SKILL.md",
+      "chain_with": [
+        {
+          "name": "dataflow-alias-loop-optimizations",
+          "id": "ISS-075",
+          "path": "skills/dataflow-alias-loop-optimizations/SKILL.md"
+        },
+        {
+          "name": "roofline-ilp-simd-optimization",
+          "id": "ISS-199",
+          "path": "skills/roofline-ilp-simd-optimization/SKILL.md"
+        },
+        {
+          "name": "cuda-cpp-warp-tensor",
+          "id": "ISS-044",
+          "path": "skills/cuda-cpp-warp-tensor/SKILL.md"
+        }
+      ]
+    },
+    "graph-coloring-linear-scan-regalloc": {
+      "id": "ISS-077",
+      "path": "skills/graph-coloring-linear-scan-regalloc/SKILL.md",
+      "chain_with": [
+        {
+          "name": "ssa-construction-dominance-frontier",
+          "id": "ISS-074",
+          "path": "skills/ssa-construction-dominance-frontier/SKILL.md"
+        },
+        {
+          "name": "x86-64-avx-assembly",
+          "id": "ISS-005",
+          "path": "skills/x86-64-avx-assembly/SKILL.md"
+        },
+        {
+          "name": "elf-pe-macho-linker-relocations",
+          "id": "ISS-078",
+          "path": "skills/elf-pe-macho-linker-relocations/SKILL.md"
+        }
+      ]
+    },
+    "elf-pe-macho-linker-relocations": {
+      "id": "ISS-078",
+      "path": "skills/elf-pe-macho-linker-relocations/SKILL.md",
+      "chain_with": [
+        {
+          "name": "musl-glibc-relibc-elf-abi",
+          "id": "ISS-063",
+          "path": "skills/musl-glibc-relibc-elf-abi/SKILL.md"
+        },
+        {
+          "name": "elf-pe-macho-binary-triage",
+          "id": "ISS-081",
+          "path": "skills/elf-pe-macho-binary-triage/SKILL.md"
+        },
+        {
+          "name": "graph-coloring-linear-scan-regalloc",
+          "id": "ISS-077",
+          "path": "skills/graph-coloring-linear-scan-regalloc/SKILL.md"
+        }
+      ]
+    },
+    "precise-gc-safepoints-barriers": {
+      "id": "ISS-079",
+      "path": "skills/precise-gc-safepoints-barriers/SKILL.md",
+      "chain_with": [
+        {
+          "name": "wasm-llvm-ir-lowering",
+          "id": "ISS-050",
+          "path": "skills/wasm-llvm-ir-lowering/SKILL.md"
+        },
+        {
+          "name": "java-low-latency-jvm",
+          "id": "ISS-015",
+          "path": "skills/java-low-latency-jvm/SKILL.md"
+        },
+        {
+          "name": "go-concurrent-runtime",
+          "id": "ISS-014",
+          "path": "skills/go-concurrent-runtime/SKILL.md"
+        }
+      ]
+    },
+    "translation-validation-self-hosting": {
+      "id": "ISS-080",
+      "path": "skills/translation-validation-self-hosting/SKILL.md",
+      "chain_with": [
+        {
+          "name": "dataflow-alias-loop-optimizations",
+          "id": "ISS-075",
+          "path": "skills/dataflow-alias-loop-optimizations/SKILL.md"
+        },
+        {
+          "name": "z3-angr-symbolic-concolic-execution",
+          "id": "ISS-088",
+          "path": "skills/z3-angr-symbolic-concolic-execution/SKILL.md"
+        },
+        {
+          "name": "linux-from-scratch-bootstrap",
+          "id": "ISS-061",
+          "path": "skills/linux-from-scratch-bootstrap/SKILL.md"
+        }
+      ]
+    },
+    "elf-pe-macho-binary-triage": {
+      "id": "ISS-081",
+      "path": "skills/elf-pe-macho-binary-triage/SKILL.md",
+      "chain_with": [
+        {
+          "name": "x86-arm-riscv-isa-disassembly",
+          "id": "ISS-082",
+          "path": "skills/x86-arm-riscv-isa-disassembly/SKILL.md"
+        },
+        {
+          "name": "elf-pe-macho-linker-relocations",
+          "id": "ISS-078",
+          "path": "skills/elf-pe-macho-linker-relocations/SKILL.md"
+        },
+        {
+          "name": "malware-sandbox-memory-forensics",
+          "id": "ISS-090",
+          "path": "skills/malware-sandbox-memory-forensics/SKILL.md"
+        }
+      ]
+    },
+    "x86-arm-riscv-isa-disassembly": {
+      "id": "ISS-082",
+      "path": "skills/x86-arm-riscv-isa-disassembly/SKILL.md",
+      "chain_with": [
+        {
+          "name": "ssa-lifting-type-reconstruction",
+          "id": "ISS-083",
+          "path": "skills/ssa-lifting-type-reconstruction/SKILL.md"
+        },
+        {
+          "name": "elf-pe-macho-binary-triage",
+          "id": "ISS-081",
+          "path": "skills/elf-pe-macho-binary-triage/SKILL.md"
+        },
+        {
+          "name": "x86-64-avx-assembly",
+          "id": "ISS-005",
+          "path": "skills/x86-64-avx-assembly/SKILL.md"
+        }
+      ]
+    },
+    "ssa-lifting-type-reconstruction": {
+      "id": "ISS-083",
+      "path": "skills/ssa-lifting-type-reconstruction/SKILL.md",
+      "chain_with": [
+        {
+          "name": "ssa-construction-dominance-frontier",
+          "id": "ISS-074",
+          "path": "skills/ssa-construction-dominance-frontier/SKILL.md"
+        },
+        {
+          "name": "x86-arm-riscv-isa-disassembly",
+          "id": "ISS-082",
+          "path": "skills/x86-arm-riscv-isa-disassembly/SKILL.md"
+        },
+        {
+          "name": "mba-control-flow-deobfuscation",
+          "id": "ISS-087",
+          "path": "skills/mba-control-flow-deobfuscation/SKILL.md"
+        }
+      ]
+    },
+    "frida-pin-dynamic-instrumentation": {
+      "id": "ISS-084",
+      "path": "skills/frida-pin-dynamic-instrumentation/SKILL.md",
+      "chain_with": [
+        {
+          "name": "elf-pe-macho-binary-triage",
+          "id": "ISS-081",
+          "path": "skills/elf-pe-macho-binary-triage/SKILL.md"
+        },
+        {
+          "name": "mba-control-flow-deobfuscation",
+          "id": "ISS-087",
+          "path": "skills/mba-control-flow-deobfuscation/SKILL.md"
+        },
+        {
+          "name": "kernel-crash-dump-kprobes",
+          "id": "ISS-060",
+          "path": "skills/kernel-crash-dump-kprobes/SKILL.md"
+        }
+      ]
+    },
+    "firmware-binwalk-jtag-extraction": {
+      "id": "ISS-085",
+      "path": "skills/firmware-binwalk-jtag-extraction/SKILL.md",
+      "chain_with": [
+        {
+          "name": "arm-cortex-m-baremetal-cmsis",
+          "id": "ISS-066",
+          "path": "skills/arm-cortex-m-baremetal-cmsis/SKILL.md"
+        },
+        {
+          "name": "elf-pe-macho-binary-triage",
+          "id": "ISS-081",
+          "path": "skills/elf-pe-macho-binary-triage/SKILL.md"
+        },
+        {
+          "name": "riscv-privileged-csr-firmware",
+          "id": "ISS-068",
+          "path": "skills/riscv-privileged-csr-firmware/SKILL.md"
+        }
+      ]
+    },
+    "network-protocol-framing-reversing": {
+      "id": "ISS-086",
+      "path": "skills/network-protocol-framing-reversing/SKILL.md",
+      "chain_with": [
+        {
+          "name": "length-prefixed-binary-parsers",
+          "id": "ISS-095",
+          "path": "skills/length-prefixed-binary-parsers/SKILL.md"
+        },
+        {
+          "name": "frida-pin-dynamic-instrumentation",
+          "id": "ISS-084",
+          "path": "skills/frida-pin-dynamic-instrumentation/SKILL.md"
+        },
+        {
+          "name": "elf-pe-macho-binary-triage",
+          "id": "ISS-081",
+          "path": "skills/elf-pe-macho-binary-triage/SKILL.md"
+        }
+      ]
+    },
+    "mba-control-flow-deobfuscation": {
+      "id": "ISS-087",
+      "path": "skills/mba-control-flow-deobfuscation/SKILL.md",
+      "chain_with": [
+        {
+          "name": "z3-angr-symbolic-concolic-execution",
+          "id": "ISS-088",
+          "path": "skills/z3-angr-symbolic-concolic-execution/SKILL.md"
+        },
+        {
+          "name": "ssa-lifting-type-reconstruction",
+          "id": "ISS-083",
+          "path": "skills/ssa-lifting-type-reconstruction/SKILL.md"
+        },
+        {
+          "name": "dataflow-alias-loop-optimizations",
+          "id": "ISS-075",
+          "path": "skills/dataflow-alias-loop-optimizations/SKILL.md"
+        }
+      ]
+    },
+    "z3-angr-symbolic-concolic-execution": {
+      "id": "ISS-088",
+      "path": "skills/z3-angr-symbolic-concolic-execution/SKILL.md",
+      "chain_with": [
+        {
+          "name": "mba-control-flow-deobfuscation",
+          "id": "ISS-087",
+          "path": "skills/mba-control-flow-deobfuscation/SKILL.md"
+        },
+        {
+          "name": "libfuzzer-afl-sanitizer-harnesses",
+          "id": "ISS-096",
+          "path": "skills/libfuzzer-afl-sanitizer-harnesses/SKILL.md"
+        },
+        {
+          "name": "translation-validation-self-hosting",
+          "id": "ISS-080",
+          "path": "skills/translation-validation-self-hosting/SKILL.md"
+        }
+      ]
+    },
+    "bindiff-patch-root-cause-analysis": {
+      "id": "ISS-089",
+      "path": "skills/bindiff-patch-root-cause-analysis/SKILL.md",
+      "chain_with": [
+        {
+          "name": "elf-pe-macho-binary-triage",
+          "id": "ISS-081",
+          "path": "skills/elf-pe-macho-binary-triage/SKILL.md"
+        },
+        {
+          "name": "ssa-lifting-type-reconstruction",
+          "id": "ISS-083",
+          "path": "skills/ssa-lifting-type-reconstruction/SKILL.md"
+        },
+        {
+          "name": "spatial-temporal-memory-mitigations",
+          "id": "ISS-092",
+          "path": "skills/spatial-temporal-memory-mitigations/SKILL.md"
+        }
+      ]
+    },
+    "malware-sandbox-memory-forensics": {
+      "id": "ISS-090",
+      "path": "skills/malware-sandbox-memory-forensics/SKILL.md",
+      "chain_with": [
+        {
+          "name": "elf-pe-macho-binary-triage",
+          "id": "ISS-081",
+          "path": "skills/elf-pe-macho-binary-triage/SKILL.md"
+        },
+        {
+          "name": "seccomp-landlock-namespace-jails",
+          "id": "ISS-098",
+          "path": "skills/seccomp-landlock-namespace-jails/SKILL.md"
+        },
+        {
+          "name": "frida-pin-dynamic-instrumentation",
+          "id": "ISS-084",
+          "path": "skills/frida-pin-dynamic-instrumentation/SKILL.md"
+        }
+      ]
+    },
+    "stride-attack-tree-threat-modeling": {
+      "id": "ISS-091",
+      "path": "skills/stride-attack-tree-threat-modeling/SKILL.md",
+      "chain_with": [
+        {
+          "name": "zero-injection-context-parsers",
+          "id": "ISS-093",
+          "path": "skills/zero-injection-context-parsers/SKILL.md"
+        },
+        {
+          "name": "oauth2-mtls-zero-trust-auth",
+          "id": "ISS-097",
+          "path": "skills/oauth2-mtls-zero-trust-auth/SKILL.md"
+        },
+        {
+          "name": "seccomp-landlock-namespace-jails",
+          "id": "ISS-098",
+          "path": "skills/seccomp-landlock-namespace-jails/SKILL.md"
+        }
+      ]
+    },
+    "spatial-temporal-memory-mitigations": {
+      "id": "ISS-092",
+      "path": "skills/spatial-temporal-memory-mitigations/SKILL.md",
+      "chain_with": [
+        {
+          "name": "c-systems-kernel",
+          "id": "ISS-001",
+          "path": "skills/c-systems-kernel/SKILL.md"
+        },
+        {
+          "name": "rust-ownership-nostd",
+          "id": "ISS-003",
+          "path": "skills/rust-ownership-nostd/SKILL.md"
+        },
+        {
+          "name": "libfuzzer-afl-sanitizer-harnesses",
+          "id": "ISS-096",
+          "path": "skills/libfuzzer-afl-sanitizer-harnesses/SKILL.md"
+        }
+      ]
+    },
+    "zero-injection-context-parsers": {
+      "id": "ISS-093",
+      "path": "skills/zero-injection-context-parsers/SKILL.md",
+      "chain_with": [
+        {
+          "name": "length-prefixed-binary-parsers",
+          "id": "ISS-095",
+          "path": "skills/length-prefixed-binary-parsers/SKILL.md"
+        },
+        {
+          "name": "sql-query-planner-acid",
+          "id": "ISS-030",
+          "path": "skills/sql-query-planner-acid/SKILL.md"
+        },
+        {
+          "name": "typescript-sound-types",
+          "id": "ISS-023",
+          "path": "skills/typescript-sound-types/SKILL.md"
+        }
+      ]
+    },
+    "aead-ecc-pqc-constant-time-crypto": {
+      "id": "ISS-094",
+      "path": "skills/aead-ecc-pqc-constant-time-crypto/SKILL.md",
+      "chain_with": [
+        {
+          "name": "oauth2-mtls-zero-trust-auth",
+          "id": "ISS-097",
+          "path": "skills/oauth2-mtls-zero-trust-auth/SKILL.md"
+        },
+        {
+          "name": "spatial-temporal-memory-mitigations",
+          "id": "ISS-092",
+          "path": "skills/spatial-temporal-memory-mitigations/SKILL.md"
+        },
+        {
+          "name": "c-systems-kernel",
+          "id": "ISS-001",
+          "path": "skills/c-systems-kernel/SKILL.md"
+        }
+      ]
+    },
+    "length-prefixed-binary-parsers": {
+      "id": "ISS-095",
+      "path": "skills/length-prefixed-binary-parsers/SKILL.md",
+      "chain_with": [
+        {
+          "name": "zero-injection-context-parsers",
+          "id": "ISS-093",
+          "path": "skills/zero-injection-context-parsers/SKILL.md"
+        },
+        {
+          "name": "spatial-temporal-memory-mitigations",
+          "id": "ISS-092",
+          "path": "skills/spatial-temporal-memory-mitigations/SKILL.md"
+        },
+        {
+          "name": "libfuzzer-afl-sanitizer-harnesses",
+          "id": "ISS-096",
+          "path": "skills/libfuzzer-afl-sanitizer-harnesses/SKILL.md"
+        }
+      ]
+    },
+    "libfuzzer-afl-sanitizer-harnesses": {
+      "id": "ISS-096",
+      "path": "skills/libfuzzer-afl-sanitizer-harnesses/SKILL.md",
+      "chain_with": [
+        {
+          "name": "length-prefixed-binary-parsers",
+          "id": "ISS-095",
+          "path": "skills/length-prefixed-binary-parsers/SKILL.md"
+        },
+        {
+          "name": "z3-angr-symbolic-concolic-execution",
+          "id": "ISS-088",
+          "path": "skills/z3-angr-symbolic-concolic-execution/SKILL.md"
+        },
+        {
+          "name": "spatial-temporal-memory-mitigations",
+          "id": "ISS-092",
+          "path": "skills/spatial-temporal-memory-mitigations/SKILL.md"
+        }
+      ]
+    },
+    "oauth2-mtls-zero-trust-auth": {
+      "id": "ISS-097",
+      "path": "skills/oauth2-mtls-zero-trust-auth/SKILL.md",
+      "chain_with": [
+        {
+          "name": "aead-ecc-pqc-constant-time-crypto",
+          "id": "ISS-094",
+          "path": "skills/aead-ecc-pqc-constant-time-crypto/SKILL.md"
+        },
+        {
+          "name": "stride-attack-tree-threat-modeling",
+          "id": "ISS-091",
+          "path": "skills/stride-attack-tree-threat-modeling/SKILL.md"
+        },
+        {
+          "name": "zero-injection-context-parsers",
+          "id": "ISS-093",
+          "path": "skills/zero-injection-context-parsers/SKILL.md"
+        }
+      ]
+    },
+    "seccomp-landlock-namespace-jails": {
+      "id": "ISS-098",
+      "path": "skills/seccomp-landlock-namespace-jails/SKILL.md",
+      "chain_with": [
+        {
+          "name": "os-microkernel-capabilities",
+          "id": "ISS-051",
+          "path": "skills/os-microkernel-capabilities/SKILL.md"
+        },
+        {
+          "name": "immutable-os-init-containers",
+          "id": "ISS-065",
+          "path": "skills/immutable-os-init-containers/SKILL.md"
+        },
+        {
+          "name": "linux-kernel-modules-ebpf-lsm",
+          "id": "ISS-062",
+          "path": "skills/linux-kernel-modules-ebpf-lsm/SKILL.md"
+        }
+      ]
+    },
+    "slsa-sbom-reproducible-supply-chain": {
+      "id": "ISS-099",
+      "path": "skills/slsa-sbom-reproducible-supply-chain/SKILL.md",
+      "chain_with": [
+        {
+          "name": "translation-validation-self-hosting",
+          "id": "ISS-080",
+          "path": "skills/translation-validation-self-hosting/SKILL.md"
+        },
+        {
+          "name": "hermetic-bazel-nix-ci-pipelines",
+          "id": "ISS-198",
+          "path": "skills/hermetic-bazel-nix-ci-pipelines/SKILL.md"
+        },
+        {
+          "name": "linux-from-scratch-bootstrap",
+          "id": "ISS-061",
+          "path": "skills/linux-from-scratch-bootstrap/SKILL.md"
+        }
+      ]
+    },
+    "codeql-semgrep-taint-verification": {
+      "id": "ISS-100",
+      "path": "skills/codeql-semgrep-taint-verification/SKILL.md",
+      "chain_with": [
+        {
+          "name": "zero-injection-context-parsers",
+          "id": "ISS-093",
+          "path": "skills/zero-injection-context-parsers/SKILL.md"
+        },
+        {
+          "name": "spatial-temporal-memory-mitigations",
+          "id": "ISS-092",
+          "path": "skills/spatial-temporal-memory-mitigations/SKILL.md"
+        },
+        {
+          "name": "ssa-construction-dominance-frontier",
+          "id": "ISS-074",
+          "path": "skills/ssa-construction-dominance-frontier/SKILL.md"
+        }
+      ]
+    },
+    "zero-leakage-feature-pipelines": {
+      "id": "ISS-101",
+      "path": "skills/zero-leakage-feature-pipelines/SKILL.md",
+      "chain_with": [
+        {
+          "name": "gradient-boosted-tabular-ensembles",
+          "id": "ISS-102",
+          "path": "skills/gradient-boosted-tabular-ensembles/SKILL.md"
+        },
+        {
+          "name": "probabilistic-calibration-conformal",
+          "id": "ISS-103",
+          "path": "skills/probabilistic-calibration-conformal/SKILL.md"
+        },
+        {
+          "name": "python-deterministic-typing",
+          "id": "ISS-021",
+          "path": "skills/python-deterministic-typing/SKILL.md"
+        }
+      ]
+    },
+    "gradient-boosted-tabular-ensembles": {
+      "id": "ISS-102",
+      "path": "skills/gradient-boosted-tabular-ensembles/SKILL.md",
+      "chain_with": [
+        {
+          "name": "zero-leakage-feature-pipelines",
+          "id": "ISS-101",
+          "path": "skills/zero-leakage-feature-pipelines/SKILL.md"
+        },
+        {
+          "name": "probabilistic-calibration-conformal",
+          "id": "ISS-103",
+          "path": "skills/probabilistic-calibration-conformal/SKILL.md"
+        },
+        {
+          "name": "ablation-power-p-hacking-audit",
+          "id": "ISS-190",
+          "path": "skills/ablation-power-p-hacking-audit/SKILL.md"
+        }
+      ]
+    },
+    "probabilistic-calibration-conformal": {
+      "id": "ISS-103",
+      "path": "skills/probabilistic-calibration-conformal/SKILL.md",
+      "chain_with": [
+        {
+          "name": "zero-leakage-feature-pipelines",
+          "id": "ISS-101",
+          "path": "skills/zero-leakage-feature-pipelines/SKILL.md"
+        },
+        {
+          "name": "mcmc-variational-bayesian-inference",
+          "id": "ISS-174",
+          "path": "skills/mcmc-variational-bayesian-inference/SKILL.md"
+        }
+      ]
+    },
+    "transformer-flash-attention-math": {
+      "id": "ISS-104",
+      "path": "skills/transformer-flash-attention-math/SKILL.md",
+      "chain_with": [
+        {
+          "name": "rope-alibi-long-context-mechanics",
+          "id": "ISS-105",
+          "path": "skills/rope-alibi-long-context-mechanics/SKILL.md"
+        },
+        {
+          "name": "paged-attention-kv-cache-engine",
+          "id": "ISS-111",
+          "path": "skills/paged-attention-kv-cache-engine/SKILL.md"
+        },
+        {
+          "name": "triton-cutlass-fused-gpu-kernels",
+          "id": "ISS-116",
+          "path": "skills/triton-cutlass-fused-gpu-kernels/SKILL.md"
+        }
+      ]
+    },
+    "rope-alibi-long-context-mechanics": {
+      "id": "ISS-105",
+      "path": "skills/rope-alibi-long-context-mechanics/SKILL.md",
+      "chain_with": [
+        {
+          "name": "transformer-flash-attention-math",
+          "id": "ISS-104",
+          "path": "skills/transformer-flash-attention-math/SKILL.md"
+        },
+        {
+          "name": "paged-attention-kv-cache-engine",
+          "id": "ISS-111",
+          "path": "skills/paged-attention-kv-cache-engine/SKILL.md"
+        },
+        {
+          "name": "fsdp-zero-3d-parallel-training",
+          "id": "ISS-115",
+          "path": "skills/fsdp-zero-3d-parallel-training/SKILL.md"
+        }
+      ]
+    },
+    "moe-routing-load-balancing": {
+      "id": "ISS-106",
+      "path": "skills/moe-routing-load-balancing/SKILL.md",
+      "chain_with": [
+        {
+          "name": "transformer-flash-attention-math",
+          "id": "ISS-104",
+          "path": "skills/transformer-flash-attention-math/SKILL.md"
+        },
+        {
+          "name": "fsdp-zero-3d-parallel-training",
+          "id": "ISS-115",
+          "path": "skills/fsdp-zero-3d-parallel-training/SKILL.md"
+        },
+        {
+          "name": "triton-cutlass-fused-gpu-kernels",
+          "id": "ISS-116",
+          "path": "skills/triton-cutlass-fused-gpu-kernels/SKILL.md"
+        }
+      ]
+    },
+    "diffusion-flow-matching-models": {
+      "id": "ISS-107",
+      "path": "skills/diffusion-flow-matching-models/SKILL.md",
+      "chain_with": [
+        {
+          "name": "transformer-flash-attention-math",
+          "id": "ISS-104",
+          "path": "skills/transformer-flash-attention-math/SKILL.md"
+        },
+        {
+          "name": "rk45-bdf-symplectic-pde-integrators",
+          "id": "ISS-172",
+          "path": "skills/rk45-bdf-symplectic-pde-integrators/SKILL.md"
+        },
+        {
+          "name": "vision-language-multimodal-fusion",
+          "id": "ISS-108",
+          "path": "skills/vision-language-multimodal-fusion/SKILL.md"
+        }
+      ]
+    },
+    "vision-language-multimodal-fusion": {
+      "id": "ISS-108",
+      "path": "skills/vision-language-multimodal-fusion/SKILL.md",
+      "chain_with": [
+        {
+          "name": "transformer-flash-attention-math",
+          "id": "ISS-104",
+          "path": "skills/transformer-flash-attention-math/SKILL.md"
+        },
+        {
+          "name": "pinhole-fisheye-camera-calibration",
+          "id": "ISS-134",
+          "path": "skills/pinhole-fisheye-camera-calibration/SKILL.md"
+        }
+      ]
+    },
+    "gnn-message-passing-topologies": {
+      "id": "ISS-109",
+      "path": "skills/gnn-message-passing-topologies/SKILL.md",
+      "chain_with": [
+        {
+          "name": "svd-qr-cholesky-conditioned-linalg",
+          "id": "ISS-171",
+          "path": "skills/svd-qr-cholesky-conditioned-linalg/SKILL.md"
+        },
+        {
+          "name": "se3-so3-lie-algebra-kinematics",
+          "id": "ISS-141",
+          "path": "skills/se3-so3-lie-algebra-kinematics/SKILL.md"
+        },
+        {
+          "name": "transformer-flash-attention-math",
+          "id": "ISS-104",
+          "path": "skills/transformer-flash-attention-math/SKILL.md"
+        }
+      ]
+    },
+    "mechanistic-interpretability-sae": {
+      "id": "ISS-110",
+      "path": "skills/mechanistic-interpretability-sae/SKILL.md",
+      "chain_with": [
+        {
+          "name": "transformer-flash-attention-math",
+          "id": "ISS-104",
+          "path": "skills/transformer-flash-attention-math/SKILL.md"
+        },
+        {
+          "name": "ablation-power-p-hacking-audit",
+          "id": "ISS-190",
+          "path": "skills/ablation-power-p-hacking-audit/SKILL.md"
+        },
+        {
+          "name": "llm-eval-harnesses-contamination-audit",
+          "id": "ISS-120",
+          "path": "skills/llm-eval-harnesses-contamination-audit/SKILL.md"
+        }
+      ]
+    },
+    "paged-attention-kv-cache-engine": {
+      "id": "ISS-111",
+      "path": "skills/paged-attention-kv-cache-engine/SKILL.md",
+      "chain_with": [
+        {
+          "name": "speculative-decoding-medusa-draft",
+          "id": "ISS-112",
+          "path": "skills/speculative-decoding-medusa-draft/SKILL.md"
+        },
+        {
+          "name": "transformer-flash-attention-math",
+          "id": "ISS-104",
+          "path": "skills/transformer-flash-attention-math/SKILL.md"
+        },
+        {
+          "name": "awq-gptq-fp8-int4-quantization",
+          "id": "ISS-113",
+          "path": "skills/awq-gptq-fp8-int4-quantization/SKILL.md"
+        }
+      ]
+    },
+    "speculative-decoding-medusa-draft": {
+      "id": "ISS-112",
+      "path": "skills/speculative-decoding-medusa-draft/SKILL.md",
+      "chain_with": [
+        {
+          "name": "paged-attention-kv-cache-engine",
+          "id": "ISS-111",
+          "path": "skills/paged-attention-kv-cache-engine/SKILL.md"
+        },
+        {
+          "name": "structured-grammar-constrained-decoding",
+          "id": "ISS-119",
+          "path": "skills/structured-grammar-constrained-decoding/SKILL.md"
+        },
+        {
+          "name": "triton-cutlass-fused-gpu-kernels",
+          "id": "ISS-116",
+          "path": "skills/triton-cutlass-fused-gpu-kernels/SKILL.md"
+        }
+      ]
+    },
+    "awq-gptq-fp8-int4-quantization": {
+      "id": "ISS-113",
+      "path": "skills/awq-gptq-fp8-int4-quantization/SKILL.md",
+      "chain_with": [
+        {
+          "name": "triton-cutlass-fused-gpu-kernels",
+          "id": "ISS-116",
+          "path": "skills/triton-cutlass-fused-gpu-kernels/SKILL.md"
+        },
+        {
+          "name": "paged-attention-kv-cache-engine",
+          "id": "ISS-111",
+          "path": "skills/paged-attention-kv-cache-engine/SKILL.md"
+        },
+        {
+          "name": "lora-qlora-dora-peft-finetuning",
+          "id": "ISS-114",
+          "path": "skills/lora-qlora-dora-peft-finetuning/SKILL.md"
+        }
+      ]
+    },
+    "lora-qlora-dora-peft-finetuning": {
+      "id": "ISS-114",
+      "path": "skills/lora-qlora-dora-peft-finetuning/SKILL.md",
+      "chain_with": [
+        {
+          "name": "awq-gptq-fp8-int4-quantization",
+          "id": "ISS-113",
+          "path": "skills/awq-gptq-fp8-int4-quantization/SKILL.md"
+        },
+        {
+          "name": "ppo-grpo-dpo-rlhf-alignment",
+          "id": "ISS-117",
+          "path": "skills/ppo-grpo-dpo-rlhf-alignment/SKILL.md"
+        },
+        {
+          "name": "transformer-flash-attention-math",
+          "id": "ISS-104",
+          "path": "skills/transformer-flash-attention-math/SKILL.md"
+        }
+      ]
+    },
+    "fsdp-zero-3d-parallel-training": {
+      "id": "ISS-115",
+      "path": "skills/fsdp-zero-3d-parallel-training/SKILL.md",
+      "chain_with": [
+        {
+          "name": "triton-cutlass-fused-gpu-kernels",
+          "id": "ISS-116",
+          "path": "skills/triton-cutlass-fused-gpu-kernels/SKILL.md"
+        },
+        {
+          "name": "moe-routing-load-balancing",
+          "id": "ISS-106",
+          "path": "skills/moe-routing-load-balancing/SKILL.md"
+        },
+        {
+          "name": "io-uring-epoll-zero-copy-networking",
+          "id": "ISS-166",
+          "path": "skills/io-uring-epoll-zero-copy-networking/SKILL.md"
+        }
+      ]
+    },
+    "triton-cutlass-fused-gpu-kernels": {
+      "id": "ISS-116",
+      "path": "skills/triton-cutlass-fused-gpu-kernels/SKILL.md",
+      "chain_with": [
+        {
+          "name": "cuda-cpp-warp-tensor",
+          "id": "ISS-044",
+          "path": "skills/cuda-cpp-warp-tensor/SKILL.md"
+        },
+        {
+          "name": "transformer-flash-attention-math",
+          "id": "ISS-104",
+          "path": "skills/transformer-flash-attention-math/SKILL.md"
+        },
+        {
+          "name": "roofline-ilp-simd-optimization",
+          "id": "ISS-199",
+          "path": "skills/roofline-ilp-simd-optimization/SKILL.md"
+        }
+      ]
+    },
+    "ppo-grpo-dpo-rlhf-alignment": {
+      "id": "ISS-117",
+      "path": "skills/ppo-grpo-dpo-rlhf-alignment/SKILL.md",
+      "chain_with": [
+        {
+          "name": "lora-qlora-dora-peft-finetuning",
+          "id": "ISS-114",
+          "path": "skills/lora-qlora-dora-peft-finetuning/SKILL.md"
+        },
+        {
+          "name": "llm-eval-harnesses-contamination-audit",
+          "id": "ISS-120",
+          "path": "skills/llm-eval-harnesses-contamination-audit/SKILL.md"
+        },
+        {
+          "name": "web-agent-token-budget-compression",
+          "id": "ISS-129",
+          "path": "skills/web-agent-token-budget-compression/SKILL.md"
+        }
+      ]
+    },
+    "hybrid-bm25-hnsw-rag-reranking": {
+      "id": "ISS-118",
+      "path": "skills/hybrid-bm25-hnsw-rag-reranking/SKILL.md",
+      "chain_with": [
+        {
+          "name": "structured-grammar-constrained-decoding",
+          "id": "ISS-119",
+          "path": "skills/structured-grammar-constrained-decoding/SKILL.md"
+        },
+        {
+          "name": "zero-injection-context-parsers",
+          "id": "ISS-093",
+          "path": "skills/zero-injection-context-parsers/SKILL.md"
+        },
+        {
+          "name": "sql-query-planner-acid",
+          "id": "ISS-030",
+          "path": "skills/sql-query-planner-acid/SKILL.md"
+        }
+      ]
+    },
+    "structured-grammar-constrained-decoding": {
+      "id": "ISS-119",
+      "path": "skills/structured-grammar-constrained-decoding/SKILL.md",
+      "chain_with": [
+        {
+          "name": "lexer-pratt-lr-glr-parsers",
+          "id": "ISS-071",
+          "path": "skills/lexer-pratt-lr-glr-parsers/SKILL.md"
+        },
+        {
+          "name": "paged-attention-kv-cache-engine",
+          "id": "ISS-111",
+          "path": "skills/paged-attention-kv-cache-engine/SKILL.md"
+        },
+        {
+          "name": "web-agent-token-budget-compression",
+          "id": "ISS-129",
+          "path": "skills/web-agent-token-budget-compression/SKILL.md"
+        }
+      ]
+    },
+    "llm-eval-harnesses-contamination-audit": {
+      "id": "ISS-120",
+      "path": "skills/llm-eval-harnesses-contamination-audit/SKILL.md",
+      "chain_with": [
+        {
+          "name": "ablation-power-p-hacking-audit",
+          "id": "ISS-190",
+          "path": "skills/ablation-power-p-hacking-audit/SKILL.md"
+        },
+        {
+          "name": "ppo-grpo-dpo-rlhf-alignment",
+          "id": "ISS-117",
+          "path": "skills/ppo-grpo-dpo-rlhf-alignment/SKILL.md"
+        },
+        {
+          "name": "honest-evidence-verification-gate",
+          "id": "ISS-200",
+          "path": "skills/honest-evidence-verification-gate/SKILL.md"
+        }
+      ]
+    },
+    "accessibility-tree-dom-distillation": {
+      "id": "ISS-121",
+      "path": "skills/accessibility-tree-dom-distillation/SKILL.md",
+      "chain_with": [
+        {
+          "name": "web-agent-token-budget-compression",
+          "id": "ISS-129",
+          "path": "skills/web-agent-token-budget-compression/SKILL.md"
+        },
+        {
+          "name": "deterministic-css-xpath-locators",
+          "id": "ISS-122",
+          "path": "skills/deterministic-css-xpath-locators/SKILL.md"
+        },
+        {
+          "name": "visual-grounding-som-bounding-boxes",
+          "id": "ISS-128",
+          "path": "skills/visual-grounding-som-bounding-boxes/SKILL.md"
+        }
+      ]
+    },
+    "deterministic-css-xpath-locators": {
+      "id": "ISS-122",
+      "path": "skills/deterministic-css-xpath-locators/SKILL.md",
+      "chain_with": [
+        {
+          "name": "accessibility-tree-dom-distillation",
+          "id": "ISS-121",
+          "path": "skills/accessibility-tree-dom-distillation/SKILL.md"
+        },
+        {
+          "name": "self-healing-selector-fallback-graphs",
+          "id": "ISS-130",
+          "path": "skills/self-healing-selector-fallback-graphs/SKILL.md"
+        },
+        {
+          "name": "spa-hydration-network-idle-sync",
+          "id": "ISS-123",
+          "path": "skills/spa-hydration-network-idle-sync/SKILL.md"
+        }
+      ]
+    },
+    "spa-hydration-network-idle-sync": {
+      "id": "ISS-123",
+      "path": "skills/spa-hydration-network-idle-sync/SKILL.md",
+      "chain_with": [
+        {
+          "name": "deterministic-css-xpath-locators",
+          "id": "ISS-122",
+          "path": "skills/deterministic-css-xpath-locators/SKILL.md"
+        },
+        {
+          "name": "accessibility-tree-dom-distillation",
+          "id": "ISS-121",
+          "path": "skills/accessibility-tree-dom-distillation/SKILL.md"
+        },
+        {
+          "name": "javascript-v8-eventloop",
+          "id": "ISS-022",
+          "path": "skills/javascript-v8-eventloop/SKILL.md"
+        }
+      ]
+    },
+    "session-cookie-oauth-state-persistence": {
+      "id": "ISS-124",
+      "path": "skills/session-cookie-oauth-state-persistence/SKILL.md",
+      "chain_with": [
+        {
+          "name": "oauth2-mtls-zero-trust-auth",
+          "id": "ISS-097",
+          "path": "skills/oauth2-mtls-zero-trust-auth/SKILL.md"
+        },
+        {
+          "name": "multi-tab-parallel-extraction-pipelines",
+          "id": "ISS-126",
+          "path": "skills/multi-tab-parallel-extraction-pipelines/SKILL.md"
+        },
+        {
+          "name": "web-agent-token-budget-compression",
+          "id": "ISS-129",
+          "path": "skills/web-agent-token-budget-compression/SKILL.md"
+        }
+      ]
+    },
+    "anti-bot-resilient-navigation-etik": {
+      "id": "ISS-125",
+      "path": "skills/anti-bot-resilient-navigation-etik/SKILL.md",
+      "chain_with": [
+        {
+          "name": "web-agent-token-budget-compression",
+          "id": "ISS-129",
+          "path": "skills/web-agent-token-budget-compression/SKILL.md"
+        },
+        {
+          "name": "multi-tab-parallel-extraction-pipelines",
+          "id": "ISS-126",
+          "path": "skills/multi-tab-parallel-extraction-pipelines/SKILL.md"
+        },
+        {
+          "name": "accessibility-tree-dom-distillation",
+          "id": "ISS-121",
+          "path": "skills/accessibility-tree-dom-distillation/SKILL.md"
+        }
+      ]
+    },
+    "multi-tab-parallel-extraction-pipelines": {
+      "id": "ISS-126",
+      "path": "skills/multi-tab-parallel-extraction-pipelines/SKILL.md",
+      "chain_with": [
+        {
+          "name": "anti-bot-resilient-navigation-etik",
+          "id": "ISS-125",
+          "path": "skills/anti-bot-resilient-navigation-etik/SKILL.md"
+        },
+        {
+          "name": "accessibility-tree-dom-distillation",
+          "id": "ISS-121",
+          "path": "skills/accessibility-tree-dom-distillation/SKILL.md"
+        },
+        {
+          "name": "go-concurrent-runtime",
+          "id": "ISS-014",
+          "path": "skills/go-concurrent-runtime/SKILL.md"
+        }
+      ]
+    },
+    "form-validation-transactional-safety": {
+      "id": "ISS-127",
+      "path": "skills/form-validation-transactional-safety/SKILL.md",
+      "chain_with": [
+        {
+          "name": "deterministic-css-xpath-locators",
+          "id": "ISS-122",
+          "path": "skills/deterministic-css-xpath-locators/SKILL.md"
+        },
+        {
+          "name": "spa-hydration-network-idle-sync",
+          "id": "ISS-123",
+          "path": "skills/spa-hydration-network-idle-sync/SKILL.md"
+        },
+        {
+          "name": "web-agent-token-budget-compression",
+          "id": "ISS-129",
+          "path": "skills/web-agent-token-budget-compression/SKILL.md"
+        }
+      ]
+    },
+    "visual-grounding-som-bounding-boxes": {
+      "id": "ISS-128",
+      "path": "skills/visual-grounding-som-bounding-boxes/SKILL.md",
+      "chain_with": [
+        {
+          "name": "accessibility-tree-dom-distillation",
+          "id": "ISS-121",
+          "path": "skills/accessibility-tree-dom-distillation/SKILL.md"
+        },
+        {
+          "name": "vision-language-multimodal-fusion",
+          "id": "ISS-108",
+          "path": "skills/vision-language-multimodal-fusion/SKILL.md"
+        },
+        {
+          "name": "web-agent-token-budget-compression",
+          "id": "ISS-129",
+          "path": "skills/web-agent-token-budget-compression/SKILL.md"
+        }
+      ]
+    },
+    "web-agent-token-budget-compression": {
+      "id": "ISS-129",
+      "path": "skills/web-agent-token-budget-compression/SKILL.md",
+      "chain_with": [
+        {
+          "name": "accessibility-tree-dom-distillation",
+          "id": "ISS-121",
+          "path": "skills/accessibility-tree-dom-distillation/SKILL.md"
+        },
+        {
+          "name": "shannon-minimum-token-synthesis",
+          "id": "ISS-194",
+          "path": "skills/shannon-minimum-token-synthesis/SKILL.md"
+        },
+        {
+          "name": "skill-graph-chaining-router",
+          "id": "ISS-195",
+          "path": "skills/skill-graph-chaining-router/SKILL.md"
+        }
+      ]
+    },
+    "self-healing-selector-fallback-graphs": {
+      "id": "ISS-130",
+      "path": "skills/self-healing-selector-fallback-graphs/SKILL.md",
+      "chain_with": [
+        {
+          "name": "deterministic-css-xpath-locators",
+          "id": "ISS-122",
+          "path": "skills/deterministic-css-xpath-locators/SKILL.md"
+        },
+        {
+          "name": "accessibility-tree-dom-distillation",
+          "id": "ISS-121",
+          "path": "skills/accessibility-tree-dom-distillation/SKILL.md"
+        },
+        {
+          "name": "web-agent-token-budget-compression",
+          "id": "ISS-129",
+          "path": "skills/web-agent-token-budget-compression/SKILL.md"
+        }
+      ]
+    },
+    "hierarchical-autonomy-architecture": {
+      "id": "ISS-131",
+      "path": "skills/hierarchical-autonomy-architecture/SKILL.md",
+      "chain_with": [
+        {
+          "name": "behavior-trees-hfsm-arbitration",
+          "id": "ISS-132",
+          "path": "skills/behavior-trees-hfsm-arbitration/SKILL.md"
+        },
+        {
+          "name": "ros2-dds-qos-realtime-executors",
+          "id": "ISS-158",
+          "path": "skills/ros2-dds-qos-realtime-executors/SKILL.md"
+        },
+        {
+          "name": "iso26262-asil-fmea-fault-watchdogs",
+          "id": "ISS-160",
+          "path": "skills/iso26262-asil-fmea-fault-watchdogs/SKILL.md"
+        }
+      ]
+    },
+    "behavior-trees-hfsm-arbitration": {
+      "id": "ISS-132",
+      "path": "skills/behavior-trees-hfsm-arbitration/SKILL.md",
+      "chain_with": [
+        {
+          "name": "hierarchical-autonomy-architecture",
+          "id": "ISS-131",
+          "path": "skills/hierarchical-autonomy-architecture/SKILL.md"
+        },
+        {
+          "name": "ltl-mission-planning-contingencies",
+          "id": "ISS-133",
+          "path": "skills/ltl-mission-planning-contingencies/SKILL.md"
+        },
+        {
+          "name": "iso26262-asil-fmea-fault-watchdogs",
+          "id": "ISS-160",
+          "path": "skills/iso26262-asil-fmea-fault-watchdogs/SKILL.md"
+        }
+      ]
+    },
+    "ltl-mission-planning-contingencies": {
+      "id": "ISS-133",
+      "path": "skills/ltl-mission-planning-contingencies/SKILL.md",
+      "chain_with": [
+        {
+          "name": "behavior-trees-hfsm-arbitration",
+          "id": "ISS-132",
+          "path": "skills/behavior-trees-hfsm-arbitration/SKILL.md"
+        },
+        {
+          "name": "astar-hybrid-astar-lattice-search",
+          "id": "ISS-146",
+          "path": "skills/astar-hybrid-astar-lattice-search/SKILL.md"
+        },
+        {
+          "name": "probabilistic-calibration-conformal",
+          "id": "ISS-103",
+          "path": "skills/probabilistic-calibration-conformal/SKILL.md"
+        }
+      ]
+    },
+    "pinhole-fisheye-camera-calibration": {
+      "id": "ISS-134",
+      "path": "skills/pinhole-fisheye-camera-calibration/SKILL.md",
+      "chain_with": [
+        {
+          "name": "stereo-disparity-optical-flow-vo",
+          "id": "ISS-135",
+          "path": "skills/stereo-disparity-optical-flow-vo/SKILL.md"
+        },
+        {
+          "name": "visual-inertial-lidar-odometry",
+          "id": "ISS-145",
+          "path": "skills/visual-inertial-lidar-odometry/SKILL.md"
+        },
+        {
+          "name": "se3-so3-lie-algebra-kinematics",
+          "id": "ISS-141",
+          "path": "skills/se3-so3-lie-algebra-kinematics/SKILL.md"
+        }
+      ]
+    },
+    "stereo-disparity-optical-flow-vo": {
+      "id": "ISS-135",
+      "path": "skills/stereo-disparity-optical-flow-vo/SKILL.md",
+      "chain_with": [
+        {
+          "name": "pinhole-fisheye-camera-calibration",
+          "id": "ISS-134",
+          "path": "skills/pinhole-fisheye-camera-calibration/SKILL.md"
+        },
+        {
+          "name": "visual-inertial-lidar-odometry",
+          "id": "ISS-145",
+          "path": "skills/visual-inertial-lidar-odometry/SKILL.md"
+        },
+        {
+          "name": "pointcloud-voxel-icp-ndt-registration",
+          "id": "ISS-136",
+          "path": "skills/pointcloud-voxel-icp-ndt-registration/SKILL.md"
+        }
+      ]
+    },
+    "pointcloud-voxel-icp-ndt-registration": {
+      "id": "ISS-136",
+      "path": "skills/pointcloud-voxel-icp-ndt-registration/SKILL.md",
+      "chain_with": [
+        {
+          "name": "visual-inertial-lidar-odometry",
+          "id": "ISS-145",
+          "path": "skills/visual-inertial-lidar-odometry/SKILL.md"
+        },
+        {
+          "name": "3d-lidar-radar-camera-bev-fusion",
+          "id": "ISS-137",
+          "path": "skills/3d-lidar-radar-camera-bev-fusion/SKILL.md"
+        },
+        {
+          "name": "se3-so3-lie-algebra-kinematics",
+          "id": "ISS-141",
+          "path": "skills/se3-so3-lie-algebra-kinematics/SKILL.md"
+        }
+      ]
+    },
+    "3d-lidar-radar-camera-bev-fusion": {
+      "id": "ISS-137",
+      "path": "skills/3d-lidar-radar-camera-bev-fusion/SKILL.md",
+      "chain_with": [
+        {
+          "name": "pointcloud-voxel-icp-ndt-registration",
+          "id": "ISS-136",
+          "path": "skills/pointcloud-voxel-icp-ndt-registration/SKILL.md"
+        },
+        {
+          "name": "imm-jpda-multi-object-tracking",
+          "id": "ISS-138",
+          "path": "skills/imm-jpda-multi-object-tracking/SKILL.md"
+        },
+        {
+          "name": "adas-sotif-odd-monitoring",
+          "id": "ISS-140",
+          "path": "skills/adas-sotif-odd-monitoring/SKILL.md"
+        }
+      ]
+    },
+    "imm-jpda-multi-object-tracking": {
+      "id": "ISS-138",
+      "path": "skills/imm-jpda-multi-object-tracking/SKILL.md",
+      "chain_with": [
+        {
+          "name": "3d-lidar-radar-camera-bev-fusion",
+          "id": "ISS-137",
+          "path": "skills/3d-lidar-radar-camera-bev-fusion/SKILL.md"
+        },
+        {
+          "name": "ekf-ukf-esekf-imu-preintegration",
+          "id": "ISS-142",
+          "path": "skills/ekf-ukf-esekf-imu-preintegration/SKILL.md"
+        },
+        {
+          "name": "frenet-corridor-dynamic-avoidance",
+          "id": "ISS-148",
+          "path": "skills/frenet-corridor-dynamic-avoidance/SKILL.md"
+        }
+      ]
+    },
+    "semantic-occupancy-grid-mapping": {
+      "id": "ISS-139",
+      "path": "skills/semantic-occupancy-grid-mapping/SKILL.md",
+      "chain_with": [
+        {
+          "name": "pointcloud-voxel-icp-ndt-registration",
+          "id": "ISS-136",
+          "path": "skills/pointcloud-voxel-icp-ndt-registration/SKILL.md"
+        },
+        {
+          "name": "astar-hybrid-astar-lattice-search",
+          "id": "ISS-146",
+          "path": "skills/astar-hybrid-astar-lattice-search/SKILL.md"
+        },
+        {
+          "name": "frenet-corridor-dynamic-avoidance",
+          "id": "ISS-148",
+          "path": "skills/frenet-corridor-dynamic-avoidance/SKILL.md"
+        }
+      ]
+    },
+    "adas-sotif-odd-monitoring": {
+      "id": "ISS-140",
+      "path": "skills/adas-sotif-odd-monitoring/SKILL.md",
+      "chain_with": [
+        {
+          "name": "ackermann-bicycle-tire-dynamics",
+          "id": "ISS-156",
+          "path": "skills/ackermann-bicycle-tire-dynamics/SKILL.md"
+        },
+        {
+          "name": "control-barrier-functions-qp-shield",
+          "id": "ISS-159",
+          "path": "skills/control-barrier-functions-qp-shield/SKILL.md"
+        },
+        {
+          "name": "iso26262-asil-fmea-fault-watchdogs",
+          "id": "ISS-160",
+          "path": "skills/iso26262-asil-fmea-fault-watchdogs/SKILL.md"
+        }
+      ]
+    },
+    "se3-so3-lie-algebra-kinematics": {
+      "id": "ISS-141",
+      "path": "skills/se3-so3-lie-algebra-kinematics/SKILL.md",
+      "chain_with": [
+        {
+          "name": "ekf-ukf-esekf-imu-preintegration",
+          "id": "ISS-142",
+          "path": "skills/ekf-ukf-esekf-imu-preintegration/SKILL.md"
+        },
+        {
+          "name": "factor-graph-isam2-pose-slam",
+          "id": "ISS-143",
+          "path": "skills/factor-graph-isam2-pose-slam/SKILL.md"
+        },
+        {
+          "name": "computed-torque-sliding-mode-control",
+          "id": "ISS-154",
+          "path": "skills/computed-torque-sliding-mode-control/SKILL.md"
+        }
+      ]
+    },
+    "ekf-ukf-esekf-imu-preintegration": {
+      "id": "ISS-142",
+      "path": "skills/ekf-ukf-esekf-imu-preintegration/SKILL.md",
+      "chain_with": [
+        {
+          "name": "se3-so3-lie-algebra-kinematics",
+          "id": "ISS-141",
+          "path": "skills/se3-so3-lie-algebra-kinematics/SKILL.md"
+        },
+        {
+          "name": "factor-graph-isam2-pose-slam",
+          "id": "ISS-143",
+          "path": "skills/factor-graph-isam2-pose-slam/SKILL.md"
+        },
+        {
+          "name": "visual-inertial-lidar-odometry",
+          "id": "ISS-145",
+          "path": "skills/visual-inertial-lidar-odometry/SKILL.md"
+        }
+      ]
+    },
+    "factor-graph-isam2-pose-slam": {
+      "id": "ISS-143",
+      "path": "skills/factor-graph-isam2-pose-slam/SKILL.md",
+      "chain_with": [
+        {
+          "name": "se3-so3-lie-algebra-kinematics",
+          "id": "ISS-141",
+          "path": "skills/se3-so3-lie-algebra-kinematics/SKILL.md"
+        },
+        {
+          "name": "ekf-ukf-esekf-imu-preintegration",
+          "id": "ISS-142",
+          "path": "skills/ekf-ukf-esekf-imu-preintegration/SKILL.md"
+        },
+        {
+          "name": "visual-inertial-lidar-odometry",
+          "id": "ISS-145",
+          "path": "skills/visual-inertial-lidar-odometry/SKILL.md"
+        }
+      ]
+    },
+    "particle-filter-mcl-localization": {
+      "id": "ISS-144",
+      "path": "skills/particle-filter-mcl-localization/SKILL.md",
+      "chain_with": [
+        {
+          "name": "semantic-occupancy-grid-mapping",
+          "id": "ISS-139",
+          "path": "skills/semantic-occupancy-grid-mapping/SKILL.md"
+        },
+        {
+          "name": "ekf-ukf-esekf-imu-preintegration",
+          "id": "ISS-142",
+          "path": "skills/ekf-ukf-esekf-imu-preintegration/SKILL.md"
+        },
+        {
+          "name": "pointcloud-voxel-icp-ndt-registration",
+          "id": "ISS-136",
+          "path": "skills/pointcloud-voxel-icp-ndt-registration/SKILL.md"
+        }
+      ]
+    },
+    "visual-inertial-lidar-odometry": {
+      "id": "ISS-145",
+      "path": "skills/visual-inertial-lidar-odometry/SKILL.md",
+      "chain_with": [
+        {
+          "name": "ekf-ukf-esekf-imu-preintegration",
+          "id": "ISS-142",
+          "path": "skills/ekf-ukf-esekf-imu-preintegration/SKILL.md"
+        },
+        {
+          "name": "pointcloud-voxel-icp-ndt-registration",
+          "id": "ISS-136",
+          "path": "skills/pointcloud-voxel-icp-ndt-registration/SKILL.md"
+        },
+        {
+          "name": "factor-graph-isam2-pose-slam",
+          "id": "ISS-143",
+          "path": "skills/factor-graph-isam2-pose-slam/SKILL.md"
+        }
+      ]
+    },
+    "astar-hybrid-astar-lattice-search": {
+      "id": "ISS-146",
+      "path": "skills/astar-hybrid-astar-lattice-search/SKILL.md",
+      "chain_with": [
+        {
+          "name": "rrt-star-prm-informed-sampling",
+          "id": "ISS-147",
+          "path": "skills/rrt-star-prm-informed-sampling/SKILL.md"
+        },
+        {
+          "name": "frenet-corridor-dynamic-avoidance",
+          "id": "ISS-148",
+          "path": "skills/frenet-corridor-dynamic-avoidance/SKILL.md"
+        },
+        {
+          "name": "semantic-occupancy-grid-mapping",
+          "id": "ISS-139",
+          "path": "skills/semantic-occupancy-grid-mapping/SKILL.md"
+        }
+      ]
+    },
+    "rrt-star-prm-informed-sampling": {
+      "id": "ISS-147",
+      "path": "skills/rrt-star-prm-informed-sampling/SKILL.md",
+      "chain_with": [
+        {
+          "name": "astar-hybrid-astar-lattice-search",
+          "id": "ISS-146",
+          "path": "skills/astar-hybrid-astar-lattice-search/SKILL.md"
+        },
+        {
+          "name": "se3-so3-lie-algebra-kinematics",
+          "id": "ISS-141",
+          "path": "skills/se3-so3-lie-algebra-kinematics/SKILL.md"
+        },
+        {
+          "name": "scp-ipopt-trajectory-optimization",
+          "id": "ISS-150",
+          "path": "skills/scp-ipopt-trajectory-optimization/SKILL.md"
+        }
+      ]
+    },
+    "frenet-corridor-dynamic-avoidance": {
+      "id": "ISS-148",
+      "path": "skills/frenet-corridor-dynamic-avoidance/SKILL.md",
+      "chain_with": [
+        {
+          "name": "astar-hybrid-astar-lattice-search",
+          "id": "ISS-146",
+          "path": "skills/astar-hybrid-astar-lattice-search/SKILL.md"
+        },
+        {
+          "name": "minimum-snap-jerk-spline-generation",
+          "id": "ISS-149",
+          "path": "skills/minimum-snap-jerk-spline-generation/SKILL.md"
+        },
+        {
+          "name": "imm-jpda-multi-object-tracking",
+          "id": "ISS-138",
+          "path": "skills/imm-jpda-multi-object-tracking/SKILL.md"
+        }
+      ]
+    },
+    "minimum-snap-jerk-spline-generation": {
+      "id": "ISS-149",
+      "path": "skills/minimum-snap-jerk-spline-generation/SKILL.md",
+      "chain_with": [
+        {
+          "name": "frenet-corridor-dynamic-avoidance",
+          "id": "ISS-148",
+          "path": "skills/frenet-corridor-dynamic-avoidance/SKILL.md"
+        },
+        {
+          "name": "uav-se3-geometric-flight-control",
+          "id": "ISS-157",
+          "path": "skills/uav-se3-geometric-flight-control/SKILL.md"
+        },
+        {
+          "name": "scp-ipopt-trajectory-optimization",
+          "id": "ISS-150",
+          "path": "skills/scp-ipopt-trajectory-optimization/SKILL.md"
+        }
+      ]
+    },
+    "scp-ipopt-trajectory-optimization": {
+      "id": "ISS-150",
+      "path": "skills/scp-ipopt-trajectory-optimization/SKILL.md",
+      "chain_with": [
+        {
+          "name": "minimum-snap-jerk-spline-generation",
+          "id": "ISS-149",
+          "path": "skills/minimum-snap-jerk-spline-generation/SKILL.md"
+        },
+        {
+          "name": "linear-nonlinear-mpc-qp-solvers",
+          "id": "ISS-153",
+          "path": "skills/linear-nonlinear-mpc-qp-solvers/SKILL.md"
+        },
+        {
+          "name": "kkt-admm-interior-point-optimization",
+          "id": "ISS-173",
+          "path": "skills/kkt-admm-interior-point-optimization/SKILL.md"
+        }
+      ]
+    },
+    "pid-cascade-antiwindup-loops": {
+      "id": "ISS-151",
+      "path": "skills/pid-cascade-antiwindup-loops/SKILL.md",
+      "chain_with": [
+        {
+          "name": "lqr-ilqr-ddp-optimal-control",
+          "id": "ISS-152",
+          "path": "skills/lqr-ilqr-ddp-optimal-control/SKILL.md"
+        },
+        {
+          "name": "stm32-dma-timer-peripherals",
+          "id": "ISS-067",
+          "path": "skills/stm32-dma-timer-peripherals/SKILL.md"
+        },
+        {
+          "name": "buck-boost-foc-power-electronics",
+          "id": "ISS-176",
+          "path": "skills/buck-boost-foc-power-electronics/SKILL.md"
+        }
+      ]
+    },
+    "lqr-ilqr-ddp-optimal-control": {
+      "id": "ISS-152",
+      "path": "skills/lqr-ilqr-ddp-optimal-control/SKILL.md",
+      "chain_with": [
+        {
+          "name": "linear-nonlinear-mpc-qp-solvers",
+          "id": "ISS-153",
+          "path": "skills/linear-nonlinear-mpc-qp-solvers/SKILL.md"
+        },
+        {
+          "name": "pid-cascade-antiwindup-loops",
+          "id": "ISS-151",
+          "path": "skills/pid-cascade-antiwindup-loops/SKILL.md"
+        },
+        {
+          "name": "ackermann-bicycle-tire-dynamics",
+          "id": "ISS-156",
+          "path": "skills/ackermann-bicycle-tire-dynamics/SKILL.md"
+        }
+      ]
+    },
+    "linear-nonlinear-mpc-qp-solvers": {
+      "id": "ISS-153",
+      "path": "skills/linear-nonlinear-mpc-qp-solvers/SKILL.md",
+      "chain_with": [
+        {
+          "name": "lqr-ilqr-ddp-optimal-control",
+          "id": "ISS-152",
+          "path": "skills/lqr-ilqr-ddp-optimal-control/SKILL.md"
+        },
+        {
+          "name": "control-barrier-functions-qp-shield",
+          "id": "ISS-159",
+          "path": "skills/control-barrier-functions-qp-shield/SKILL.md"
+        },
+        {
+          "name": "kkt-admm-interior-point-optimization",
+          "id": "ISS-173",
+          "path": "skills/kkt-admm-interior-point-optimization/SKILL.md"
+        }
+      ]
+    },
+    "computed-torque-sliding-mode-control": {
+      "id": "ISS-154",
+      "path": "skills/computed-torque-sliding-mode-control/SKILL.md",
+      "chain_with": [
+        {
+          "name": "se3-so3-lie-algebra-kinematics",
+          "id": "ISS-141",
+          "path": "skills/se3-so3-lie-algebra-kinematics/SKILL.md"
+        },
+        {
+          "name": "h-infinity-mrac-robust-control",
+          "id": "ISS-155",
+          "path": "skills/h-infinity-mrac-robust-control/SKILL.md"
+        },
+        {
+          "name": "pid-cascade-antiwindup-loops",
+          "id": "ISS-151",
+          "path": "skills/pid-cascade-antiwindup-loops/SKILL.md"
+        }
+      ]
+    },
+    "h-infinity-mrac-robust-control": {
+      "id": "ISS-155",
+      "path": "skills/h-infinity-mrac-robust-control/SKILL.md",
+      "chain_with": [
+        {
+          "name": "computed-torque-sliding-mode-control",
+          "id": "ISS-154",
+          "path": "skills/computed-torque-sliding-mode-control/SKILL.md"
+        },
+        {
+          "name": "pid-cascade-antiwindup-loops",
+          "id": "ISS-151",
+          "path": "skills/pid-cascade-antiwindup-loops/SKILL.md"
+        },
+        {
+          "name": "lqr-ilqr-ddp-optimal-control",
+          "id": "ISS-152",
+          "path": "skills/lqr-ilqr-ddp-optimal-control/SKILL.md"
+        }
+      ]
+    },
+    "ackermann-bicycle-tire-dynamics": {
+      "id": "ISS-156",
+      "path": "skills/ackermann-bicycle-tire-dynamics/SKILL.md",
+      "chain_with": [
+        {
+          "name": "adas-sotif-odd-monitoring",
+          "id": "ISS-140",
+          "path": "skills/adas-sotif-odd-monitoring/SKILL.md"
+        },
+        {
+          "name": "linear-nonlinear-mpc-qp-solvers",
+          "id": "ISS-153",
+          "path": "skills/linear-nonlinear-mpc-qp-solvers/SKILL.md"
+        },
+        {
+          "name": "frenet-corridor-dynamic-avoidance",
+          "id": "ISS-148",
+          "path": "skills/frenet-corridor-dynamic-avoidance/SKILL.md"
+        }
+      ]
+    },
+    "uav-se3-geometric-flight-control": {
+      "id": "ISS-157",
+      "path": "skills/uav-se3-geometric-flight-control/SKILL.md",
+      "chain_with": [
+        {
+          "name": "se3-so3-lie-algebra-kinematics",
+          "id": "ISS-141",
+          "path": "skills/se3-so3-lie-algebra-kinematics/SKILL.md"
+        },
+        {
+          "name": "minimum-snap-jerk-spline-generation",
+          "id": "ISS-149",
+          "path": "skills/minimum-snap-jerk-spline-generation/SKILL.md"
+        },
+        {
+          "name": "ekf-ukf-esekf-imu-preintegration",
+          "id": "ISS-142",
+          "path": "skills/ekf-ukf-esekf-imu-preintegration/SKILL.md"
+        }
+      ]
+    },
+    "ros2-dds-qos-realtime-executors": {
+      "id": "ISS-158",
+      "path": "skills/ros2-dds-qos-realtime-executors/SKILL.md",
+      "chain_with": [
+        {
+          "name": "hierarchical-autonomy-architecture",
+          "id": "ISS-131",
+          "path": "skills/hierarchical-autonomy-architecture/SKILL.md"
+        },
+        {
+          "name": "ipc-zero-copy-ringbuffers",
+          "id": "ISS-059",
+          "path": "skills/ipc-zero-copy-ringbuffers/SKILL.md"
+        },
+        {
+          "name": "rtos-rma-edf-schedulability",
+          "id": "ISS-069",
+          "path": "skills/rtos-rma-edf-schedulability/SKILL.md"
+        }
+      ]
+    },
+    "control-barrier-functions-qp-shield": {
+      "id": "ISS-159",
+      "path": "skills/control-barrier-functions-qp-shield/SKILL.md",
+      "chain_with": [
+        {
+          "name": "linear-nonlinear-mpc-qp-solvers",
+          "id": "ISS-153",
+          "path": "skills/linear-nonlinear-mpc-qp-solvers/SKILL.md"
+        },
+        {
+          "name": "adas-sotif-odd-monitoring",
+          "id": "ISS-140",
+          "path": "skills/adas-sotif-odd-monitoring/SKILL.md"
+        },
+        {
+          "name": "iso26262-asil-fmea-fault-watchdogs",
+          "id": "ISS-160",
+          "path": "skills/iso26262-asil-fmea-fault-watchdogs/SKILL.md"
+        }
+      ]
+    },
+    "iso26262-asil-fmea-fault-watchdogs": {
+      "id": "ISS-160",
+      "path": "skills/iso26262-asil-fmea-fault-watchdogs/SKILL.md",
+      "chain_with": [
+        {
+          "name": "control-barrier-functions-qp-shield",
+          "id": "ISS-159",
+          "path": "skills/control-barrier-functions-qp-shield/SKILL.md"
+        },
+        {
+          "name": "rtos-rma-edf-schedulability",
+          "id": "ISS-069",
+          "path": "skills/rtos-rma-edf-schedulability/SKILL.md"
+        },
+        {
+          "name": "can-fd-spi-i2c-automotive-bus",
+          "id": "ISS-070",
+          "path": "skills/can-fd-spi-i2c-automotive-bus/SKILL.md"
+        }
+      ]
+    },
+    "raft-paxos-consensus-replication": {
+      "id": "ISS-161",
+      "path": "skills/raft-paxos-consensus-replication/SKILL.md",
+      "chain_with": [
+        {
+          "name": "crdt-hlc-causal-consistency",
+          "id": "ISS-162",
+          "path": "skills/crdt-hlc-causal-consistency/SKILL.md"
+        },
+        {
+          "name": "btree-lsm-wal-storage-engines",
+          "id": "ISS-163",
+          "path": "skills/btree-lsm-wal-storage-engines/SKILL.md"
+        },
+        {
+          "name": "jepsen-nemesis-fault-injection",
+          "id": "ISS-170",
+          "path": "skills/jepsen-nemesis-fault-injection/SKILL.md"
+        }
+      ]
+    },
+    "crdt-hlc-causal-consistency": {
+      "id": "ISS-162",
+      "path": "skills/crdt-hlc-causal-consistency/SKILL.md",
+      "chain_with": [
+        {
+          "name": "raft-paxos-consensus-replication",
+          "id": "ISS-161",
+          "path": "skills/raft-paxos-consensus-replication/SKILL.md"
+        },
+        {
+          "name": "mvcc-ssi-acid-transaction-managers",
+          "id": "ISS-164",
+          "path": "skills/mvcc-ssi-acid-transaction-managers/SKILL.md"
+        },
+        {
+          "name": "consistent-hashing-sharding-rebalance",
+          "id": "ISS-168",
+          "path": "skills/consistent-hashing-sharding-rebalance/SKILL.md"
+        }
+      ]
+    },
+    "btree-lsm-wal-storage-engines": {
+      "id": "ISS-163",
+      "path": "skills/btree-lsm-wal-storage-engines/SKILL.md",
+      "chain_with": [
+        {
+          "name": "mvcc-ssi-acid-transaction-managers",
+          "id": "ISS-164",
+          "path": "skills/mvcc-ssi-acid-transaction-managers/SKILL.md"
+        },
+        {
+          "name": "vfs-journaling-cow-filesystems",
+          "id": "ISS-055",
+          "path": "skills/vfs-journaling-cow-filesystems/SKILL.md"
+        },
+        {
+          "name": "sql-query-planner-acid",
+          "id": "ISS-030",
+          "path": "skills/sql-query-planner-acid/SKILL.md"
+        }
+      ]
+    },
+    "mvcc-ssi-acid-transaction-managers": {
+      "id": "ISS-164",
+      "path": "skills/mvcc-ssi-acid-transaction-managers/SKILL.md",
+      "chain_with": [
+        {
+          "name": "btree-lsm-wal-storage-engines",
+          "id": "ISS-163",
+          "path": "skills/btree-lsm-wal-storage-engines/SKILL.md"
+        },
+        {
+          "name": "two-phase-commit-saga-orchestration",
+          "id": "ISS-165",
+          "path": "skills/two-phase-commit-saga-orchestration/SKILL.md"
+        },
+        {
+          "name": "sql-query-planner-acid",
+          "id": "ISS-030",
+          "path": "skills/sql-query-planner-acid/SKILL.md"
+        }
+      ]
+    },
+    "two-phase-commit-saga-orchestration": {
+      "id": "ISS-165",
+      "path": "skills/two-phase-commit-saga-orchestration/SKILL.md",
+      "chain_with": [
+        {
+          "name": "mvcc-ssi-acid-transaction-managers",
+          "id": "ISS-164",
+          "path": "skills/mvcc-ssi-acid-transaction-managers/SKILL.md"
+        },
+        {
+          "name": "grpc-http3-backpressure-load-shedding",
+          "id": "ISS-167",
+          "path": "skills/grpc-http3-backpressure-load-shedding/SKILL.md"
+        },
+        {
+          "name": "raft-paxos-consensus-replication",
+          "id": "ISS-161",
+          "path": "skills/raft-paxos-consensus-replication/SKILL.md"
+        }
+      ]
+    },
+    "io-uring-epoll-zero-copy-networking": {
+      "id": "ISS-166",
+      "path": "skills/io-uring-epoll-zero-copy-networking/SKILL.md",
+      "chain_with": [
+        {
+          "name": "grpc-http3-backpressure-load-shedding",
+          "id": "ISS-167",
+          "path": "skills/grpc-http3-backpressure-load-shedding/SKILL.md"
+        },
+        {
+          "name": "ipc-zero-copy-ringbuffers",
+          "id": "ISS-059",
+          "path": "skills/ipc-zero-copy-ringbuffers/SKILL.md"
+        },
+        {
+          "name": "c-systems-kernel",
+          "id": "ISS-001",
+          "path": "skills/c-systems-kernel/SKILL.md"
+        }
+      ]
+    },
+    "grpc-http3-backpressure-load-shedding": {
+      "id": "ISS-167",
+      "path": "skills/grpc-http3-backpressure-load-shedding/SKILL.md",
+      "chain_with": [
+        {
+          "name": "io-uring-epoll-zero-copy-networking",
+          "id": "ISS-166",
+          "path": "skills/io-uring-epoll-zero-copy-networking/SKILL.md"
+        },
+        {
+          "name": "consistent-hashing-sharding-rebalance",
+          "id": "ISS-168",
+          "path": "skills/consistent-hashing-sharding-rebalance/SKILL.md"
+        },
+        {
+          "name": "two-phase-commit-saga-orchestration",
+          "id": "ISS-165",
+          "path": "skills/two-phase-commit-saga-orchestration/SKILL.md"
+        }
+      ]
+    },
+    "consistent-hashing-sharding-rebalance": {
+      "id": "ISS-168",
+      "path": "skills/consistent-hashing-sharding-rebalance/SKILL.md",
+      "chain_with": [
+        {
+          "name": "raft-paxos-consensus-replication",
+          "id": "ISS-161",
+          "path": "skills/raft-paxos-consensus-replication/SKILL.md"
+        },
+        {
+          "name": "crdt-hlc-causal-consistency",
+          "id": "ISS-162",
+          "path": "skills/crdt-hlc-causal-consistency/SKILL.md"
+        },
+        {
+          "name": "grpc-http3-backpressure-load-shedding",
+          "id": "ISS-167",
+          "path": "skills/grpc-http3-backpressure-load-shedding/SKILL.md"
+        }
+      ]
+    },
+    "distributed-tracing-ebpf-flamegraphs": {
+      "id": "ISS-169",
+      "path": "skills/distributed-tracing-ebpf-flamegraphs/SKILL.md",
+      "chain_with": [
+        {
+          "name": "linux-kernel-modules-ebpf-lsm",
+          "id": "ISS-062",
+          "path": "skills/linux-kernel-modules-ebpf-lsm/SKILL.md"
+        },
+        {
+          "name": "grpc-http3-backpressure-load-shedding",
+          "id": "ISS-167",
+          "path": "skills/grpc-http3-backpressure-load-shedding/SKILL.md"
+        },
+        {
+          "name": "roofline-ilp-simd-optimization",
+          "id": "ISS-199",
+          "path": "skills/roofline-ilp-simd-optimization/SKILL.md"
+        }
+      ]
+    },
+    "jepsen-nemesis-fault-injection": {
+      "id": "ISS-170",
+      "path": "skills/jepsen-nemesis-fault-injection/SKILL.md",
+      "chain_with": [
+        {
+          "name": "raft-paxos-consensus-replication",
+          "id": "ISS-161",
+          "path": "skills/raft-paxos-consensus-replication/SKILL.md"
+        },
+        {
+          "name": "mvcc-ssi-acid-transaction-managers",
+          "id": "ISS-164",
+          "path": "skills/mvcc-ssi-acid-transaction-managers/SKILL.md"
+        },
+        {
+          "name": "btree-lsm-wal-storage-engines",
+          "id": "ISS-163",
+          "path": "skills/btree-lsm-wal-storage-engines/SKILL.md"
+        }
+      ]
+    },
+    "svd-qr-cholesky-conditioned-linalg": {
+      "id": "ISS-171",
+      "path": "skills/svd-qr-cholesky-conditioned-linalg/SKILL.md",
+      "chain_with": [
+        {
+          "name": "kkt-admm-interior-point-optimization",
+          "id": "ISS-173",
+          "path": "skills/kkt-admm-interior-point-optimization/SKILL.md"
+        },
+        {
+          "name": "rk45-bdf-symplectic-pde-integrators",
+          "id": "ISS-172",
+          "path": "skills/rk45-bdf-symplectic-pde-integrators/SKILL.md"
+        },
+        {
+          "name": "fortran-modern-hpc",
+          "id": "ISS-013",
+          "path": "skills/fortran-modern-hpc/SKILL.md"
+        }
+      ]
+    },
+    "rk45-bdf-symplectic-pde-integrators": {
+      "id": "ISS-172",
+      "path": "skills/rk45-bdf-symplectic-pde-integrators/SKILL.md",
+      "chain_with": [
+        {
+          "name": "svd-qr-cholesky-conditioned-linalg",
+          "id": "ISS-171",
+          "path": "skills/svd-qr-cholesky-conditioned-linalg/SKILL.md"
+        },
+        {
+          "name": "cauchy-von-mises-fea-solid-mechanics",
+          "id": "ISS-179",
+          "path": "skills/cauchy-von-mises-fea-solid-mechanics/SKILL.md"
+        },
+        {
+          "name": "navier-stokes-conjugate-heat-transfer",
+          "id": "ISS-180",
+          "path": "skills/navier-stokes-conjugate-heat-transfer/SKILL.md"
+        }
+      ]
+    },
+    "kkt-admm-interior-point-optimization": {
+      "id": "ISS-173",
+      "path": "skills/kkt-admm-interior-point-optimization/SKILL.md",
+      "chain_with": [
+        {
+          "name": "svd-qr-cholesky-conditioned-linalg",
+          "id": "ISS-171",
+          "path": "skills/svd-qr-cholesky-conditioned-linalg/SKILL.md"
+        },
+        {
+          "name": "linear-nonlinear-mpc-qp-solvers",
+          "id": "ISS-153",
+          "path": "skills/linear-nonlinear-mpc-qp-solvers/SKILL.md"
+        },
+        {
+          "name": "scp-ipopt-trajectory-optimization",
+          "id": "ISS-150",
+          "path": "skills/scp-ipopt-trajectory-optimization/SKILL.md"
+        }
+      ]
+    },
+    "mcmc-variational-bayesian-inference": {
+      "id": "ISS-174",
+      "path": "skills/mcmc-variational-bayesian-inference/SKILL.md",
+      "chain_with": [
+        {
+          "name": "probabilistic-calibration-conformal",
+          "id": "ISS-103",
+          "path": "skills/probabilistic-calibration-conformal/SKILL.md"
+        },
+        {
+          "name": "r-vectorized-statistics",
+          "id": "ISS-042",
+          "path": "skills/r-vectorized-statistics/SKILL.md"
+        },
+        {
+          "name": "ablation-power-p-hacking-audit",
+          "id": "ISS-190",
+          "path": "skills/ablation-power-p-hacking-audit/SKILL.md"
+        }
+      ]
+    },
+    "modified-nodal-analysis-spice-circuits": {
+      "id": "ISS-175",
+      "path": "skills/modified-nodal-analysis-spice-circuits/SKILL.md",
+      "chain_with": [
+        {
+          "name": "buck-boost-foc-power-electronics",
+          "id": "ISS-176",
+          "path": "skills/buck-boost-foc-power-electronics/SKILL.md"
+        },
+        {
+          "name": "pcb-impedance-crosstalk-emc-layout",
+          "id": "ISS-178",
+          "path": "skills/pcb-impedance-crosstalk-emc-layout/SKILL.md"
+        },
+        {
+          "name": "svd-qr-cholesky-conditioned-linalg",
+          "id": "ISS-171",
+          "path": "skills/svd-qr-cholesky-conditioned-linalg/SKILL.md"
+        }
+      ]
+    },
+    "buck-boost-foc-power-electronics": {
+      "id": "ISS-176",
+      "path": "skills/buck-boost-foc-power-electronics/SKILL.md",
+      "chain_with": [
+        {
+          "name": "modified-nodal-analysis-spice-circuits",
+          "id": "ISS-175",
+          "path": "skills/modified-nodal-analysis-spice-circuits/SKILL.md"
+        },
+        {
+          "name": "pid-cascade-antiwindup-loops",
+          "id": "ISS-151",
+          "path": "skills/pid-cascade-antiwindup-loops/SKILL.md"
+        },
+        {
+          "name": "stm32-dma-timer-peripherals",
+          "id": "ISS-067",
+          "path": "skills/stm32-dma-timer-peripherals/SKILL.md"
+        }
+      ]
+    },
+    "fir-iir-fft-kalman-dsp-pipelines": {
+      "id": "ISS-177",
+      "path": "skills/fir-iir-fft-kalman-dsp-pipelines/SKILL.md",
+      "chain_with": [
+        {
+          "name": "matlab-octave-matrix-dsp",
+          "id": "ISS-043",
+          "path": "skills/matlab-octave-matrix-dsp/SKILL.md"
+        },
+        {
+          "name": "modified-nodal-analysis-spice-circuits",
+          "id": "ISS-175",
+          "path": "skills/modified-nodal-analysis-spice-circuits/SKILL.md"
+        },
+        {
+          "name": "ekf-ukf-esekf-imu-preintegration",
+          "id": "ISS-142",
+          "path": "skills/ekf-ukf-esekf-imu-preintegration/SKILL.md"
+        }
+      ]
+    },
+    "pcb-impedance-crosstalk-emc-layout": {
+      "id": "ISS-178",
+      "path": "skills/pcb-impedance-crosstalk-emc-layout/SKILL.md",
+      "chain_with": [
+        {
+          "name": "modified-nodal-analysis-spice-circuits",
+          "id": "ISS-175",
+          "path": "skills/modified-nodal-analysis-spice-circuits/SKILL.md"
+        },
+        {
+          "name": "buck-boost-foc-power-electronics",
+          "id": "ISS-176",
+          "path": "skills/buck-boost-foc-power-electronics/SKILL.md"
+        },
+        {
+          "name": "can-fd-spi-i2c-automotive-bus",
+          "id": "ISS-070",
+          "path": "skills/can-fd-spi-i2c-automotive-bus/SKILL.md"
+        }
+      ]
+    },
+    "cauchy-von-mises-fea-solid-mechanics": {
+      "id": "ISS-179",
+      "path": "skills/cauchy-von-mises-fea-solid-mechanics/SKILL.md",
+      "chain_with": [
+        {
+          "name": "navier-stokes-conjugate-heat-transfer",
+          "id": "ISS-180",
+          "path": "skills/navier-stokes-conjugate-heat-transfer/SKILL.md"
+        },
+        {
+          "name": "svd-qr-cholesky-conditioned-linalg",
+          "id": "ISS-171",
+          "path": "skills/svd-qr-cholesky-conditioned-linalg/SKILL.md"
+        },
+        {
+          "name": "rk45-bdf-symplectic-pde-integrators",
+          "id": "ISS-172",
+          "path": "skills/rk45-bdf-symplectic-pde-integrators/SKILL.md"
+        }
+      ]
+    },
+    "navier-stokes-conjugate-heat-transfer": {
+      "id": "ISS-180",
+      "path": "skills/navier-stokes-conjugate-heat-transfer/SKILL.md",
+      "chain_with": [
+        {
+          "name": "cauchy-von-mises-fea-solid-mechanics",
+          "id": "ISS-179",
+          "path": "skills/cauchy-von-mises-fea-solid-mechanics/SKILL.md"
+        },
+        {
+          "name": "rk45-bdf-symplectic-pde-integrators",
+          "id": "ISS-172",
+          "path": "skills/rk45-bdf-symplectic-pde-integrators/SKILL.md"
+        },
+        {
+          "name": "svd-qr-cholesky-conditioned-linalg",
+          "id": "ISS-171",
+          "path": "skills/svd-qr-cholesky-conditioned-linalg/SKILL.md"
+        }
+      ]
+    },
+    "feynman-first-principles-reduction": {
+      "id": "ISS-181",
+      "path": "skills/feynman-first-principles-reduction/SKILL.md",
+      "chain_with": [
+        {
+          "name": "fsrs-active-recall-knowledge-graphs",
+          "id": "ISS-182",
+          "path": "skills/fsrs-active-recall-knowledge-graphs/SKILL.md"
+        },
+        {
+          "name": "induction-contradiction-coq-lean-proofs",
+          "id": "ISS-185",
+          "path": "skills/induction-contradiction-coq-lean-proofs/SKILL.md"
+        },
+        {
+          "name": "musk-five-step-deletion-engine",
+          "id": "ISS-192",
+          "path": "skills/musk-five-step-deletion-engine/SKILL.md"
+        }
+      ]
+    },
+    "fsrs-active-recall-knowledge-graphs": {
+      "id": "ISS-182",
+      "path": "skills/fsrs-active-recall-knowledge-graphs/SKILL.md",
+      "chain_with": [
+        {
+          "name": "feynman-first-principles-reduction",
+          "id": "ISS-181",
+          "path": "skills/feynman-first-principles-reduction/SKILL.md"
+        },
+        {
+          "name": "polya-invariant-extremal-problem-solving",
+          "id": "ISS-186",
+          "path": "skills/polya-invariant-extremal-problem-solving/SKILL.md"
+        },
+        {
+          "name": "induction-contradiction-coq-lean-proofs",
+          "id": "ISS-185",
+          "path": "skills/induction-contradiction-coq-lean-proofs/SKILL.md"
+        }
+      ]
+    },
+    "callgraph-slice-codebase-archaeology": {
+      "id": "ISS-183",
+      "path": "skills/callgraph-slice-codebase-archaeology/SKILL.md",
+      "chain_with": [
+        {
+          "name": "binary-search-git-bisect-root-cause",
+          "id": "ISS-187",
+          "path": "skills/binary-search-git-bisect-root-cause/SKILL.md"
+        },
+        {
+          "name": "strangler-fig-multi-file-refactoring",
+          "id": "ISS-197",
+          "path": "skills/strangler-fig-multi-file-refactoring/SKILL.md"
+        },
+        {
+          "name": "lexer-pratt-lr-glr-parsers",
+          "id": "ISS-071",
+          "path": "skills/lexer-pratt-lr-glr-parsers/SKILL.md"
+        }
+      ]
+    },
+    "paper-equation-to-code-reproduction": {
+      "id": "ISS-184",
+      "path": "skills/paper-equation-to-code-reproduction/SKILL.md",
+      "chain_with": [
+        {
+          "name": "ablation-power-p-hacking-audit",
+          "id": "ISS-190",
+          "path": "skills/ablation-power-p-hacking-audit/SKILL.md"
+        },
+        {
+          "name": "feynman-first-principles-reduction",
+          "id": "ISS-181",
+          "path": "skills/feynman-first-principles-reduction/SKILL.md"
+        },
+        {
+          "name": "transformer-flash-attention-math",
+          "id": "ISS-104",
+          "path": "skills/transformer-flash-attention-math/SKILL.md"
+        }
+      ]
+    },
+    "induction-contradiction-coq-lean-proofs": {
+      "id": "ISS-185",
+      "path": "skills/induction-contradiction-coq-lean-proofs/SKILL.md",
+      "chain_with": [
+        {
+          "name": "spark-formal-verification",
+          "id": "ISS-009",
+          "path": "skills/spark-formal-verification/SKILL.md"
+        },
+        {
+          "name": "z3-angr-symbolic-concolic-execution",
+          "id": "ISS-088",
+          "path": "skills/z3-angr-symbolic-concolic-execution/SKILL.md"
+        },
+        {
+          "name": "polya-invariant-extremal-problem-solving",
+          "id": "ISS-186",
+          "path": "skills/polya-invariant-extremal-problem-solving/SKILL.md"
+        }
+      ]
+    },
+    "polya-invariant-extremal-problem-solving": {
+      "id": "ISS-186",
+      "path": "skills/polya-invariant-extremal-problem-solving/SKILL.md",
+      "chain_with": [
+        {
+          "name": "knuth-asymptotic-cache-precision",
+          "id": "ISS-193",
+          "path": "skills/knuth-asymptotic-cache-precision/SKILL.md"
+        },
+        {
+          "name": "induction-contradiction-coq-lean-proofs",
+          "id": "ISS-185",
+          "path": "skills/induction-contradiction-coq-lean-proofs/SKILL.md"
+        },
+        {
+          "name": "feynman-first-principles-reduction",
+          "id": "ISS-181",
+          "path": "skills/feynman-first-principles-reduction/SKILL.md"
+        }
+      ]
+    },
+    "binary-search-git-bisect-root-cause": {
+      "id": "ISS-187",
+      "path": "skills/binary-search-git-bisect-root-cause/SKILL.md",
+      "chain_with": [
+        {
+          "name": "callgraph-slice-codebase-archaeology",
+          "id": "ISS-183",
+          "path": "skills/callgraph-slice-codebase-archaeology/SKILL.md"
+        },
+        {
+          "name": "frida-pin-dynamic-instrumentation",
+          "id": "ISS-084",
+          "path": "skills/frida-pin-dynamic-instrumentation/SKILL.md"
+        },
+        {
+          "name": "ten-point-zero-defect-precommit-gate",
+          "id": "ISS-196",
+          "path": "skills/ten-point-zero-defect-precommit-gate/SKILL.md"
+        }
+      ]
+    },
+    "rfc-adr-axiomatic-technical-writing": {
+      "id": "ISS-188",
+      "path": "skills/rfc-adr-axiomatic-technical-writing/SKILL.md",
+      "chain_with": [
+        {
+          "name": "shannon-minimum-token-synthesis",
+          "id": "ISS-194",
+          "path": "skills/shannon-minimum-token-synthesis/SKILL.md"
+        },
+        {
+          "name": "stride-attack-tree-threat-modeling",
+          "id": "ISS-091",
+          "path": "skills/stride-attack-tree-threat-modeling/SKILL.md"
+        },
+        {
+          "name": "feynman-first-principles-reduction",
+          "id": "ISS-181",
+          "path": "skills/feynman-first-principles-reduction/SKILL.md"
+        }
+      ]
+    },
+    "category-isomorphism-mental-models": {
+      "id": "ISS-189",
+      "path": "skills/category-isomorphism-mental-models/SKILL.md",
+      "chain_with": [
+        {
+          "name": "feynman-first-principles-reduction",
+          "id": "ISS-181",
+          "path": "skills/feynman-first-principles-reduction/SKILL.md"
+        },
+        {
+          "name": "shannon-minimum-token-synthesis",
+          "id": "ISS-194",
+          "path": "skills/shannon-minimum-token-synthesis/SKILL.md"
+        },
+        {
+          "name": "polya-invariant-extremal-problem-solving",
+          "id": "ISS-186",
+          "path": "skills/polya-invariant-extremal-problem-solving/SKILL.md"
+        }
+      ]
+    },
+    "ablation-power-p-hacking-audit": {
+      "id": "ISS-190",
+      "path": "skills/ablation-power-p-hacking-audit/SKILL.md",
+      "chain_with": [
+        {
+          "name": "mcmc-variational-bayesian-inference",
+          "id": "ISS-174",
+          "path": "skills/mcmc-variational-bayesian-inference/SKILL.md"
+        },
+        {
+          "name": "llm-eval-harnesses-contamination-audit",
+          "id": "ISS-120",
+          "path": "skills/llm-eval-harnesses-contamination-audit/SKILL.md"
+        },
+        {
+          "name": "zero-leakage-feature-pipelines",
+          "id": "ISS-101",
+          "path": "skills/zero-leakage-feature-pipelines/SKILL.md"
+        }
+      ]
+    },
+    "linus-good-taste-pointer-ownership": {
+      "id": "ISS-191",
+      "path": "skills/linus-good-taste-pointer-ownership/SKILL.md",
+      "chain_with": [
+        {
+          "name": "c-systems-kernel",
+          "id": "ISS-001",
+          "path": "skills/c-systems-kernel/SKILL.md"
+        },
+        {
+          "name": "musk-five-step-deletion-engine",
+          "id": "ISS-192",
+          "path": "skills/musk-five-step-deletion-engine/SKILL.md"
+        },
+        {
+          "name": "ten-point-zero-defect-precommit-gate",
+          "id": "ISS-196",
+          "path": "skills/ten-point-zero-defect-precommit-gate/SKILL.md"
+        }
+      ]
+    },
+    "musk-five-step-deletion-engine": {
+      "id": "ISS-192",
+      "path": "skills/musk-five-step-deletion-engine/SKILL.md",
+      "chain_with": [
+        {
+          "name": "linus-good-taste-pointer-ownership",
+          "id": "ISS-191",
+          "path": "skills/linus-good-taste-pointer-ownership/SKILL.md"
+        },
+        {
+          "name": "feynman-first-principles-reduction",
+          "id": "ISS-181",
+          "path": "skills/feynman-first-principles-reduction/SKILL.md"
+        },
+        {
+          "name": "shannon-minimum-token-synthesis",
+          "id": "ISS-194",
+          "path": "skills/shannon-minimum-token-synthesis/SKILL.md"
+        }
+      ]
+    },
+    "knuth-asymptotic-cache-precision": {
+      "id": "ISS-193",
+      "path": "skills/knuth-asymptotic-cache-precision/SKILL.md",
+      "chain_with": [
+        {
+          "name": "roofline-ilp-simd-optimization",
+          "id": "ISS-199",
+          "path": "skills/roofline-ilp-simd-optimization/SKILL.md"
+        },
+        {
+          "name": "polya-invariant-extremal-problem-solving",
+          "id": "ISS-186",
+          "path": "skills/polya-invariant-extremal-problem-solving/SKILL.md"
+        },
+        {
+          "name": "svd-qr-cholesky-conditioned-linalg",
+          "id": "ISS-171",
+          "path": "skills/svd-qr-cholesky-conditioned-linalg/SKILL.md"
+        }
+      ]
+    },
+    "shannon-minimum-token-synthesis": {
+      "id": "ISS-194",
+      "path": "skills/shannon-minimum-token-synthesis/SKILL.md",
+      "chain_with": [
+        {
+          "name": "skill-graph-chaining-router",
+          "id": "ISS-195",
+          "path": "skills/skill-graph-chaining-router/SKILL.md"
+        },
+        {
+          "name": "web-agent-token-budget-compression",
+          "id": "ISS-129",
+          "path": "skills/web-agent-token-budget-compression/SKILL.md"
+        },
+        {
+          "name": "ten-point-zero-defect-precommit-gate",
+          "id": "ISS-196",
+          "path": "skills/ten-point-zero-defect-precommit-gate/SKILL.md"
+        }
+      ]
+    },
+    "skill-graph-chaining-router": {
+      "id": "ISS-195",
+      "path": "skills/skill-graph-chaining-router/SKILL.md",
+      "chain_with": [
+        {
+          "name": "shannon-minimum-token-synthesis",
+          "id": "ISS-194",
+          "path": "skills/shannon-minimum-token-synthesis/SKILL.md"
+        },
+        {
+          "name": "ten-point-zero-defect-precommit-gate",
+          "id": "ISS-196",
+          "path": "skills/ten-point-zero-defect-precommit-gate/SKILL.md"
+        },
+        {
+          "name": "honest-evidence-verification-gate",
+          "id": "ISS-200",
+          "path": "skills/honest-evidence-verification-gate/SKILL.md"
+        }
+      ]
+    },
+    "ten-point-zero-defect-precommit-gate": {
+      "id": "ISS-196",
+      "path": "skills/ten-point-zero-defect-precommit-gate/SKILL.md",
+      "chain_with": [
+        {
+          "name": "spatial-temporal-memory-mitigations",
+          "id": "ISS-092",
+          "path": "skills/spatial-temporal-memory-mitigations/SKILL.md"
+        },
+        {
+          "name": "zero-injection-context-parsers",
+          "id": "ISS-093",
+          "path": "skills/zero-injection-context-parsers/SKILL.md"
+        },
+        {
+          "name": "honest-evidence-verification-gate",
+          "id": "ISS-200",
+          "path": "skills/honest-evidence-verification-gate/SKILL.md"
+        }
+      ]
+    },
+    "strangler-fig-multi-file-refactoring": {
+      "id": "ISS-197",
+      "path": "skills/strangler-fig-multi-file-refactoring/SKILL.md",
+      "chain_with": [
+        {
+          "name": "callgraph-slice-codebase-archaeology",
+          "id": "ISS-183",
+          "path": "skills/callgraph-slice-codebase-archaeology/SKILL.md"
+        },
+        {
+          "name": "hermetic-bazel-nix-ci-pipelines",
+          "id": "ISS-198",
+          "path": "skills/hermetic-bazel-nix-ci-pipelines/SKILL.md"
+        },
+        {
+          "name": "ten-point-zero-defect-precommit-gate",
+          "id": "ISS-196",
+          "path": "skills/ten-point-zero-defect-precommit-gate/SKILL.md"
+        }
+      ]
+    },
+    "hermetic-bazel-nix-ci-pipelines": {
+      "id": "ISS-198",
+      "path": "skills/hermetic-bazel-nix-ci-pipelines/SKILL.md",
+      "chain_with": [
+        {
+          "name": "slsa-sbom-reproducible-supply-chain",
+          "id": "ISS-099",
+          "path": "skills/slsa-sbom-reproducible-supply-chain/SKILL.md"
+        },
+        {
+          "name": "translation-validation-self-hosting",
+          "id": "ISS-080",
+          "path": "skills/translation-validation-self-hosting/SKILL.md"
+        },
+        {
+          "name": "linux-from-scratch-bootstrap",
+          "id": "ISS-061",
+          "path": "skills/linux-from-scratch-bootstrap/SKILL.md"
+        }
+      ]
+    },
+    "roofline-ilp-simd-optimization": {
+      "id": "ISS-199",
+      "path": "skills/roofline-ilp-simd-optimization/SKILL.md",
+      "chain_with": [
+        {
+          "name": "knuth-asymptotic-cache-precision",
+          "id": "ISS-193",
+          "path": "skills/knuth-asymptotic-cache-precision/SKILL.md"
+        },
+        {
+          "name": "polyhedral-autovectorization-passes",
+          "id": "ISS-076",
+          "path": "skills/polyhedral-autovectorization-passes/SKILL.md"
+        },
+        {
+          "name": "cuda-cpp-warp-tensor",
+          "id": "ISS-044",
+          "path": "skills/cuda-cpp-warp-tensor/SKILL.md"
+        }
+      ]
+    },
+    "honest-evidence-verification-gate": {
+      "id": "ISS-200",
+      "path": "skills/honest-evidence-verification-gate/SKILL.md",
+      "chain_with": [
+        {
+          "name": "ten-point-zero-defect-precommit-gate",
+          "id": "ISS-196",
+          "path": "skills/ten-point-zero-defect-precommit-gate/SKILL.md"
+        },
+        {
+          "name": "skill-graph-chaining-router",
+          "id": "ISS-195",
+          "path": "skills/skill-graph-chaining-router/SKILL.md"
+        },
+        {
+          "name": "ablation-power-p-hacking-audit",
+          "id": "ISS-190",
+          "path": "skills/ablation-power-p-hacking-audit/SKILL.md"
+        }
+      ]
+    }
+  }
+}

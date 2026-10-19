@@ -18,7 +18,7 @@ Generate, analyze, optimize, and verify LLVM IR (.ll) modules using LLVM 15+ opa
 - **Purpose**: Provide deep, language-specific engineering intelligence across all 20 language dimensions and 14 advanced coding capabilities for **LLVM IR**.
 - **Supported Tasks**: Production code generation, existing code analysis, multi-file implementation, complex debugging, refactoring, dependency troubleshooting, compilation error resolution, performance optimization, security auditing, algorithm implementation, unit/integration testing, build-system troubleshooting, and large-project maintenance.
 - **Required Knowledge**: LLVM Language Reference Manual (LangRef LLVM 15-19) (LLVM 15 / 16 / 17 / 18 / 19 (Opaque Pointers `ptr`))
-- **Dependencies**: Host verification harness (`tests/run_verification.py`) and target toolchain (``opt -passes=verify module.ll -disable-output` and `llc -O2 -filetype=obj module.ll`.`).
+- **Dependencies**: Target toolchain (``opt -passes=verify module.ll -disable-output` and `llc -O2 -filetype=obj module.ll`.`).
 - **Compatibility Requirements**: Model-agnostic Markdown + progressive disclosure (`references/language-engineering-matrix.md`).
 
 ## B. Activation Criteria
@@ -76,11 +76,7 @@ Follow `UNDERSTAND -> PLAN -> IMPLEMENT -> COMPILE -> TEST -> VERIFY -> REVIEW` 
 
 ### Verification Methods and Test Requirements
 
-Execute the language verification suite:
-
-```bash
-python3 skills/programming-languages/llvm-ir-ssa-codegen/tests/run_verification.py
-```
+Build and run the nominal, boundary, and negative cases with the target toolchain listed under Dependencies (strict warnings, sanitizers/analyzers where available), and record the exact toolchain status.
 
 ### Failure Conditions, Boundary Cases, and Tolerances
 
@@ -94,7 +90,7 @@ python3 skills/programming-languages/llvm-ir-ssa-codegen/tests/run_verification.
 
 1. **Stage 1 (Requirement Verification)**: Confirm version (LLVM 15 / 16 / 17 / 18 / 19 (Opaque Pointers `ptr`)), interfaces, and module layout.
 2. **Stage 2 (Technical Verification)**: Audit type soundness, memory lifetime/ownership, and concurrency ordering.
-3. **Stage 3 (Implementation Verification)**: Compile or execute nominal workloads via `run_verification.py`.
+3. **Stage 3 (Implementation Verification)**: Compile or execute nominal workloads with the target toolchain.
 4. **Stage 4 (Edge-Case Verification)**: Test boundary, overflow, malformed, and error-unwinding paths.
 5. **Stage 5 (Independent Review)**: Run static analysis, AST/model auditing, or dynamic sanitizers.
 6. **Stage 6 (Final Validation)**: Record honest verification status (`VERIFIED` vs. `PARTIALLY VERIFIED`) in `validation.md`.

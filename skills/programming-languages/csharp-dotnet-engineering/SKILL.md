@@ -18,7 +18,7 @@ Engineer, profile, and verify high-performance C# 12 / .NET 8+ systems using nul
 - **Purpose**: Provide deep, language-specific engineering intelligence across all 20 language dimensions and 14 advanced coding capabilities for **C#**.
 - **Supported Tasks**: Production code generation, existing code analysis, multi-file implementation, complex debugging, refactoring, dependency troubleshooting, compilation error resolution, performance optimization, security auditing, algorithm implementation, unit/integration testing, build-system troubleshooting, and large-project maintenance.
 - **Required Knowledge**: ECMA-334 C# Language Specification, .NET Runtime ABI (C# 11 / C# 12 (.NET 8 LTS / .NET 9))
-- **Dependencies**: Host verification harness (`tests/run_verification.py`) and target toolchain (`MSBuild (`Directory.Build.props` with `<TreatWarningsAsErrors>true</TreatWarningsAsErrors>`), NuGet `packages.lock.json`, NativeAOT.`).
+- **Dependencies**: Target toolchain (`MSBuild (`Directory.Build.props` with `<TreatWarningsAsErrors>true</TreatWarningsAsErrors>`), NuGet `packages.lock.json`, NativeAOT.`).
 - **Compatibility Requirements**: Model-agnostic Markdown + progressive disclosure (`references/language-engineering-matrix.md`).
 
 ## B. Activation Criteria
@@ -76,11 +76,7 @@ Follow `UNDERSTAND -> PLAN -> IMPLEMENT -> COMPILE -> TEST -> VERIFY -> REVIEW` 
 
 ### Verification Methods and Test Requirements
 
-Execute the language verification suite:
-
-```bash
-python3 skills/programming-languages/csharp-dotnet-engineering/tests/run_verification.py
-```
+Build and run the nominal, boundary, and negative cases with the target toolchain listed under Dependencies (strict warnings, sanitizers/analyzers where available), and record the exact toolchain status.
 
 ### Failure Conditions, Boundary Cases, and Tolerances
 
@@ -94,7 +90,7 @@ python3 skills/programming-languages/csharp-dotnet-engineering/tests/run_verific
 
 1. **Stage 1 (Requirement Verification)**: Confirm version (C# 11 / C# 12 (.NET 8 LTS / .NET 9)), interfaces, and module layout.
 2. **Stage 2 (Technical Verification)**: Audit type soundness, memory lifetime/ownership, and concurrency ordering.
-3. **Stage 3 (Implementation Verification)**: Compile or execute nominal workloads via `run_verification.py`.
+3. **Stage 3 (Implementation Verification)**: Compile or execute nominal workloads with the target toolchain.
 4. **Stage 4 (Edge-Case Verification)**: Test boundary, overflow, malformed, and error-unwinding paths.
 5. **Stage 5 (Independent Review)**: Run static analysis, AST/model auditing, or dynamic sanitizers.
 6. **Stage 6 (Final Validation)**: Record honest verification status (`VERIFIED` vs. `PARTIALLY VERIFIED`) in `validation.md`.

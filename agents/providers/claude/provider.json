@@ -1,0 +1,8 @@
+{
+  "provider": "claude",
+  "recommended_models": "claude-4-opus / claude-4-sonnet",
+  "tier0_index": "../../registry.json",
+  "tier1_graph": "../../skill-graph.json",
+  "max_chained_skills": 3,
+  "web_agent_mode": "axtree_distilled_ref_ids"
+}

@@ -1,0 +1,8 @@
+{
+  "dom_representation": "pruned_accessibility_tree_with_numeric_refs",
+  "max_observation_tokens": 1200,
+  "retain_full_html_history": false,
+  "macro_action_bundling": true,
+  "loop_detection_threshold": 2,
+  "synchronization": "event_driven_mutation_and_network_predicates_no_sleep"
+}

@@ -18,7 +18,7 @@ Design and verify Linux From Scratch (LFS) systems, cross-compilation toolchains
 - **Supported Tasks**: Architecture design, implementation, memory/concurrency auditing, build/toolchain integration, debugging, and verification.
 - **Required Knowledge**: Linux From Scratch (LFS) Architecture, System V ELF64 Dynamic Linking Spec
 - **Dependencies**: Host compilers/interpreters (`gcc`, `g++`, `as`, `ld`, `python3`, `node`, `bash`, `perl`, `sqlite3`) and target CI toolchains.
-- **Compatibility Requirements**: Model-agnostic Markdown + executable `tests/run_verification.py` harness.
+- **Compatibility Requirements**: Model-agnostic Markdown + progressive disclosure.
 
 ## B. Activation Criteria
 
@@ -73,11 +73,7 @@ Follow `UNDERSTAND -> PLAN -> IMPLEMENT -> COMPILE -> TEST -> VERIFY -> REVIEW` 
 
 ### Verification Methods and Test Requirements
 
-Run the automated language verification harness:
-
-```bash
-python3 skills/linux-development/linux-from-scratch-toolchain-bootstrap/tests/run_verification.py
-```
+Build and run the nominal, boundary, and negative cases with the target toolchain listed under Dependencies (strict warnings, sanitizers/analyzers where available), and record the exact toolchain status.
 
 ### Failure Conditions, Boundary Cases, and Tolerances
 

@@ -1,0 +1,14 @@
+{
+  "filesystem": {
+    "allow_workspace_rw": true,
+    "deny_host_root_mutation": true
+  },
+  "network": {
+    "require_explicit_timeouts": true,
+    "block_rfc1918_ssrf": true
+  },
+  "execution": {
+    "require_compiler_warnings_as_errors": true,
+    "sandbox_untrusted_code": true
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "zero_vulnerability_gate": true,
+  "forbid_test_clutter_in_skills": true,
+  "require_user_confirmation_for_irreversible_web_actions": true,
+  "mandatory_10_point_audit": true
+}
