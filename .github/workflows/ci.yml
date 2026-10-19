@@ -1,4 +1,4 @@
-name: Intelligence Systems Skills CI & Verification Gate
+name: CI
 
 on:
   push:
@@ -11,35 +11,73 @@ permissions:
   contents: read
 
 jobs:
-  verify-systems-skills:
-    name: 42-Skill Structural, Compiler, Assembly, Wasm, Kernel & Evaluation Gate
+  skills-42:
+    name: 42 category skills (native toolchains)
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Set up Python 3.11 and Node.js 18
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: "3.12"
 
-      - name: Install System Compilers, Binutils & Sanitizers
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install compilers and sanitizer runtimes
         run: |
           sudo apt-get update
-          sudo apt-get install -y gcc g++ binutils libasan8 libubsan1 perl bash nodejs
+          sudo apt-get install -y gcc g++ binutils libasan8 libubsan1 perl
 
-      - name: Run Master 42-Skill Verification Suite
-        run: |
-          python3 tests/run_all_verifications.py
+      - name: Per-skill harnesses and structural validation
+        run: python3 tests/run_all_verifications.py
 
-      - name: Run Cross-Model Evaluation & Routing Regression Suite
+      - name: Router / dependency integration tests
+        run: python3 tests/integration/test_router_and_workflows.py
+
+      - name: Evaluation pipeline and regression suite
         run: |
           python3 evaluation/pipeline.py
           python3 tests/regression/test_intelligence_systems.py
 
-      - name: Verify 200-skill agent pack
+  skills-200:
+    name: 200 flat skills (index, structure, runnable examples)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "stable"
+
+      - name: Install toolchains used by the examples
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc g++ binutils clang llvm lua5.4 ocaml perl
+          command -v lua >/dev/null || sudo ln -s "$(command -v lua5.4)" /usr/local/bin/lua
+          for t in llc opt; do
+            command -v "$t" >/dev/null || sudo ln -s "$(ls /usr/bin/$t-* | head -n1)" "/usr/local/bin/$t"
+          done
+          rustc --version
+
+      - name: Index is up to date with the SKILL.md files
         run: |
           python3 tests/agents/build_index.py
           git diff --exit-code agents/
-          python3 tests/agents/verify_agents.py
+
+      - name: Verify all 200 skills (fails if any example is skipped)
+        run: python3 tests/agents/verify_agents.py --strict

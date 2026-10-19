@@ -22,6 +22,7 @@ SKILLS = ROOT / "skills"
 sys.path.insert(0, str(Path(__file__).parent))
 from build_index import parse, tokens  # noqa: E402
 
+STRICT = "--strict" in sys.argv
 errors, warns = [], []
 err = errors.append
 
@@ -165,7 +166,7 @@ def _runner(f, td):
     """(tool, argv) to build/run one self-checking example; each must exit 0."""
     out = str(Path(td) / f.stem)
     ext = f.suffix
-    cc = ["-std=c11", "-O2", "-Wall", "-Wextra", "-Werror"]
+    cc = ["-std=c11", "-O2", "-Wall", "-Wextra", "-Werror", "-pthread"]
     table = {
         ".py": ("python3", [[sys.executable, "-I", str(f)]]),
         ".c": ("gcc", [["gcc", *cc, str(f), "-o", out], [out]]),
@@ -175,6 +176,7 @@ def _runner(f, td):
         ".go": ("go", [["go", "run", str(f)]]),
         ".java": ("java", [["java", str(f)]]),
         ".js": ("node", [["node", str(f)]]),
+        ".ts": ("node", [["node", str(f)]]),
         ".pl": ("perl", [["perl", str(f)]]),
         ".sh": ("bash", [["bash", str(f)]]),
         ".lua": ("lua", [["lua", str(f)]]),
@@ -210,6 +212,9 @@ def run_examples(sk):
             else:
                 ran += 1
                 covered.add(f.stem)
+    missing = sorted(set(sk) - covered - {Path(n).stem for n in skipped})
+    for n in missing:
+        err(f"{n}: no runnable example in tests/agents/examples/")
     return ran, skipped, covered
 
 
@@ -266,6 +271,8 @@ def main():
     print(f"executable examples: {ran} ran OK, {len(skipped)} skipped (tool missing) -> {len(covered)}/{len(sk)} skills covered")
     for n in skipped:
         print("SKIP:", n)
+        if STRICT:
+            err(f"{n}: skipped because its toolchain is missing (--strict)")
     if not stats:
         print("code blocks: none found to check")
     for e in errors:
