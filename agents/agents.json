@@ -6,8 +6,8 @@
   "token_optimization": {
     "progressive_loading": true,
     "max_active_skills": 3,
-    "target_tokens_per_skill": 600,
-    "max_total_skill_tokens": 2400,
+    "target_tokens_per_skill": 500,
+    "max_total_skill_tokens": 2000,
     "web_agent_axtree_distillation": true,
     "macro_action_batching": true
   },

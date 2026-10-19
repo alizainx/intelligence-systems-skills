@@ -155,9 +155,9 @@
       "path": "skills/ada-high-integrity/SKILL.md",
       "chain_with": [
         {
-          "name": "spark-formal-verification",
+          "name": "spark-gnatprove-proofs",
           "id": "ISS-009",
-          "path": "skills/spark-formal-verification/SKILL.md"
+          "path": "skills/spark-gnatprove-proofs/SKILL.md"
         },
         {
           "name": "rtos-rma-edf-schedulability",
@@ -171,9 +171,9 @@
         }
       ]
     },
-    "spark-formal-verification": {
+    "spark-gnatprove-proofs": {
       "id": "ISS-009",
-      "path": "skills/spark-formal-verification/SKILL.md",
+      "path": "skills/spark-gnatprove-proofs/SKILL.md",
       "chain_with": [
         {
           "name": "ada-high-integrity",
@@ -328,9 +328,9 @@
           "path": "skills/java-low-latency-jvm/SKILL.md"
         },
         {
-          "name": "swift-arc-concurrency",
+          "name": "swift-6-actor-isolation",
           "id": "ISS-019",
-          "path": "skills/swift-arc-concurrency/SKILL.md"
+          "path": "skills/swift-6-actor-isolation/SKILL.md"
         },
         {
           "name": "dart-isolates-aot",
@@ -381,9 +381,9 @@
         }
       ]
     },
-    "swift-arc-concurrency": {
+    "swift-6-actor-isolation": {
       "id": "ISS-019",
-      "path": "skills/swift-arc-concurrency/SKILL.md",
+      "path": "skills/swift-6-actor-isolation/SKILL.md",
       "chain_with": [
         {
           "name": "rust-ownership-nostd",
@@ -417,9 +417,9 @@
           "path": "skills/kotlin-coroutines-multiplatform/SKILL.md"
         },
         {
-          "name": "swift-arc-concurrency",
+          "name": "swift-6-actor-isolation",
           "id": "ISS-019",
-          "path": "skills/swift-arc-concurrency/SKILL.md"
+          "path": "skills/swift-6-actor-isolation/SKILL.md"
         }
       ]
     },
@@ -591,9 +591,9 @@
         }
       ]
     },
-    "powershell-object-pipeline": {
+    "powershell-strict-pipeline": {
       "id": "ISS-029",
-      "path": "skills/powershell-object-pipeline/SKILL.md",
+      "path": "skills/powershell-strict-pipeline/SKILL.md",
       "chain_with": [
         {
           "name": "bash-posix-hardened",
@@ -701,9 +701,9 @@
       "path": "skills/elixir-otp-supervision/SKILL.md",
       "chain_with": [
         {
-          "name": "erlang-beam-fault-tolerance",
+          "name": "erlang-otp-let-it-crash",
           "id": "ISS-035",
-          "path": "skills/erlang-beam-fault-tolerance/SKILL.md"
+          "path": "skills/erlang-otp-let-it-crash/SKILL.md"
         },
         {
           "name": "raft-paxos-consensus-replication",
@@ -717,9 +717,9 @@
         }
       ]
     },
-    "erlang-beam-fault-tolerance": {
+    "erlang-otp-let-it-crash": {
       "id": "ISS-035",
-      "path": "skills/erlang-beam-fault-tolerance/SKILL.md",
+      "path": "skills/erlang-otp-let-it-crash/SKILL.md",
       "chain_with": [
         {
           "name": "elixir-otp-supervision",
@@ -738,9 +738,9 @@
         }
       ]
     },
-    "common-lisp-clos-macros": {
+    "common-lisp-macro-hygiene": {
       "id": "ISS-036",
-      "path": "skills/common-lisp-clos-macros/SKILL.md",
+      "path": "skills/common-lisp-macro-hygiene/SKILL.md",
       "chain_with": [
         {
           "name": "scheme-continuations-hygiene",
@@ -769,9 +769,9 @@
           "path": "skills/racket-language-oriented/SKILL.md"
         },
         {
-          "name": "common-lisp-clos-macros",
+          "name": "common-lisp-macro-hygiene",
           "id": "ISS-036",
-          "path": "skills/common-lisp-clos-macros/SKILL.md"
+          "path": "skills/common-lisp-macro-hygiene/SKILL.md"
         },
         {
           "name": "lexer-pratt-lr-glr-parsers",
@@ -816,9 +816,9 @@
           "path": "skills/scala-typelevel-akka/SKILL.md"
         },
         {
-          "name": "common-lisp-clos-macros",
+          "name": "common-lisp-macro-hygiene",
           "id": "ISS-036",
-          "path": "skills/common-lisp-clos-macros/SKILL.md"
+          "path": "skills/common-lisp-macro-hygiene/SKILL.md"
         }
       ]
     },
@@ -1026,9 +1026,9 @@
           "path": "skills/systemverilog-uvm-assertions/SKILL.md"
         },
         {
-          "name": "spark-formal-verification",
+          "name": "spark-gnatprove-proofs",
           "id": "ISS-009",
-          "path": "skills/spark-formal-verification/SKILL.md"
+          "path": "skills/spark-gnatprove-proofs/SKILL.md"
         }
       ]
     },
@@ -3857,9 +3857,9 @@
       "path": "skills/induction-contradiction-coq-lean-proofs/SKILL.md",
       "chain_with": [
         {
-          "name": "spark-formal-verification",
+          "name": "spark-gnatprove-proofs",
           "id": "ISS-009",
-          "path": "skills/spark-formal-verification/SKILL.md"
+          "path": "skills/spark-gnatprove-proofs/SKILL.md"
         },
         {
           "name": "z3-angr-symbolic-concolic-execution",

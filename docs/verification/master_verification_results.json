@@ -13,7 +13,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 210.32,
+      "elapsed_ms": 786.54,
       "output": "VERIFIED: C11 atomic arena, alignment, provenance & overflow checks passed\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
@@ -23,7 +23,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 727.62,
+      "elapsed_ms": 1139.14,
       "output": "VERIFIED: C++20 Concepts, consteval, noexcept & RAII ring buffer passed\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
@@ -33,7 +33,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 87.02,
+      "elapsed_ms": 77.45,
       "output": "PARTIALLY VERIFIED: Rust #![no_std] lifetime-parameterized ring buffer & borrow invariants verified (rustc/miri designed for CI)."
     },
     {
@@ -43,7 +43,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 79.75,
+      "elapsed_ms": 80.06,
       "output": "PARTIALLY VERIFIED: Zig comptime generic type & errdefer leak-free allocator invariants verified (zig test designed for CI)."
     },
     {
@@ -53,7 +53,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 152.55,
+      "elapsed_ms": 151.15,
       "output": "NATIVE X86_64 ASSEMBLY ABI & EXECUTION VERIFIED"
     },
     {
@@ -63,7 +63,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 63.5,
+      "elapsed_ms": 63.17,
       "output": "PARTIALLY VERIFIED: Ada/SPARK range subtype & Pre/Post contract model verified (gnatprove designed for CI)."
     },
     {
@@ -73,7 +73,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 60.81,
+      "elapsed_ms": 63.78,
       "output": "PARTIALLY VERIFIED: D (@safe/@nogc), Nim (ORC), Odin (context.allocator), and Fortran 2018 column-major stride invariants verified."
     },
     {
@@ -83,7 +83,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 156.3,
+      "elapsed_ms": 209.14,
       "output": "VERIFIED: Python 3.11+ frozen/slotted dataclass, AST & monotonic token-bucket invariants verified"
     },
     {
@@ -93,7 +93,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 219.89,
+      "elapsed_ms": 226.18,
       "output": "NODE.JS V18 JAVASCRIPT & TYPESCRIPT RUNTIME SAFETY VERIFIED"
     },
     {
@@ -103,7 +103,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 64.21,
+      "elapsed_ms": 62.41,
       "output": "PARTIALLY VERIFIED: Java/Kotlin/Scala (JVM) & C# (CLR) JMM happens-before & bounds model verified."
     },
     {
@@ -113,7 +113,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 80.61,
+      "elapsed_ms": 77.86,
       "output": "PARTIALLY VERIFIED: Go 1.22+ generic bounded worker, context cancellation & leak-free select invariants verified (go test -race designed for CI)."
     },
     {
@@ -123,7 +123,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 62.78,
+      "elapsed_ms": 59.94,
       "output": "PARTIALLY VERIFIED: Functional (Haskell/OCaml/F#/Lisp/Scheme/Racket/Clojure) ADT totality & BEAM (Erlang/Elixir) OTP supervisor intensity verified."
     },
     {
@@ -133,7 +133,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 108.09,
+      "elapsed_ms": 117.37,
       "output": "NATIVE BASH 5.2 (set -euo pipefail) & PERL 5 (strict/warnings) VERIFIED"
     },
     {
@@ -143,7 +143,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 79.55,
+      "elapsed_ms": 82.08,
       "output": "VERIFIED: Native SQLite3 STRICT tables, ACID CHECK constraints & composite index EXPLAIN QUERY PLAN passed"
     },
     {
@@ -153,7 +153,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 64.37,
+      "elapsed_ms": 64.49,
       "output": "PARTIALLY VERIFIED: CUDA/OpenCL 32-bank conflict elimination & GLSL/HLSL/Julia/R/MATLAB vectorization verified."
     },
     {
@@ -163,7 +163,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 221.1,
+      "elapsed_ms": 224.61,
       "output": "NATIVE WEBASSEMBLY BINARY MODULE & HDL CDC/SSA VERIFIED"
     },
     {
@@ -173,7 +173,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 182.87,
+      "elapsed_ms": 178.15,
       "output": "OS CAPABILITY MONOTONIC ATTENUATION VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
@@ -183,7 +183,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 213.48,
+      "elapsed_ms": 213.63,
       "output": "BOOT E820/UEFI MEMORY MAP OVERLAP SANITIZER VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
@@ -193,7 +193,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 190.13,
+      "elapsed_ms": 192.76,
       "output": "OS VMM COPY-ON-WRITE (CoW) PAGE FAULT HANDLER VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
@@ -203,7 +203,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 218.62,
+      "elapsed_ms": 215.83,
       "output": "OS CFS PROPORTIONAL-SHARE SCHEDULER VERIFIED (20:10 slice ratio)\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
@@ -213,7 +213,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 92.65,
+      "elapsed_ms": 85.21,
       "output": "OS VFS & WRITE-AHEAD JOURNALING CRASH RECOVERY ATOMICITY & IDEMPOTENCE VERIFIED"
     },
     {
@@ -223,7 +223,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 187.7,
+      "elapsed_ms": 194.53,
       "output": "OS NVME COMPLETION QUEUE PHASE-BIT WRAP PROTOCOL VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
@@ -233,7 +233,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 65.09,
+      "elapsed_ms": 63.91,
       "output": "LINUX KERNEL EBPF VERIFIER PACKET BOUNDS & MODULE SAFETY VERIFIED"
     },
     {
@@ -243,7 +243,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 149.1,
+      "elapsed_ms": 201.97,
       "output": "LINUX FROM SCRATCH (LFS) 3-STAGE BOOTSTRAP DAG & ELF64 PT_INTERP AUDIT VERIFIED"
     },
     {
@@ -253,7 +253,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 64.94,
+      "elapsed_ms": 67.46,
       "output": "LINUX DISTRIBUTION PACKAGE DEPENDENCY/CONFLICT SOLVER & ATOMIC UPDATE VERIFIED"
     },
     {
@@ -263,7 +263,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 183.83,
+      "elapsed_ms": 187.96,
       "output": "LINUX USERSPACE PORTABLE LIBC & WAYLAND WIRE PROTOCOL VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
@@ -273,7 +273,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 180.65,
+      "elapsed_ms": 179.04,
       "output": "MULTI-ARCH FREESTANDING KERNEL CONTRACT (x86_64 / AArch64 / RISC-V) VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
@@ -283,7 +283,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 194.85,
+      "elapsed_ms": 207.71,
       "output": "KERNEL SEQLOCK & C11 ACQUIRE-RELEASE MEMORY ORDERING VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
@@ -293,7 +293,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 204.01,
+      "elapsed_ms": 208.21,
       "output": "KERNEL TOCTOU DOUBLE-FETCH PREVENTION & SYSCALL SANDBOXING VERIFIED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
@@ -303,7 +303,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "PARTIALLY VERIFIED",
-      "elapsed_ms": 279.3,
+      "elapsed_ms": 287.67,
       "output": "ALL COMPUTER ARCHITECTURE RV32I, PIPELINE HAZARD & MESI COHERENCE TESTS PASSED\nPARTIALLY VERIFIED: ASan/UBSan runtime not installed; built and ran without sanitizers"
     },
     {
@@ -313,7 +313,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 91.35,
+      "elapsed_ms": 90.08,
       "output": "SOFTWARE ARCHITECTURE IDEMPOTENCY KEY & API CONTRACT VERIFIED"
     },
     {
@@ -323,7 +323,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 65.78,
+      "elapsed_ms": 61.73,
       "output": "CONCURRENCY WAIT-FOR GRAPH DEADLOCK CYCLE DETECTOR VERIFIED"
     },
     {
@@ -333,7 +333,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 66.93,
+      "elapsed_ms": 66.33,
       "output": "LEGACY MODERNIZATION CHARACTERIZATION & SIGNED DIVISION SEMANTICS AUDIT VERIFIED"
     },
     {
@@ -343,7 +343,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 62.92,
+      "elapsed_ms": 60.34,
       "output": "AI CODING AGENT 7-STAGE WORKFLOW GATE (UNDERSTAND->...->REVIEW) VERIFIED"
     },
     {
@@ -353,7 +353,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 90.62,
+      "elapsed_ms": 92.38,
       "output": "COMPILER FRONTEND HINDLEY-MILNER UNIFICATION & OCCURS-CHECK VERIFIED"
     },
     {
@@ -363,7 +363,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 61.0,
+      "elapsed_ms": 63.81,
       "output": "COMPILER SSA IR & POLETTO-SARKAR LINEAR-SCAN REGISTER ALLOCATOR VERIFIED"
     },
     {
@@ -373,7 +373,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 101.02,
+      "elapsed_ms": 106.16,
       "output": "ALL ADVANCED SYSTEMS CFG DOMINATOR, ELF64 RELOCATION & RTOS RTA TESTS PASSED (RTA={'T1': 3, 'T2': 9, 'T3': 36})"
     },
     {
@@ -383,7 +383,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 96.48,
+      "elapsed_ms": 97.16,
       "output": "ALL COMPILER & PL ENGINEERING SSA + TRANSLATION VALIDATION TESTS PASSED"
     },
     {
@@ -393,7 +393,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 62.5,
+      "elapsed_ms": 62.96,
       "output": "PROGRAMMING LANGUAGE DESIGN AFFINE OWNERSHIP & BORROW CHECKER VERIFIED"
     },
     {
@@ -403,7 +403,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 62.23,
+      "elapsed_ms": 61.35,
       "output": "RUNTIME TRI-COLOR GARBAGE COLLECTOR & WRITE BARRIER INVARIANT VERIFIED"
     },
     {
@@ -413,7 +413,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 74.47,
+      "elapsed_ms": 79.78,
       "output": "LANGUAGE TOOLING LSP JSON-RPC UTF-8 BYTE FRAMING VERIFIED"
     },
     {
@@ -423,7 +423,7 @@
       "structural_valid": true,
       "test_passed": true,
       "status": "VERIFIED",
-      "elapsed_ms": 64.23,
+      "elapsed_ms": 68.31,
       "output": "SELF-HOSTING COMPILER STAGE-2/3 FIXED POINT & DIVERSE DOUBLE-COMPILING (DDC) TRUST CHECK VERIFIED"
     }
   ]

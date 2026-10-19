@@ -12,9 +12,9 @@
   - **`PARTIALLY VERIFIED` (Host AST/Semantic/Memory-Model Verified; Target Compiler Designed for CI)**: `8` skills
 - **Language & Representation Coverage**: `50` languages explicitly classified across Systems, General-Purpose, Scientific, Query, Shell, GPU Compute, Shaders, HDLs, and Low-Level IRs (`docs/skill-catalog/SKILL_CATALOG_AND_COVERAGE_MATRIX.md`)
 
-## Agent Skill Pack (`agents/`, 200 skills)
+## Agent Skill Pack (200 flat skills)
 
-`agents/skills/<name>/SKILL.md` holds 200 flat, prose-only skills (`ISS-001`..`ISS-200`) covering languages, OS/kernel, compilers, security, ML/LLM, web agents, robotics, distributed systems, math and research workflow. The folder is self-contained: copy `agents/` into whatever location your agent runtime loads skills from. `registry.json` and `skill-graph.json` are the lookup and `chain_with` routing indexes (max 3 skills per task).
+`skills/<name>/SKILL.md` holds 200 flat, prose-only skills (`ISS-001`..`ISS-200`) covering languages, OS/kernel, compilers, security, ML/LLM, web agents, robotics, distributed systems, math and research workflow. `agents/` holds only the agent-side config: `AGENTS.md`, `registry.json` and `skill-graph.json` (lookup and `chain_with` routing, max 3 skills per task), policies and provider configs.
 
 ```bash
 # Regenerate registry.json, skill-graph.json and the AGENTS.md table from the SKILL.md files

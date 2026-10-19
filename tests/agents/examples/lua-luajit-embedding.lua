@@ -1,0 +1,6 @@
+local t = setmetatable({}, {__index = function(_, k) return k * 2 end})
+assert(t[21] == 42)
+local ok, err = pcall(function() error("boom") end)
+assert(not ok and err:find("boom"))
+assert(select('#', table.unpack({1, 2, 3})) == 3)
+print("OK")

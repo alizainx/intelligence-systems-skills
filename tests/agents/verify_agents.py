@@ -18,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 AGENTS = ROOT / "agents"
-SKILLS = AGENTS / "skills"
+SKILLS = ROOT / "skills"
 sys.path.insert(0, str(Path(__file__).parent))
 from build_index import parse, tokens  # noqa: E402
 
@@ -28,11 +28,8 @@ err = errors.append
 
 def load_skills():
     out = {}
-    for d in sorted(p for p in SKILLS.iterdir() if p.is_dir()):
+    for d in sorted(p for p in SKILLS.iterdir() if p.is_dir() and (p / "SKILL.md").exists()):
         f = d / "SKILL.md"
-        if not f.exists():
-            err(f"{d.name}: no SKILL.md")
-            continue
         try:
             meta, text = parse(f)
         except ValueError as e:
@@ -92,7 +89,7 @@ def check_indexes(sk):
             err(f"registry has unknown skill {r['name']}")
             continue
         m, text, d = sk[r["name"]]
-        p = AGENTS / r["path"]
+        p = ROOT / r["path"]
         if not p.exists():
             err(f"registry path missing: {r['path']}")
         if r["id"] != m["id"]:
@@ -108,14 +105,14 @@ def check_indexes(sk):
     if reg["mean_tokens_per_skill"] != mean:
         err(f"registry mean tokens {reg['mean_tokens_per_skill']} != measured {mean}")
     for name, n in graph["nodes"].items():
-        if not (AGENTS / n["path"]).exists():
+        if not (ROOT / n["path"]).exists():
             err(f"graph path missing: {n['path']}")
         got = [c["name"] for c in n["chain_with"]]
         if name in sk and got != sk[name][0]["chain_with"]:
             err(f"{name}: graph edges stale")
     cfg = json.loads((AGENTS / "agents.json").read_text())
     for k, rel in cfg["verification_mandate"].items():
-        if not (AGENTS / rel).exists():
+        if not (ROOT / rel).exists():
             err(f"agents.json {k} -> missing {rel}")
     to = cfg["token_optimization"]
     worst = sum(sorted(toks)[-to["max_active_skills"]:])
@@ -159,6 +156,61 @@ def check_code_blocks(sk):
                     s[1] += 1
                     err(f"{name}: {lang} block #{i} failed: {(r.stderr or r.stdout).strip().splitlines()[0][:120]}")
     return stats
+
+
+EXAMPLES = Path(__file__).parent / "examples"
+
+
+def _runner(f, td):
+    """(tool, argv) to build/run one self-checking example; each must exit 0."""
+    out = str(Path(td) / f.stem)
+    ext = f.suffix
+    cc = ["-std=c11", "-O2", "-Wall", "-Wextra", "-Werror"]
+    table = {
+        ".py": ("python3", [[sys.executable, "-I", str(f)]]),
+        ".c": ("gcc", [["gcc", *cc, str(f), "-o", out], [out]]),
+        ".s": ("gcc", [["gcc", str(f), "-o", out], [out]]),
+        ".cpp": ("g++", [["g++", "-std=c++20", "-O2", "-Wall", "-Wextra", "-Werror", str(f), "-o", out], [out]]),
+        ".rs": ("rustc", [["rustc", "-O", "-D", "warnings", str(f), "-o", out], [out]]),
+        ".go": ("go", [["go", "run", str(f)]]),
+        ".java": ("java", [["java", str(f)]]),
+        ".js": ("node", [["node", str(f)]]),
+        ".pl": ("perl", [["perl", str(f)]]),
+        ".sh": ("bash", [["bash", str(f)]]),
+        ".lua": ("lua", [["lua", str(f)]]),
+        ".ml": ("ocaml", [["ocaml", str(f)]]),
+        ".ll": ("llc", [["opt", "-passes=verify", "-disable-output", str(f)], ["llc", "-filetype=obj", str(f), "-o", out + ".o"]]),
+    }
+    return table.get(ext)
+
+
+def run_examples(sk):
+    ran, skipped, covered = 0, [], set()
+    with tempfile.TemporaryDirectory() as td:
+        for f in sorted(EXAMPLES.iterdir()):
+            if f.name.startswith("_"):
+                continue
+            if f.stem not in sk:
+                err(f"example {f.name}: no skill named {f.stem}")
+                continue
+            spec = _runner(f, td)
+            if spec is None:
+                err(f"example {f.name}: unsupported extension")
+                continue
+            tool, steps = spec
+            if not shutil.which(tool):
+                skipped.append(f.name)
+                continue
+            for argv in steps:
+                r = subprocess.run(argv, capture_output=True, text=True, timeout=180, cwd=td)
+                if r.returncode:
+                    msg = (r.stderr or r.stdout).strip().splitlines()
+                    err(f"example {f.name}: {argv[0]} exit {r.returncode}: {msg[-1][:140] if msg else ''}")
+                    break
+            else:
+                ran += 1
+                covered.add(f.stem)
+    return ran, skipped, covered
 
 
 def tfidf_router(sk):
@@ -205,11 +257,15 @@ def main():
     mean, mx, worst = check_indexes(sk)
     stats = check_code_blocks(sk)
     top1, reach = tfidf_router(sk)
+    ran, skipped, covered = run_examples(sk)
     print(f"skills on disk: {len(sk)}")
     print(f"tokens/skill (chars/4): mean {mean}, max {mx}; worst 3-skill chain {worst}")
     for lang, (n, bad) in sorted(stats.items()):
         print(f"code blocks [{lang}]: {n} checked, {bad} failed")
     print(f"router self-retrieval top-1: {top1}/{len(sk)}; chain graph reaches {reach}/{len(sk)}")
+    print(f"executable examples: {ran} ran OK, {len(skipped)} skipped (tool missing) -> {len(covered)}/{len(sk)} skills covered")
+    for n in skipped:
+        print("SKIP:", n)
     if not stats:
         print("code blocks: none found to check")
     for e in errors:

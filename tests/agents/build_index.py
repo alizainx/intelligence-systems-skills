@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Regenerate agents/registry.json, agents/skill-graph.json and the skill table in
-agents/AGENTS.md from the SKILL.md files under agents/skills/. Nothing is hardcoded:
+agents/AGENTS.md from the SKILL.md files under skills/. Nothing is hardcoded:
 every count, token estimate and hash is computed from the files on disk."""
 
 import hashlib
@@ -9,8 +9,9 @@ import re
 import sys
 from pathlib import Path
 
-AGENTS = Path(__file__).resolve().parents[2] / "agents"
-SKILLS = AGENTS / "skills"
+ROOT = Path(__file__).resolve().parents[2]
+AGENTS = ROOT / "agents"
+SKILLS = ROOT / "skills"
 FM = re.compile(r"\A---\n(.*?)\n---\n", re.S)
 
 
@@ -37,12 +38,12 @@ def tokens(text):
 
 def main():
     skills = []
-    for p in sorted(SKILLS.glob("*/SKILL.md")):
+    for p in sorted(SKILLS.glob("*/SKILL.md")):  # flat skills only; category skills use schemas/skill-registry.json
         meta, text = parse(p)
         skills.append({
             "id": meta["id"],
             "name": meta["name"],
-            "path": p.relative_to(AGENTS).as_posix(),
+            "path": p.relative_to(ROOT).as_posix(),
             "tokens": tokens(text),
             "sha256_prefix": hashlib.sha256(text.encode()).hexdigest()[:16],
             "chain_with": meta.get("chain_with", []),
